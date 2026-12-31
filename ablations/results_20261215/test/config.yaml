@@ -1,0 +1,20 @@
+conditions:
+- table_cite
+- table_nocite
+- free_loc
+- free_text
+detector:
+  merge_gap: 10
+  min_len: 2
+  thr: 5.0
+  window: 31
+detectors:
+- oracle
+- robust_z
+- lstm_telemanom
+n_samples: 8
+perturbations: none
+raw_points: 40
+split: test
+temperature: 0.7
+windows: runs/20261215_posthoc_test_windows/w

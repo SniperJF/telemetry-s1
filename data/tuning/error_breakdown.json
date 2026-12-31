@@ -1,0 +1,318 @@
+{
+ "test|oracle": {
+  "n_events": 257,
+  "frozen_macro": 0.7193533444506208,
+  "strict_macro": 0.7143598295349268,
+  "n_eligible_claims": 1372,
+  "n_fail_frozen": 396,
+  "n_fail_strict": 402,
+  "claims_by_type_ok": {
+   "observation|fail": 396,
+   "observation|ok": 830,
+   "temporal_relation|ok": 146
+  },
+  "fail_frozen_reasons": {
+   "OBS: direction disagrees with raw signal (row mixed, raw down)": 181,
+   "OBS: direction disagrees with raw signal (row mixed, raw up)": 161,
+   "OBS: direction disagrees with raw signal (row up, raw None)": 18,
+   "OBS: direction disagrees with raw signal (row down, raw flat)": 12,
+   "OBS: direction disagrees with raw signal (row up, raw down)": 7,
+   "OBS: direction disagrees with raw signal (row up, raw flat)": 5,
+   "OBS: direction disagrees with raw signal (row down, raw None)": 5,
+   "OBS: direction disagrees with raw signal (row down, raw up)": 3,
+   "OBS: direction disagrees with raw signal (row down, raw mixed)": 2,
+   "OBS: direction disagrees with raw signal (row up, raw mixed)": 1,
+   "OBS: direction disagrees with raw signal (row mixed, raw flat)": 1
+  },
+  "fail_strict_reasons": {
+   "fails fixed scorer": 396,
+   "strict only: fails a": 6
+  },
+  "macro_shortfall_frozen": {
+   "OBS: direction disagrees with raw signal (row mixed, raw down)": 0.1302575504910132,
+   "OBS: direction disagrees with raw signal (row mixed, raw up)": 0.11498054474708144,
+   "OBS: direction disagrees with raw signal (row up, raw None)": 0.012062256809338525,
+   "OBS: direction disagrees with raw signal (row down, raw flat)": 0.008347229942560682,
+   "OBS: direction disagrees with raw signal (row up, raw down)": 0.004604409857328145,
+   "OBS: direction disagrees with raw signal (row down, raw None)": 0.0036316472114137485,
+   "OBS: direction disagrees with raw signal (row up, raw flat)": 0.0025940337224383916,
+   "OBS: direction disagrees with raw signal (row down, raw up)": 0.0019455252918287938,
+   "OBS: direction disagrees with raw signal (row down, raw mixed)": 0.0012970168612191958,
+   "OBS: direction disagrees with raw signal (row up, raw mixed)": 0.0006485084306095979,
+   "OBS: direction disagrees with raw signal (row mixed, raw flat)": 0.00027793218454697053
+  },
+  "macro_shortfall_strict": {
+   "OBS: direction disagrees with raw signal (row mixed, raw down)": 0.1302575504910132,
+   "OBS: direction disagrees with raw signal (row mixed, raw up)": 0.11498054474708144,
+   "OBS: direction disagrees with raw signal (row up, raw None)": 0.012062256809338525,
+   "OBS: direction disagrees with raw signal (row down, raw flat)": 0.008347229942560682,
+   "strict only: fails a": 0.0049935149156939045,
+   "OBS: direction disagrees with raw signal (row up, raw down)": 0.004604409857328145,
+   "OBS: direction disagrees with raw signal (row down, raw None)": 0.0036316472114137485,
+   "OBS: direction disagrees with raw signal (row up, raw flat)": 0.0025940337224383916,
+   "OBS: direction disagrees with raw signal (row down, raw up)": 0.0019455252918287938,
+   "OBS: direction disagrees with raw signal (row down, raw mixed)": 0.0012970168612191958,
+   "OBS: direction disagrees with raw signal (row up, raw mixed)": 0.0006485084306095979,
+   "OBS: direction disagrees with raw signal (row mixed, raw flat)": 0.00027793218454697053
+  }
+ },
+ "test|robust_z": {
+  "n_events": 265,
+  "frozen_macro": 0.4502748307319772,
+  "strict_macro": 0.44878112004015336,
+  "n_eligible_claims": 1851,
+  "n_fail_frozen": 1082,
+  "n_fail_strict": 1086,
+  "claims_by_type_ok": {
+   "observation|ok": 738,
+   "observation|fail": 994,
+   "temporal_relation|fail": 88,
+   "temporal_relation|ok": 31
+  },
+  "fail_frozen_reasons": {
+   "OBS: channel not a gold channel": 403,
+   "OBS: interval outside gold interval + tolerance": 286,
+   "OBS: direction disagrees with raw signal (row mixed, raw down)": 162,
+   "OBS: direction disagrees with raw signal (row mixed, raw up)": 134,
+   "TR: gold onset order not strictly earlier (tie or reversed)": 58,
+   "TR: a channel is not a gold channel": 30,
+   "OBS: direction disagrees with raw signal (row up, raw flat)": 4,
+   "OBS: direction disagrees with raw signal (row down, raw up)": 2,
+   "OBS: direction disagrees with raw signal (row down, raw flat)": 2,
+   "OBS: direction disagrees with raw signal (row up, raw down)": 1
+  },
+  "fail_strict_reasons": {
+   "fails fixed scorer": 1082,
+   "strict only: fails a": 4
+  },
+  "macro_shortfall_frozen": {
+   "OBS: channel not a gold channel": 0.15984148258427056,
+   "OBS: interval outside gold interval + tolerance": 0.1458629231731862,
+   "OBS: direction disagrees with raw signal (row mixed, raw down)": 0.10840563998029139,
+   "OBS: direction disagrees with raw signal (row mixed, raw up)": 0.08444574624316435,
+   "TR: gold onset order not strictly earlier (tie or reversed)": 0.03409837018327582,
+   "TR: a channel is not a gold channel": 0.013136093515758111,
+   "OBS: direction disagrees with raw signal (row up, raw flat)": 0.0013140161725067384,
+   "OBS: direction disagrees with raw signal (row up, raw down)": 0.0009433962264150943,
+   "OBS: direction disagrees with raw signal (row down, raw up)": 0.0009164420485175202,
+   "OBS: direction disagrees with raw signal (row down, raw flat)": 0.000761059140637387
+  },
+  "macro_shortfall_strict": {
+   "OBS: channel not a gold channel": 0.15984148258427056,
+   "OBS: interval outside gold interval + tolerance": 0.1458629231731862,
+   "OBS: direction disagrees with raw signal (row mixed, raw down)": 0.10840563998029139,
+   "OBS: direction disagrees with raw signal (row mixed, raw up)": 0.08444574624316435,
+   "TR: gold onset order not strictly earlier (tie or reversed)": 0.03409837018327582,
+   "TR: a channel is not a gold channel": 0.013136093515758111,
+   "strict only: fails a": 0.0014937106918238993,
+   "OBS: direction disagrees with raw signal (row up, raw flat)": 0.0013140161725067384,
+   "OBS: direction disagrees with raw signal (row up, raw down)": 0.0009433962264150943,
+   "OBS: direction disagrees with raw signal (row down, raw up)": 0.0009164420485175202,
+   "OBS: direction disagrees with raw signal (row down, raw flat)": 0.000761059140637387
+  }
+ },
+ "test|lstm_telemanom": {
+  "n_events": 292,
+  "frozen_macro": 0.08814531168983224,
+  "strict_macro": 0.08472065415558566,
+  "n_eligible_claims": 1477,
+  "n_fail_frozen": 1348,
+  "n_fail_strict": 1350,
+  "claims_by_type_ok": {
+   "observation|fail": 1322,
+   "observation|ok": 114,
+   "temporal_relation|fail": 26,
+   "temporal_relation|ok": 15
+  },
+  "fail_frozen_reasons": {
+   "OBS: interval outside gold interval + tolerance": 941,
+   "OBS: channel not a gold channel": 322,
+   "OBS: direction disagrees with raw signal (row mixed, raw down)": 38,
+   "TR: a channel is not a gold channel": 19,
+   "OBS: direction disagrees with raw signal (row mixed, raw up)": 16,
+   "TR: gold onset order not strictly earlier (tie or reversed)": 7,
+   "OBS: direction disagrees with raw signal (row up, raw flat)": 5
+  },
+  "fail_strict_reasons": {
+   "fails fixed scorer": 1348,
+   "strict only: fails a": 2
+  },
+  "macro_shortfall_frozen": {
+   "OBS: interval outside gold interval + tolerance": 0.6755063809858378,
+   "OBS: channel not a gold channel": 0.18764018515730774,
+   "OBS: direction disagrees with raw signal (row mixed, raw down)": 0.0197142564437085,
+   "TR: a channel is not a gold channel": 0.011511804405640022,
+   "OBS: direction disagrees with raw signal (row mixed, raw up)": 0.009976353555120679,
+   "TR: gold onset order not strictly earlier (tie or reversed)": 0.0060787671232876705,
+   "OBS: direction disagrees with raw signal (row up, raw flat)": 0.0014269406392694063
+  },
+  "macro_shortfall_strict": {
+   "OBS: interval outside gold interval + tolerance": 0.6755063809858378,
+   "OBS: channel not a gold channel": 0.18764018515730774,
+   "OBS: direction disagrees with raw signal (row mixed, raw down)": 0.0197142564437085,
+   "TR: a channel is not a gold channel": 0.011511804405640022,
+   "OBS: direction disagrees with raw signal (row mixed, raw up)": 0.009976353555120679,
+   "TR: gold onset order not strictly earlier (tie or reversed)": 0.0060787671232876705,
+   "strict only: fails a": 0.003424657534246575,
+   "OBS: direction disagrees with raw signal (row up, raw flat)": 0.0014269406392694063
+  }
+ },
+ "dev|oracle": {
+  "n_events": 180,
+  "frozen_macro": 0.7251348805515472,
+  "strict_macro": 0.723956429373096,
+  "n_eligible_claims": 998,
+  "n_fail_frozen": 290,
+  "n_fail_strict": 292,
+  "claims_by_type_ok": {
+   "observation|fail": 290,
+   "observation|ok": 603,
+   "temporal_relation|ok": 105
+  },
+  "fail_frozen_reasons": {
+   "OBS: direction disagrees with raw signal (row mixed, raw down)": 129,
+   "OBS: direction disagrees with raw signal (row mixed, raw up)": 123,
+   "OBS: direction disagrees with raw signal (row up, raw None)": 14,
+   "OBS: direction disagrees with raw signal (row down, raw flat)": 9,
+   "OBS: direction disagrees with raw signal (row up, raw down)": 5,
+   "OBS: direction disagrees with raw signal (row down, raw up)": 4,
+   "OBS: direction disagrees with raw signal (row down, raw None)": 2,
+   "OBS: direction disagrees with raw signal (row down, raw mixed)": 2,
+   "OBS: direction disagrees with raw signal (row up, raw mixed)": 1,
+   "OBS: direction disagrees with raw signal (row mixed, raw flat)": 1
+  },
+  "fail_strict_reasons": {
+   "fails fixed scorer": 290,
+   "strict only: fails a": 2
+  },
+  "macro_shortfall_frozen": {
+   "OBS: direction disagrees with raw signal (row mixed, raw up)": 0.12479958313291642,
+   "OBS: direction disagrees with raw signal (row mixed, raw down)": 0.11917047458714122,
+   "OBS: direction disagrees with raw signal (row down, raw flat)": 0.008518518518518517,
+   "OBS: direction disagrees with raw signal (row up, raw None)": 0.008055555555555555,
+   "OBS: direction disagrees with raw signal (row up, raw down)": 0.004135802469135802,
+   "OBS: direction disagrees with raw signal (row down, raw up)": 0.0038888888888888888,
+   "OBS: direction disagrees with raw signal (row down, raw None)": 0.002037037037037037,
+   "OBS: direction disagrees with raw signal (row down, raw mixed)": 0.002037037037037037,
+   "OBS: direction disagrees with raw signal (row up, raw mixed)": 0.0011111111111111111,
+   "OBS: direction disagrees with raw signal (row mixed, raw flat)": 0.0011111111111111111
+  },
+  "macro_shortfall_strict": {
+   "OBS: direction disagrees with raw signal (row mixed, raw up)": 0.12479958313291642,
+   "OBS: direction disagrees with raw signal (row mixed, raw down)": 0.11917047458714122,
+   "OBS: direction disagrees with raw signal (row down, raw flat)": 0.008518518518518517,
+   "OBS: direction disagrees with raw signal (row up, raw None)": 0.008055555555555555,
+   "OBS: direction disagrees with raw signal (row up, raw down)": 0.004135802469135802,
+   "OBS: direction disagrees with raw signal (row down, raw up)": 0.0038888888888888888,
+   "OBS: direction disagrees with raw signal (row down, raw None)": 0.002037037037037037,
+   "OBS: direction disagrees with raw signal (row down, raw mixed)": 0.002037037037037037,
+   "strict only: fails a": 0.0011784511784511784,
+   "OBS: direction disagrees with raw signal (row up, raw mixed)": 0.0011111111111111111,
+   "OBS: direction disagrees with raw signal (row mixed, raw flat)": 0.0011111111111111111
+  }
+ },
+ "dev|robust_z": {
+  "n_events": 189,
+  "frozen_macro": 0.4476764630660399,
+  "strict_macro": 0.44701249377461966,
+  "n_eligible_claims": 1267,
+  "n_fail_frozen": 727,
+  "n_fail_strict": 729,
+  "claims_by_type_ok": {
+   "observation|ok": 515,
+   "observation|fail": 679,
+   "temporal_relation|fail": 48,
+   "temporal_relation|ok": 25
+  },
+  "fail_frozen_reasons": {
+   "OBS: interval outside gold interval + tolerance": 269,
+   "OBS: channel not a gold channel": 197,
+   "OBS: direction disagrees with raw signal (row mixed, raw up)": 114,
+   "OBS: direction disagrees with raw signal (row mixed, raw down)": 90,
+   "TR: gold onset order not strictly earlier (tie or reversed)": 35,
+   "TR: a channel is not a gold channel": 13,
+   "OBS: direction disagrees with raw signal (row down, raw flat)": 4,
+   "OBS: direction disagrees with raw signal (row mixed, raw flat)": 2,
+   "OBS: direction disagrees with raw signal (row up, raw flat)": 2,
+   "OBS: direction disagrees with raw signal (row down, raw up)": 1
+  },
+  "fail_strict_reasons": {
+   "fails fixed scorer": 727,
+   "strict only: fails a": 2
+  },
+  "macro_shortfall_frozen": {
+   "OBS: interval outside gold interval + tolerance": 0.2128905765607816,
+   "OBS: channel not a gold channel": 0.12223492829112285,
+   "OBS: direction disagrees with raw signal (row mixed, raw up)": 0.09443350323676143,
+   "OBS: direction disagrees with raw signal (row mixed, raw down)": 0.08039514346703888,
+   "TR: gold onset order not strictly earlier (tie or reversed)": 0.02819987919194268,
+   "TR: a channel is not a gold channel": 0.00977835578675915,
+   "OBS: direction disagrees with raw signal (row down, raw flat)": 0.0018544454818964621,
+   "OBS: direction disagrees with raw signal (row up, raw flat)": 0.0011337868480725622,
+   "OBS: direction disagrees with raw signal (row mixed, raw flat)": 0.000962000962000962,
+   "OBS: direction disagrees with raw signal (row down, raw up)": 0.0004409171075837742
+  },
+  "macro_shortfall_strict": {
+   "OBS: interval outside gold interval + tolerance": 0.2128905765607816,
+   "OBS: channel not a gold channel": 0.12223492829112285,
+   "OBS: direction disagrees with raw signal (row mixed, raw up)": 0.09443350323676143,
+   "OBS: direction disagrees with raw signal (row mixed, raw down)": 0.08039514346703888,
+   "TR: gold onset order not strictly earlier (tie or reversed)": 0.02819987919194268,
+   "TR: a channel is not a gold channel": 0.00977835578675915,
+   "OBS: direction disagrees with raw signal (row down, raw flat)": 0.0018544454818964621,
+   "OBS: direction disagrees with raw signal (row up, raw flat)": 0.0011337868480725622,
+   "OBS: direction disagrees with raw signal (row mixed, raw flat)": 0.000962000962000962,
+   "strict only: fails a": 0.0006639692914202717,
+   "OBS: direction disagrees with raw signal (row down, raw up)": 0.0004409171075837742
+  }
+ },
+ "dev|lstm_telemanom": {
+  "n_events": 222,
+  "frozen_macro": 0.08278164528164528,
+  "strict_macro": 0.08240626990626991,
+  "n_eligible_claims": 1023,
+  "n_fail_frozen": 947,
+  "n_fail_strict": 948,
+  "claims_by_type_ok": {
+   "observation|fail": 926,
+   "temporal_relation|fail": 21,
+   "observation|ok": 59,
+   "temporal_relation|ok": 17
+  },
+  "fail_frozen_reasons": {
+   "OBS: interval outside gold interval + tolerance": 675,
+   "OBS: channel not a gold channel": 222,
+   "OBS: direction disagrees with raw signal (row mixed, raw down)": 18,
+   "TR: gold onset order not strictly earlier (tie or reversed)": 13,
+   "TR: a channel is not a gold channel": 8,
+   "OBS: direction disagrees with raw signal (row mixed, raw up)": 6,
+   "OBS: direction disagrees with raw signal (row up, raw flat)": 4,
+   "OBS: direction disagrees with raw signal (row up, raw down)": 1
+  },
+  "fail_strict_reasons": {
+   "fails fixed scorer": 947,
+   "strict only: fails a": 1
+  },
+  "macro_shortfall_frozen": {
+   "OBS: interval outside gold interval + tolerance": 0.6858285233285221,
+   "OBS: channel not a gold channel": 0.18628839878839912,
+   "TR: gold onset order not strictly earlier (tie or reversed)": 0.012964912964912964,
+   "OBS: direction disagrees with raw signal (row mixed, raw down)": 0.012802737802737805,
+   "OBS: direction disagrees with raw signal (row up, raw flat)": 0.0076576576576576575,
+   "TR: a channel is not a gold channel": 0.006753344253344253,
+   "OBS: direction disagrees with raw signal (row mixed, raw up)": 0.004021879021879022,
+   "OBS: direction disagrees with raw signal (row up, raw down)": 0.0009009009009009009
+  },
+  "macro_shortfall_strict": {
+   "OBS: interval outside gold interval + tolerance": 0.6858285233285221,
+   "OBS: channel not a gold channel": 0.18628839878839912,
+   "TR: gold onset order not strictly earlier (tie or reversed)": 0.012964912964912964,
+   "OBS: direction disagrees with raw signal (row mixed, raw down)": 0.012802737802737805,
+   "OBS: direction disagrees with raw signal (row up, raw flat)": 0.0076576576576576575,
+   "TR: a channel is not a gold channel": 0.006753344253344253,
+   "OBS: direction disagrees with raw signal (row mixed, raw up)": 0.004021879021879022,
+   "OBS: direction disagrees with raw signal (row up, raw down)": 0.0009009009009009009,
+   "strict only: fails a": 0.00037537537537537537
+  }
+ }
+}

@@ -1,0 +1,403 @@
+{
+ "definition": "Development-tuned FILTERED copy script (Telemetry S1 review fix 1). the authors, 2026-12-30. CPU only, no ML.\n\nDefinition (mirrors the LoRA v2 target builder code/src/sft_data.make_target, Appendix C, with the one gold-dependent step,\n\"keep a row iff the fixed scorer marks its copied claim fully correct\", replaced by a deterministic row filter whose\nparameters are tuned on the DEVELOPMENT split only; the test split is never read during tuning):\n  1. keep an evidence row iff  keep_row(row; theta_det):\n       direction rule  : mixed_mode = \"keep\" (keep mixed rows) or \"drop\" (drop rows whose direction is \"mixed\")\n       strength        : |peak_z| >= zmin\n       width           : duration_s <= dmax_s   (dmax_s = inf allowed)\n  2. keep at most K rows, strongest |peak_z| first (LoRA targets: K = 4), then order kept rows by onset (as the targets do);\n     one observation claim per kept row, copying channel/t_start/t_end/direction/peak_z and citing the row (same claim\n     text and fields as the plain script, kill_test/det_baseline.py);\n  3. temporal relation (tr = on/off): at most one, between the first two distinct kept channels in onset order, only if\n     their onsets differ strictly (the targets used gold onsets; the script uses the rows' onsets);\n  4. if no row is kept: abstain on observations; always: root-cause abstain claim (as in the targets and plain script).\ntheta_det = (mixed_mode, zmin, dmax_s, K, tr) is chosen separately per detector by grid search on dev to maximise the\nevent-macro fixed-scorer claim precision, subject to dev coverage >= plain-script dev coverage - 0.05 (the filter may not buy\nprecision by abstaining on many more events). Ties are broken toward higher dev yield, then toward the simpler rule.\nA \"sign\" mixed_mode (rewrite a mixed row's direction to the sign of its peak z) is NOT part of the primary definition (the\nLoRA targets never rewrite a row); it is reported only as a sensitivity variant (--variant sign).\n\nusage:\n  python filtered_script.py tune --src SRC --events DEV_E --windows DEV_W --tables DEV_T --out filter_config.json [--variant k4|sign]\nVariants: primary = full grid above; k4 = K fixed at 4 and tr on (the exact LoRA-target shape, only the row filter tuned);\nsign = full grid plus mixed_mode \"sign\" (sensitivity only).\n  python filtered_script.py gen  --config filter_config.json --events E --windows W --tables T --out RAWDIR\n",
+ "tuned_on": "inputs/telemetry_s1_repro_20261123/proj/runs/20261123_devcheck_windows/w/events_used.json",
+ "variant": "k4",
+ "by_detector": {
+  "oracle": {
+   "theta": {
+    "mixed_mode": "keep",
+    "zmin": 0.0,
+    "dmax_s": 14400.0,
+    "K": 4,
+    "tr": "on"
+   },
+   "dev_fixed_precision": 0.7276683087027914,
+   "dev_coverage": 0.9354838709677419,
+   "dev_yield": 3.783410138248848,
+   "dev_n": 203,
+   "plain_dev": {
+    "fixed_precision": 0.7251348805515472,
+    "coverage": 0.8294930875576036,
+    "yield": 4.599078341013825,
+    "n": 180
+   },
+   "top10_any_coverage": [
+    {
+     "mixed_mode": "drop",
+     "zmin": 10.0,
+     "dmax_s": null,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.95625,
+     "cov": 0.14746543778801843,
+     "yield": 0.2488479262672811,
+     "n": 32
+    },
+    {
+     "mixed_mode": "drop",
+     "zmin": 10.0,
+     "dmax_s": 14400.0,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.9500000000000001,
+     "cov": 0.12903225806451613,
+     "yield": 0.22580645161290322,
+     "n": 28
+    },
+    {
+     "mixed_mode": "drop",
+     "zmin": 15.0,
+     "dmax_s": null,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.9481481481481482,
+     "cov": 0.12442396313364056,
+     "yield": 0.20276497695852536,
+     "n": 27
+    },
+    {
+     "mixed_mode": "drop",
+     "zmin": 20.0,
+     "dmax_s": null,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.9440000000000001,
+     "cov": 0.1152073732718894,
+     "yield": 0.1889400921658986,
+     "n": 25
+    },
+    {
+     "mixed_mode": "drop",
+     "zmin": 15.0,
+     "dmax_s": 14400.0,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.9391304347826087,
+     "cov": 0.10599078341013825,
+     "yield": 0.17972350230414746,
+     "n": 23
+    },
+    {
+     "mixed_mode": "drop",
+     "zmin": 10.0,
+     "dmax_s": 7200.0,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.9363636363636364,
+     "cov": 0.10138248847926268,
+     "yield": 0.17972350230414746,
+     "n": 22
+    },
+    {
+     "mixed_mode": "drop",
+     "zmin": 20.0,
+     "dmax_s": 14400.0,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.9333333333333333,
+     "cov": 0.0967741935483871,
+     "yield": 0.17050691244239632,
+     "n": 21
+    },
+    {
+     "mixed_mode": "drop",
+     "zmin": 10.0,
+     "dmax_s": 3600.0,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.93,
+     "cov": 0.09216589861751152,
+     "yield": 0.15207373271889402,
+     "n": 20
+    },
+    {
+     "mixed_mode": "drop",
+     "zmin": 5.0,
+     "dmax_s": null,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.9282051282051282,
+     "cov": 0.23963133640552994,
+     "yield": 0.5345622119815668,
+     "n": 52
+    },
+    {
+     "mixed_mode": "drop",
+     "zmin": 7.5,
+     "dmax_s": null,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.9244444444444445,
+     "cov": 0.2073732718894009,
+     "yield": 0.39631336405529954,
+     "n": 45
+    }
+   ],
+   "n_configs": 112
+  },
+  "robust_z": {
+   "theta": {
+    "mixed_mode": "keep",
+    "zmin": 0.0,
+    "dmax_s": 3600.0,
+    "K": 4,
+    "tr": "on"
+   },
+   "dev_fixed_precision": 0.48235294117647054,
+   "dev_coverage": 0.9894179894179894,
+   "dev_yield": 4.068783068783069,
+   "dev_n": 187,
+   "plain_dev": {
+    "fixed_precision": 0.4476764630660399,
+    "coverage": 1.0,
+    "yield": 6.703703703703703,
+    "n": 189
+   },
+   "top10_any_coverage": [
+    {
+     "mixed_mode": "drop",
+     "zmin": 20.0,
+     "dmax_s": 1200.0,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.6823809523809524,
+     "cov": 0.18518518518518517,
+     "yield": 0.36507936507936506,
+     "n": 35
+    },
+    {
+     "mixed_mode": "drop",
+     "zmin": 20.0,
+     "dmax_s": 3600.0,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.6725225225225225,
+     "cov": 0.19576719576719576,
+     "yield": 0.3915343915343915,
+     "n": 37
+    },
+    {
+     "mixed_mode": "drop",
+     "zmin": 30.0,
+     "dmax_s": 1200.0,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.6666666666666666,
+     "cov": 0.14285714285714285,
+     "yield": 0.25925925925925924,
+     "n": 27
+    },
+    {
+     "mixed_mode": "drop",
+     "zmin": 15.0,
+     "dmax_s": 3600.0,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.6585185185185185,
+     "cov": 0.23809523809523808,
+     "yield": 0.4973544973544973,
+     "n": 45
+    },
+    {
+     "mixed_mode": "drop",
+     "zmin": 15.0,
+     "dmax_s": 1200.0,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.6579365079365079,
+     "cov": 0.2222222222222222,
+     "yield": 0.4656084656084656,
+     "n": 42
+    },
+    {
+     "mixed_mode": "drop",
+     "zmin": 30.0,
+     "dmax_s": 300.0,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.6578947368421053,
+     "cov": 0.10052910052910052,
+     "yield": 0.17989417989417988,
+     "n": 19
+    },
+    {
+     "mixed_mode": "drop",
+     "zmin": 20.0,
+     "dmax_s": 600.0,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.6510416666666666,
+     "cov": 0.1693121693121693,
+     "yield": 0.2857142857142857,
+     "n": 32
+    },
+    {
+     "mixed_mode": "drop",
+     "zmin": 15.0,
+     "dmax_s": 600.0,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.6452991452991453,
+     "cov": 0.20634920634920634,
+     "yield": 0.35978835978835977,
+     "n": 39
+    },
+    {
+     "mixed_mode": "drop",
+     "zmin": 30.0,
+     "dmax_s": 3600.0,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.6428571428571429,
+     "cov": 0.14814814814814814,
+     "yield": 0.2804232804232804,
+     "n": 28
+    },
+    {
+     "mixed_mode": "drop",
+     "zmin": 20.0,
+     "dmax_s": 300.0,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.6346153846153846,
+     "cov": 0.13756613756613756,
+     "yield": 0.2328042328042328,
+     "n": 26
+    }
+   ],
+   "n_configs": 112
+  },
+  "lstm_telemanom": {
+   "theta": {
+    "mixed_mode": "keep",
+    "zmin": 0.0,
+    "dmax_s": 7200.0,
+    "K": 4,
+    "tr": "on"
+   },
+   "dev_fixed_precision": 0.0915137614678899,
+   "dev_coverage": 0.9819819819819819,
+   "dev_yield": 3.4684684684684686,
+   "dev_n": 218,
+   "plain_dev": {
+    "fixed_precision": 0.08278164528164528,
+    "coverage": 1.0,
+    "yield": 4.608108108108108,
+    "n": 222
+   },
+   "top10_any_coverage": [
+    {
+     "mixed_mode": "drop",
+     "zmin": 10.0,
+     "dmax_s": 7200.0,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.17462121212121212,
+     "cov": 0.3963963963963964,
+     "yield": 0.8378378378378378,
+     "n": 88
+    },
+    {
+     "mixed_mode": "drop",
+     "zmin": 30.0,
+     "dmax_s": 14400.0,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.16255707762557076,
+     "cov": 0.32882882882882886,
+     "yield": 0.5135135135135135,
+     "n": 73
+    },
+    {
+     "mixed_mode": "drop",
+     "zmin": 3.0,
+     "dmax_s": 3600.0,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.15923423423423425,
+     "cov": 0.3333333333333333,
+     "yield": 0.6351351351351351,
+     "n": 74
+    },
+    {
+     "mixed_mode": "drop",
+     "zmin": 0.0,
+     "dmax_s": 3600.0,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.15735930735930737,
+     "cov": 0.34684684684684686,
+     "yield": 0.6531531531531531,
+     "n": 77
+    },
+    {
+     "mixed_mode": "drop",
+     "zmin": 30.0,
+     "dmax_s": 7200.0,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.1572139303482587,
+     "cov": 0.30180180180180183,
+     "yield": 0.46396396396396394,
+     "n": 67
+    },
+    {
+     "mixed_mode": "drop",
+     "zmin": 10.0,
+     "dmax_s": 14400.0,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.15652920962199313,
+     "cov": 0.4369369369369369,
+     "yield": 0.9459459459459459,
+     "n": 97
+    },
+    {
+     "mixed_mode": "drop",
+     "zmin": 7.5,
+     "dmax_s": 7200.0,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.15638297872340426,
+     "cov": 0.42342342342342343,
+     "yield": 0.8918918918918919,
+     "n": 94
+    },
+    {
+     "mixed_mode": "drop",
+     "zmin": 10.0,
+     "dmax_s": 3600.0,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.15515151515151515,
+     "cov": 0.24774774774774774,
+     "yield": 0.5225225225225225,
+     "n": 55
+    },
+    {
+     "mixed_mode": "drop",
+     "zmin": 30.0,
+     "dmax_s": null,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.15155555555555555,
+     "cov": 0.33783783783783783,
+     "yield": 0.527027027027027,
+     "n": 75
+    },
+    {
+     "mixed_mode": "drop",
+     "zmin": 7.5,
+     "dmax_s": 14400.0,
+     "K": 4,
+     "tr": "on",
+     "prec": 0.15033003300330033,
+     "cov": 0.45495495495495497,
+     "yield": 0.9954954954954955,
+     "n": 101
+    }
+   ],
+   "n_configs": 112
+  }
+ }
+}

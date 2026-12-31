@@ -1,0 +1,9 @@
+.venv*/
+__pycache__/
+*.pyc
+repro_out/
+code/runs/
+code/data/
+code/models/
+code/third_party/
+code/logs/

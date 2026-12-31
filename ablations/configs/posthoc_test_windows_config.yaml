@@ -1,0 +1,42 @@
+datasets:
+- categories:
+  - Anomaly
+  - Rare Event
+  max_window: 48h
+  mission: mission2
+  mission_dir: ESA-Mission2
+  n_distractors: 4
+  n_events: 197
+  n_gold_max: 5
+  post: 1h
+  pre: 6h
+  rule: 30s
+  tol_s: 300
+  type: esa
+- categories:
+  - Anomaly
+  - Rare Event
+  max_window: 48h
+  mission: mission1
+  mission_dir: ESA-Mission1
+  n_distractors: 4
+  n_events: 54
+  n_gold_max: 5
+  post: 1h
+  pre: 6h
+  rule: 30s
+  tol_s: 300
+  type: esa
+- kinds:
+  - point
+  - trend
+  - range
+  - freq
+  n_samples: 1000
+  n_sensors: 6
+  n_series: 15
+  seed: 3000
+  tol_s: 10
+  type: synthetic
+seed: 1
+split: test

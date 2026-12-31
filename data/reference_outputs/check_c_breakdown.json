@@ -1,0 +1,354 @@
+{
+ "Qwen2.5-3B-Instruct-lora-sft-v2-retrain|lstm_telemanom": {
+  "eligible": 5376,
+  "c_fail": 8,
+  "c_pass_rate": 0.9985119047619048,
+  "reasons": {
+   "channel not named in sentence": {
+    "n": 5,
+    "share_of_c_fail": 0.625
+   },
+   "first sentence timestamp != JSON start": {
+    "n": 3,
+    "share_of_c_fail": 0.375
+   }
+  }
+ },
+ "Qwen2.5-3B-Instruct-lora-sft-v2-retrain|oracle": {
+  "eligible": 5424,
+  "c_fail": 12,
+  "c_pass_rate": 0.9977876106194691,
+  "reasons": {
+   "direction word != JSON direction": {
+    "n": 6,
+    "share_of_c_fail": 0.5
+   },
+   "channel not named in sentence": {
+    "n": 6,
+    "share_of_c_fail": 0.5
+   }
+  }
+ },
+ "Qwen2.5-3B-Instruct-lora-sft-v2-retrain|robust_z": {
+  "eligible": 5553,
+  "c_fail": 42,
+  "c_pass_rate": 0.9924365207995678,
+  "reasons": {
+   "direction word != JSON direction": {
+    "n": 22,
+    "share_of_c_fail": 0.5238095238095238
+   },
+   "channel not named in sentence": {
+    "n": 16,
+    "share_of_c_fail": 0.38095238095238093
+   },
+   "first sentence timestamp != JSON start": {
+    "n": 4,
+    "share_of_c_fail": 0.09523809523809523
+   }
+  }
+ },
+ "Qwen2.5-3B-Instruct|lstm_telemanom": {
+  "eligible": 6911,
+  "c_fail": 1650,
+  "c_pass_rate": 0.7612501808710751,
+  "reasons": {
+   "no timestamp in sentence": {
+    "n": 637,
+    "share_of_c_fail": 0.38606060606060605
+   },
+   "temporal_relation: channel/order text mismatch": {
+    "n": 636,
+    "share_of_c_fail": 0.38545454545454544
+   },
+   "stated z != JSON magnitude": {
+    "n": 89,
+    "share_of_c_fail": 0.05393939393939394
+   },
+   "channel not named in sentence": {
+    "n": 79,
+    "share_of_c_fail": 0.04787878787878788
+   },
+   "direction word != JSON direction": {
+    "n": 65,
+    "share_of_c_fail": 0.03939393939393939
+   },
+   "ONSET-ONLY: sentence gives only the start time": {
+    "n": 63,
+    "share_of_c_fail": 0.038181818181818185
+   },
+   "last sentence timestamp != JSON end (other)": {
+    "n": 33,
+    "share_of_c_fail": 0.02
+   },
+   "first sentence timestamp != JSON start": {
+    "n": 29,
+    "share_of_c_fail": 0.017575757575757574
+   },
+   "JSON start unparseable": {
+    "n": 15,
+    "share_of_c_fail": 0.00909090909090909
+   },
+   "sentence timestamp unparseable": {
+    "n": 4,
+    "share_of_c_fail": 0.0024242424242424242
+   }
+  }
+ },
+ "Qwen2.5-3B-Instruct|oracle": {
+  "eligible": 7496,
+  "c_fail": 1883,
+  "c_pass_rate": 0.7487993596584845,
+  "reasons": {
+   "temporal_relation: channel/order text mismatch": {
+    "n": 866,
+    "share_of_c_fail": 0.4599044078597982
+   },
+   "no timestamp in sentence": {
+    "n": 658,
+    "share_of_c_fail": 0.34944237918215615
+   },
+   "direction word != JSON direction": {
+    "n": 89,
+    "share_of_c_fail": 0.04726500265533723
+   },
+   "stated z != JSON magnitude": {
+    "n": 87,
+    "share_of_c_fail": 0.046202867764206054
+   },
+   "ONSET-ONLY: sentence gives only the start time": {
+    "n": 75,
+    "share_of_c_fail": 0.03983005841741901
+   },
+   "channel not named in sentence": {
+    "n": 72,
+    "share_of_c_fail": 0.038236856080722255
+   },
+   "last sentence timestamp != JSON end (other)": {
+    "n": 20,
+    "share_of_c_fail": 0.010621348911311737
+   },
+   "first sentence timestamp != JSON start": {
+    "n": 13,
+    "share_of_c_fail": 0.006903876792352629
+   },
+   "JSON start unparseable": {
+    "n": 2,
+    "share_of_c_fail": 0.0010621348911311736
+   },
+   "sentence timestamp unparseable": {
+    "n": 1,
+    "share_of_c_fail": 0.0005310674455655868
+   }
+  }
+ },
+ "Qwen2.5-3B-Instruct|robust_z": {
+  "eligible": 6647,
+  "c_fail": 1643,
+  "c_pass_rate": 0.7528208214231984,
+  "reasons": {
+   "temporal_relation: channel/order text mismatch": {
+    "n": 647,
+    "share_of_c_fail": 0.39379184418746194
+   },
+   "no timestamp in sentence": {
+    "n": 588,
+    "share_of_c_fail": 0.3578819233110164
+   },
+   "stated z != JSON magnitude": {
+    "n": 124,
+    "share_of_c_fail": 0.07547169811320754
+   },
+   "ONSET-ONLY: sentence gives only the start time": {
+    "n": 98,
+    "share_of_c_fail": 0.05964698721850274
+   },
+   "direction word != JSON direction": {
+    "n": 83,
+    "share_of_c_fail": 0.0505173463177115
+   },
+   "channel not named in sentence": {
+    "n": 43,
+    "share_of_c_fail": 0.026171637248934874
+   },
+   "first sentence timestamp != JSON start": {
+    "n": 30,
+    "share_of_c_fail": 0.018259281801582473
+   },
+   "last sentence timestamp != JSON end (other)": {
+    "n": 29,
+    "share_of_c_fail": 0.017650639074863056
+   },
+   "JSON start unparseable": {
+    "n": 1,
+    "share_of_c_fail": 0.0006086427267194157
+   }
+  }
+ },
+ "Qwen2.5-7B-Instruct-lora-sft-v2-retrain|lstm_telemanom": {
+  "eligible": 4699,
+  "c_fail": 5,
+  "c_pass_rate": 0.9989359438178336,
+  "reasons": {
+   "channel not named in sentence": {
+    "n": 5,
+    "share_of_c_fail": 1.0
+   }
+  }
+ },
+ "Qwen2.5-7B-Instruct-lora-sft-v2-retrain|oracle": {
+  "eligible": 4706,
+  "c_fail": 5,
+  "c_pass_rate": 0.998937526561836,
+  "reasons": {
+   "temporal_relation: channel/order text mismatch": {
+    "n": 4,
+    "share_of_c_fail": 0.8
+   },
+   "channel not named in sentence": {
+    "n": 1,
+    "share_of_c_fail": 0.2
+   }
+  }
+ },
+ "Qwen2.5-7B-Instruct-lora-sft-v2-retrain|robust_z": {
+  "eligible": 4580,
+  "c_fail": 20,
+  "c_pass_rate": 0.9956331877729258,
+  "reasons": {
+   "channel not named in sentence": {
+    "n": 16,
+    "share_of_c_fail": 0.8
+   },
+   "direction word != JSON direction": {
+    "n": 3,
+    "share_of_c_fail": 0.15
+   },
+   "first sentence timestamp != JSON start": {
+    "n": 1,
+    "share_of_c_fail": 0.05
+   }
+  }
+ },
+ "Qwen2.5-7B-Instruct|lstm_telemanom": {
+  "eligible": 7037,
+  "c_fail": 4781,
+  "c_pass_rate": 0.3205911610061105,
+  "reasons": {
+   "ONSET-ONLY: sentence gives only the start time": {
+    "n": 2674,
+    "share_of_c_fail": 0.5592972181551976
+   },
+   "no timestamp in sentence": {
+    "n": 1707,
+    "share_of_c_fail": 0.35703827651119013
+   },
+   "temporal_relation: channel/order text mismatch": {
+    "n": 171,
+    "share_of_c_fail": 0.03576657603011922
+   },
+   "channel not named in sentence": {
+    "n": 163,
+    "share_of_c_fail": 0.03409328592344698
+   },
+   "JSON start unparseable": {
+    "n": 29,
+    "share_of_c_fail": 0.006065676636686885
+   },
+   "last sentence timestamp != JSON end (other)": {
+    "n": 19,
+    "share_of_c_fail": 0.00397406400334658
+   },
+   "first sentence timestamp != JSON start": {
+    "n": 18,
+    "share_of_c_fail": 0.0037649027400125496
+   }
+  }
+ },
+ "Qwen2.5-7B-Instruct|oracle": {
+  "eligible": 8220,
+  "c_fail": 5646,
+  "c_pass_rate": 0.31313868613138685,
+  "reasons": {
+   "ONSET-ONLY: sentence gives only the start time": {
+    "n": 3311,
+    "share_of_c_fail": 0.5864328728303223
+   },
+   "no timestamp in sentence": {
+    "n": 1635,
+    "share_of_c_fail": 0.2895855472901169
+   },
+   "channel not named in sentence": {
+    "n": 353,
+    "share_of_c_fail": 0.06252213956783563
+   },
+   "temporal_relation: channel/order text mismatch": {
+    "n": 275,
+    "share_of_c_fail": 0.048707049238398865
+   },
+   "JSON start unparseable": {
+    "n": 28,
+    "share_of_c_fail": 0.00495926319518243
+   },
+   "first sentence timestamp != JSON start": {
+    "n": 21,
+    "share_of_c_fail": 0.0037194473963868225
+   },
+   "last sentence timestamp != JSON end (other)": {
+    "n": 14,
+    "share_of_c_fail": 0.002479631597591215
+   },
+   "direction word != JSON direction": {
+    "n": 6,
+    "share_of_c_fail": 0.0010626992561105207
+   },
+   "sentence timestamp unparseable": {
+    "n": 3,
+    "share_of_c_fail": 0.0005313496280552603
+   }
+  }
+ },
+ "Qwen2.5-7B-Instruct|robust_z": {
+  "eligible": 8038,
+  "c_fail": 5394,
+  "c_pass_rate": 0.32893754665339636,
+  "reasons": {
+   "ONSET-ONLY: sentence gives only the start time": {
+    "n": 2869,
+    "share_of_c_fail": 0.531887282165369
+   },
+   "no timestamp in sentence": {
+    "n": 2040,
+    "share_of_c_fail": 0.3781979977753059
+   },
+   "channel not named in sentence": {
+    "n": 185,
+    "share_of_c_fail": 0.034297367445309604
+   },
+   "temporal_relation: channel/order text mismatch": {
+    "n": 183,
+    "share_of_c_fail": 0.0339265850945495
+   },
+   "last sentence timestamp != JSON end (other)": {
+    "n": 65,
+    "share_of_c_fail": 0.012050426399703374
+   },
+   "first sentence timestamp != JSON start": {
+    "n": 27,
+    "share_of_c_fail": 0.005005561735261402
+   },
+   "JSON start unparseable": {
+    "n": 14,
+    "share_of_c_fail": 0.0025954764553207266
+   },
+   "direction word != JSON direction": {
+    "n": 10,
+    "share_of_c_fail": 0.0018539117538005192
+   },
+   "sentence timestamp unparseable": {
+    "n": 1,
+    "share_of_c_fail": 0.0001853911753800519
+   }
+  }
+ }
+}

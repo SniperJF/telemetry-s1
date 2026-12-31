@@ -1,0 +1,52 @@
+{
+ "args": {
+  "data": "runs/smoke_item4/sft/sft_train.jsonl",
+  "val": "runs/smoke_item4/sft/sft_val.jsonl",
+  "base": "models/Qwen2.5-3B-Instruct",
+  "out": "runs/smoke_item4/lora",
+  "merged_out": "runs/smoke_item4/merged",
+  "epochs": 1,
+  "lr": 0.0001,
+  "rank": 16,
+  "alpha": 32,
+  "dropout": 0.05,
+  "max_len": 4096,
+  "tokens_per_batch": 4096,
+  "grad_accum": 1,
+  "warmup": 0.03,
+  "seed": 0,
+  "max_steps": 2,
+  "max_examples": 3,
+  "device": "cpu",
+  "log_every": 1,
+  "tag": "smoke",
+  "no_merge": false
+ },
+ "device": "cpu",
+ "dtype": "torch.float32",
+ "n_train_examples": 3,
+ "n_val_examples": 2,
+ "n_truncated": 0,
+ "n_dropped": 0,
+ "tokens_per_epoch": 4716,
+ "trainable_params": 29933568,
+ "total_params": 3115872256,
+ "steps": 2,
+ "total_steps_planned": 2,
+ "val_loss_history": [
+  {
+   "epoch": 0,
+   "step": 2,
+   "val_loss": 0.28640487790107727
+  }
+ ],
+ "train_wall_h": 0.05482535143693288,
+ "total_wall_h": 0.05660912169350518,
+ "merged": {
+  "path": "runs/smoke_item4/merged",
+  "n_safetensors": 3
+ },
+ "data_sha256": "87031806b417b32ef7f92432b90e2b9ce29bc7303466c47c331a24f3971823dc",
+ "start_utc": "2026-11-15T18:31:40.326599+00:00",
+ "end_utc": "2026-11-15T18:35:04.119977+00:00"
+}

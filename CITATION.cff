@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Telemetry S1: code and analysis release"
+type: software
+authors:
+  - family-names: "Fonseca Cacho"
+    given-names: "Jorge Ramón"
+    affiliation: "University of Nevada, Las Vegas"
+repository-code: "https://github.com/SniperJF/telemetry-s1"
+url: "https://github.com/SniperJF/telemetry-s1"
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "Matched-Yield Comparisons of Small Language Models and Copy Scripts for Checkable Telemetry Anomaly Explanations"
+  authors:
+    - family-names: "Fonseca Cacho"
+      given-names: "Jorge Ramón"
+      affiliation: "University of Nevada, Las Vegas"

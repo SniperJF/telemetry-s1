@@ -1,0 +1,45 @@
+# Item 4: LoRA SFT data. TRAIN split only (chronological, data/splits/*.train.index.json). Never dev, never locked test.
+seed: 11
+split: train
+datasets:
+  - type: esa
+    mission: mission2
+    mission_dir: ESA-Mission2
+    rule: 30s
+    categories: [Anomaly, Rare Event]
+    n_events: 1000         # all train events (302 listed; fewer survive the window loader)
+    n_gold_max: 5
+    n_distractors: 4
+    pre: 6h
+    post: 1h
+    max_window: 48h
+    tol_s: 300
+  - type: esa
+    mission: mission1
+    mission_dir: ESA-Mission1
+    rule: 30s
+    categories: [Anomaly, Rare Event]
+    n_events: 1000         # all train events (109 listed)
+    n_gold_max: 5
+    n_distractors: 4
+    pre: 6h
+    post: 1h
+    max_window: 48h
+    tol_s: 300
+  - type: synthetic
+    kinds: [point, trend, range, freq]
+    n_series: 15
+    seed: 7000             # disjoint from eval synthetic (seed 1000..1014) and LSTM-train synthetic (5000..5029)
+    n_sensors: 6
+    n_samples: 1000
+    tol_s: 10
+detectors: [oracle, robust_z, lstm_telemanom]
+detector: {thr: 5.0, window: 31, merge_gap: 10, min_len: 2}
+conditions:
+  - {condition: table_cite, abstain: false}
+  - {condition: table_cite, abstain: true}
+perturbation: {n_events: 1000, contradict_target: strongest_directed}
+raw_points: 40
+val_frac: 0.05            # SFT-internal held-out (TRAIN-split events) for loss monitoring only
+max_obs_claims: 4
+max_temporal_claims: 1

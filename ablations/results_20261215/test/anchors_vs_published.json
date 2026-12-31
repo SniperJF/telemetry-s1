@@ -1,0 +1,510 @@
+{
+ "cells": [
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "det": "oracle",
+   "cond": "free_text+abstain",
+   "published": [
+    0.016,
+    0.013,
+    0.02
+   ],
+   "regen": {
+    "mean": 0.0164547544266162,
+    "lo": 0.013139476259737538,
+    "hi": 0.01996742913262838,
+    "n_events": 300
+   },
+   "match": true,
+   "primary": true
+  },
+  {
+   "model": "Qwen2.5-7B-Instruct",
+   "det": "oracle",
+   "cond": "free_text+abstain",
+   "published": [
+    0.023,
+    0.019,
+    0.027
+   ],
+   "regen": {
+    "mean": 0.02269971282636187,
+    "lo": 0.018667288507353347,
+    "hi": 0.026998034945358428,
+    "n_events": 300
+   },
+   "match": true,
+   "primary": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "det": "oracle",
+   "cond": "free_text",
+   "published": [
+    0.025,
+    0.021,
+    0.029
+   ],
+   "regen": {
+    "mean": 0.024885659688845277,
+    "lo": 0.02115043870451088,
+    "hi": 0.028890005073174265,
+    "n_events": 300
+   },
+   "match": true,
+   "primary": true
+  },
+  {
+   "model": "Qwen2.5-7B-Instruct",
+   "det": "oracle",
+   "cond": "free_text",
+   "published": [
+    0.024,
+    0.02,
+    0.029
+   ],
+   "regen": {
+    "mean": 0.024122522825983064,
+    "lo": 0.019726900279586877,
+    "hi": 0.028724004883178167,
+    "n_events": 300
+   },
+   "match": true,
+   "primary": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "det": "lstm_telemanom",
+   "cond": "table_cite+abstain",
+   "published": [
+    0.106,
+    0.091,
+    0.121
+   ],
+   "regen": {
+    "mean": 0.11528562455433203,
+    "lo": 0.09975748135399495,
+    "hi": 0.1316557319129598,
+    "n_events": 294
+   },
+   "match": true,
+   "primary": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct-lora-sft-v2",
+   "det": "lstm_telemanom",
+   "cond": "table_cite+abstain",
+   "published": [
+    0.112,
+    0.095,
+    0.129
+   ],
+   "regen": {
+    "mean": 0.1146608115995871,
+    "lo": 0.09434677292032734,
+    "hi": 0.13673391218884418,
+    "n_events": 294
+   },
+   "match": true,
+   "primary": true
+  },
+  {
+   "model": "Qwen2.5-7B-Instruct",
+   "det": "lstm_telemanom",
+   "cond": "table_cite+abstain",
+   "published": [
+    0.1,
+    0.085,
+    0.115
+   ],
+   "regen": {
+    "mean": 0.10725788132250716,
+    "lo": 0.09030587232117843,
+    "hi": 0.12396596089410712,
+    "n_events": 294
+   },
+   "match": true,
+   "primary": true
+  },
+  {
+   "model": "Qwen2.5-7B-Instruct-lora-sft-v2",
+   "det": "lstm_telemanom",
+   "cond": "table_cite+abstain",
+   "published": [
+    0.114,
+    0.089,
+    0.138
+   ],
+   "regen": {
+    "mean": 0.12320818999019693,
+    "lo": 0.09949435760638181,
+    "hi": 0.14841915613541912,
+    "n_events": 289
+   },
+   "match": true,
+   "primary": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "det": "oracle",
+   "cond": "table_cite+abstain",
+   "published": [
+    0.446,
+    0.424,
+    0.468
+   ],
+   "regen": {
+    "mean": 0.44643654322592674,
+    "lo": 0.4243092162387967,
+    "hi": 0.46736822304566306,
+    "n_events": 292
+   },
+   "match": true,
+   "primary": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct-lora-sft-v2",
+   "det": "oracle",
+   "cond": "table_cite+abstain",
+   "published": [
+    0.693,
+    0.665,
+    0.72
+   ],
+   "regen": {
+    "mean": 0.7005612886606036,
+    "lo": 0.6730850967430589,
+    "hi": 0.7273152505472711,
+    "n_events": 292
+   },
+   "match": true,
+   "primary": true
+  },
+  {
+   "model": "Qwen2.5-7B-Instruct",
+   "det": "oracle",
+   "cond": "table_cite+abstain",
+   "published": [
+    0.582,
+    0.559,
+    0.604
+   ],
+   "regen": {
+    "mean": 0.5818591266336081,
+    "lo": 0.5592307779635818,
+    "hi": 0.6038678870994371,
+    "n_events": 292
+   },
+   "match": true,
+   "primary": true
+  },
+  {
+   "model": "Qwen2.5-7B-Instruct-lora-sft-v2",
+   "det": "oracle",
+   "cond": "table_cite+abstain",
+   "published": [
+    0.78,
+    0.753,
+    0.807
+   ],
+   "regen": {
+    "mean": 0.7537232844792982,
+    "lo": 0.7256181266232813,
+    "hi": 0.780763263877525,
+    "n_events": 291
+   },
+   "match": true,
+   "primary": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "det": "robust_z",
+   "cond": "table_cite+abstain",
+   "published": [
+    0.337,
+    0.312,
+    0.363
+   ],
+   "regen": {
+    "mean": 0.33705087509194054,
+    "lo": 0.3121153323595055,
+    "hi": 0.36281945439770075,
+    "n_events": 265
+   },
+   "match": true,
+   "primary": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct-lora-sft-v2",
+   "det": "robust_z",
+   "cond": "table_cite+abstain",
+   "published": [
+    0.437,
+    0.403,
+    0.472
+   ],
+   "regen": {
+    "mean": 0.44033567757821507,
+    "lo": 0.4062048545596066,
+    "hi": 0.47381786849282753,
+    "n_events": 265
+   },
+   "match": true,
+   "primary": true
+  },
+  {
+   "model": "Qwen2.5-7B-Instruct",
+   "det": "robust_z",
+   "cond": "table_cite+abstain",
+   "published": [
+    0.421,
+    0.394,
+    0.449
+   ],
+   "regen": {
+    "mean": 0.42145776336952806,
+    "lo": 0.39497042829277845,
+    "hi": 0.44931742174153383,
+    "n_events": 265
+   },
+   "match": true,
+   "primary": true
+  },
+  {
+   "model": "Qwen2.5-7B-Instruct-lora-sft-v2",
+   "det": "robust_z",
+   "cond": "table_cite+abstain",
+   "published": [
+    0.533,
+    0.494,
+    0.572
+   ],
+   "regen": {
+    "mean": 0.5112839976824651,
+    "lo": 0.4735351439039178,
+    "hi": 0.5467866461089641,
+    "n_events": 261
+   },
+   "match": true,
+   "primary": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "det": "lstm_telemanom",
+   "cond": "table_cite",
+   "published": [
+    0.103,
+    0.09,
+    0.116
+   ],
+   "regen": {
+    "mean": 0.11153117165021927,
+    "lo": 0.09747728351895019,
+    "hi": 0.1262623309073139,
+    "n_events": 294
+   },
+   "match": true,
+   "primary": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct-lora-sft-v2",
+   "det": "lstm_telemanom",
+   "cond": "table_cite",
+   "published": [
+    0.111,
+    0.093,
+    0.131
+   ],
+   "regen": {
+    "mean": 0.11348289843187802,
+    "lo": 0.09299672195718113,
+    "hi": 0.13547861238975184,
+    "n_events": 294
+   },
+   "match": true,
+   "primary": true
+  },
+  {
+   "model": "Qwen2.5-7B-Instruct",
+   "det": "lstm_telemanom",
+   "cond": "table_cite",
+   "published": [
+    0.085,
+    0.072,
+    0.098
+   ],
+   "regen": {
+    "mean": 0.09424942036236554,
+    "lo": 0.08028460596137667,
+    "hi": 0.1082432309790753,
+    "n_events": 294
+   },
+   "match": true,
+   "primary": true
+  },
+  {
+   "model": "Qwen2.5-7B-Instruct-lora-sft-v2",
+   "det": "lstm_telemanom",
+   "cond": "table_cite",
+   "published": [
+    0.111,
+    0.09,
+    0.133
+   ],
+   "regen": {
+    "mean": 0.1303938806516126,
+    "lo": 0.10818200659910282,
+    "hi": 0.15453434539559968,
+    "n_events": 291
+   },
+   "match": true,
+   "primary": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "det": "oracle",
+   "cond": "table_cite",
+   "published": [
+    0.384,
+    0.365,
+    0.402
+   ],
+   "regen": {
+    "mean": 0.3837951800154661,
+    "lo": 0.3647164384787773,
+    "hi": 0.40134084221375216,
+    "n_events": 292
+   },
+   "match": true,
+   "primary": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct-lora-sft-v2",
+   "det": "oracle",
+   "cond": "table_cite",
+   "published": [
+    0.689,
+    0.661,
+    0.716
+   ],
+   "regen": {
+    "mean": 0.692207012926191,
+    "lo": 0.6649368877729323,
+    "hi": 0.7196795030977394,
+    "n_events": 292
+   },
+   "match": true,
+   "primary": true
+  },
+  {
+   "model": "Qwen2.5-7B-Instruct",
+   "det": "oracle",
+   "cond": "table_cite",
+   "published": [
+    0.489,
+    0.472,
+    0.508
+   ],
+   "regen": {
+    "mean": 0.4894503901214056,
+    "lo": 0.47166768183620433,
+    "hi": 0.5075778252684046,
+    "n_events": 292
+   },
+   "match": true,
+   "primary": true
+  },
+  {
+   "model": "Qwen2.5-7B-Instruct-lora-sft-v2",
+   "det": "oracle",
+   "cond": "table_cite",
+   "published": [
+    0.771,
+    0.744,
+    0.798
+   ],
+   "regen": {
+    "mean": 0.7448678731212978,
+    "lo": 0.7174032521892111,
+    "hi": 0.7720998811088708,
+    "n_events": 292
+   },
+   "match": true,
+   "primary": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "det": "robust_z",
+   "cond": "table_cite",
+   "published": [
+    0.27,
+    0.25,
+    0.291
+   ],
+   "regen": {
+    "mean": 0.270140204177093,
+    "lo": 0.25008314044343455,
+    "hi": 0.29060740577483674,
+    "n_events": 265
+   },
+   "match": true,
+   "primary": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct-lora-sft-v2",
+   "det": "robust_z",
+   "cond": "table_cite",
+   "published": [
+    0.428,
+    0.394,
+    0.461
+   ],
+   "regen": {
+    "mean": 0.4304032651896137,
+    "lo": 0.3973867314422947,
+    "hi": 0.46295539700208116,
+    "n_events": 265
+   },
+   "match": true,
+   "primary": true
+  },
+  {
+   "model": "Qwen2.5-7B-Instruct",
+   "det": "robust_z",
+   "cond": "table_cite",
+   "published": [
+    0.351,
+    0.328,
+    0.374
+   ],
+   "regen": {
+    "mean": 0.35113779394080713,
+    "lo": 0.32761482821340987,
+    "hi": 0.37465768564025115,
+    "n_events": 265
+   },
+   "match": true,
+   "primary": true
+  },
+  {
+   "model": "Qwen2.5-7B-Instruct-lora-sft-v2",
+   "det": "robust_z",
+   "cond": "table_cite",
+   "published": [
+    0.516,
+    0.477,
+    0.552
+   ],
+   "regen": {
+    "mean": 0.49907093678692493,
+    "lo": 0.46188027573404933,
+    "hi": 0.5356102159224057,
+    "n_events": 265
+   },
+   "match": true,
+   "primary": true
+  }
+ ],
+ "primary_fail": [],
+ "pass": true
+}

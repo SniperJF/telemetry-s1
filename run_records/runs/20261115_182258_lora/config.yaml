@@ -1,0 +1,34 @@
+conditions:
+- abstain: false
+  condition: table_cite
+- abstain: true
+  condition: table_cite
+datasets: []
+detector:
+  merge_gap: 10
+  min_len: 2
+  thr: 5.0
+  window: 31
+detectors:
+- oracle
+- robust_z
+- lstm_telemanom
+llm_seeds:
+- 0
+- 1
+- 2
+models:
+- gpu_mem: 0.9
+  max_model_len: 8192
+  name: Qwen2.5-7B-Instruct-lora-sft
+- gpu_mem: 0.9
+  max_model_len: 8192
+  name: Qwen2.5-3B-Instruct-lora-sft
+n_samples: 8
+perturbation:
+  contradict_target: strongest_directed
+  n_events: 1000
+raw_points: 40
+seed: 1
+split: dev
+temperature: 0.7

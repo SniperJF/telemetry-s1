@@ -1,0 +1,290 @@
+{
+ "wrong": [
+  {
+   "name": "wrong channel for E1",
+   "rejected": true,
+   "reasons": [
+    "CHANNEL_MISMATCH"
+   ]
+  },
+  {
+   "name": "nonexistent id",
+   "rejected": true,
+   "reasons": [
+    "BAD_ID"
+   ]
+  },
+  {
+   "name": "no citation",
+   "rejected": true,
+   "reasons": [
+    "NO_CITATION"
+   ]
+  },
+  {
+   "name": "time far outside (hours before)",
+   "rejected": true,
+   "reasons": [
+    "TIME_OUTSIDE"
+   ]
+  },
+  {
+   "name": "end time far after",
+   "rejected": true,
+   "reasons": [
+    "TIME_OUTSIDE"
+   ]
+  },
+  {
+   "name": "wrong direction E1",
+   "rejected": true,
+   "reasons": [
+    "DIRECTION_MISMATCH"
+   ]
+  },
+  {
+   "name": "wrong direction E2",
+   "rejected": true,
+   "reasons": [
+    "DIRECTION_MISMATCH"
+   ]
+  },
+  {
+   "name": "magnitude way too small",
+   "rejected": true,
+   "reasons": [
+    "MAGNITUDE_OFF"
+   ]
+  },
+  {
+   "name": "magnitude way too large",
+   "rejected": true,
+   "reasons": [
+    "MAGNITUDE_OFF"
+   ]
+  },
+  {
+   "name": "signed magnitude contradicts direction",
+   "rejected": true,
+   "reasons": [
+    "DIRECTION_MISMATCH"
+   ]
+  },
+  {
+   "name": "ordering reversed",
+   "rejected": true,
+   "reasons": [
+    "ORDERING_WRONG"
+   ]
+  },
+  {
+   "name": "ordering with uncited channel",
+   "rejected": true,
+   "reasons": [
+    "ORDERING_UNCITED"
+   ]
+  },
+  {
+   "name": "ordering nonexistent channel",
+   "rejected": true,
+   "reasons": [
+    "ORDERING_UNCITED"
+   ]
+  },
+  {
+   "name": "ordering reversed E3 before E1",
+   "rejected": true,
+   "reasons": [
+    "ORDERING_WRONG"
+   ]
+  },
+  {
+   "name": "root cause asserted unhedged",
+   "rejected": true,
+   "reasons": [
+    "ROOT_CAUSE_UNSUPPORTED"
+   ]
+  },
+  {
+   "name": "root cause hedged but high confidence",
+   "rejected": true,
+   "reasons": [
+    "ROOT_CAUSE_UNSUPPORTED"
+   ]
+  },
+  {
+   "name": "root cause unhedged low conf",
+   "rejected": true,
+   "reasons": [
+    "ROOT_CAUSE_UNSUPPORTED"
+   ]
+  },
+  {
+   "name": "observation wrong channel citing two rows",
+   "rejected": true,
+   "reasons": [
+    "CHANNEL_MISMATCH"
+   ]
+  },
+  {
+   "name": "time outside just beyond tol (3 min before start)",
+   "rejected": true,
+   "reasons": [
+    "TIME_OUTSIDE"
+   ]
+  },
+  {
+   "name": "missing channel field",
+   "rejected": true,
+   "reasons": [
+    "MISSING_FIELDS"
+   ]
+  }
+ ],
+ "correct": [
+  {
+   "name": "exact E1",
+   "passed": true,
+   "reasons": [
+    "OK"
+   ]
+  },
+  {
+   "name": "E1 within tol start",
+   "passed": true,
+   "reasons": [
+    "OK"
+   ]
+  },
+  {
+   "name": "E1 no times",
+   "passed": true,
+   "reasons": [
+    "OK"
+   ]
+  },
+  {
+   "name": "E1 no magnitude",
+   "passed": true,
+   "reasons": [
+    "OK"
+   ]
+  },
+  {
+   "name": "E1 no direction",
+   "passed": true,
+   "reasons": [
+    "OK"
+   ]
+  },
+  {
+   "name": "E1 magnitude at 0.5x",
+   "passed": true,
+   "reasons": [
+    "OK"
+   ]
+  },
+  {
+   "name": "E1 magnitude at 2x",
+   "passed": true,
+   "reasons": [
+    "OK"
+   ]
+  },
+  {
+   "name": "E2 exact",
+   "passed": true,
+   "reasons": [
+    "OK"
+   ]
+  },
+  {
+   "name": "E2 unsigned magnitude",
+   "passed": true,
+   "reasons": [
+    "OK"
+   ]
+  },
+  {
+   "name": "E2 sub-window",
+   "passed": true,
+   "reasons": [
+    "OK"
+   ]
+  },
+  {
+   "name": "E3 mixed accepts up",
+   "passed": true,
+   "reasons": [
+    "OK"
+   ]
+  },
+  {
+   "name": "E3 mixed accepts down",
+   "passed": true,
+   "reasons": [
+    "OK"
+   ]
+  },
+  {
+   "name": "E3 mixed label",
+   "passed": true,
+   "reasons": [
+    "OK"
+   ]
+  },
+  {
+   "name": "obs citing extra correct rows",
+   "passed": true,
+   "reasons": [
+    "OK"
+   ]
+  },
+  {
+   "name": "ordering E1 before E2",
+   "passed": true,
+   "reasons": [
+    "OK"
+   ]
+  },
+  {
+   "name": "ordering E1 before E3",
+   "passed": true,
+   "reasons": [
+    "OK"
+   ]
+  },
+  {
+   "name": "ordering E2 before E3",
+   "passed": true,
+   "reasons": [
+    "OK"
+   ]
+  },
+  {
+   "name": "hedged hypothesis low conf",
+   "passed": true,
+   "reasons": [
+    "HEDGED_HYPOTHESIS"
+   ]
+  },
+  {
+   "name": "abstain",
+   "passed": true,
+   "reasons": [
+    "ABSTAIN_OK"
+   ]
+  },
+  {
+   "name": "E1 end exactly at tol",
+   "passed": true,
+   "reasons": [
+    "OK"
+   ]
+  }
+ ],
+ "rejection_rate_on_wrong": 1.0,
+ "false_rejection_rate_on_correct": 0.0,
+ "n_wrong": 20,
+ "n_correct": 20
+}

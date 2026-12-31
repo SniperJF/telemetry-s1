@@ -1,0 +1,35 @@
+{
+ "oracle": {
+  "items": 292,
+  "filter_abstentions": 23,
+  "theta": {
+   "mixed_mode": "keep",
+   "zmin": 0.0,
+   "dmax_s": 14400.0,
+   "K": 1000,
+   "tr": "on"
+  }
+ },
+ "robust_z": {
+  "items": 265,
+  "filter_abstentions": 10,
+  "theta": {
+   "mixed_mode": "keep",
+   "zmin": 0.0,
+   "dmax_s": 1200.0,
+   "K": 1,
+   "tr": "on"
+  }
+ },
+ "lstm_telemanom": {
+  "items": 294,
+  "filter_abstentions": 2,
+  "theta": {
+   "mixed_mode": "keep",
+   "zmin": 0.0,
+   "dmax_s": 7200.0,
+   "K": 3,
+   "tr": "on"
+  }
+ }
+}

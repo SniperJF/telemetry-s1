@@ -1,0 +1,9 @@
+Paused 2026-12-15 09:35:44 UTC (01:35:44 PT) on request: GPU 0 on the GPU server goes to the authors for about 2 h.
+Killed by PID: run_ablation.py 3524491 and VLLM::EngineCore 3530458. Chain dev_chain.sh exited (rc=143 -> DEV_FAILED marker).
+GPU 0 after kill: 0 MiB, no compute processes.
+Progress: NO dev model x seed completed. Interrupted: dev Qwen2.5-7B-Instruct seed 0 at 35648/44320 outputs (80%); raw jsonl is only written
+when a model x seed finishes, so that partial generation is lost and must be rerun from scratch (~30 min).
+Completed and saved: smoke run only (runs/abl_smoke_dev, Qwen2.5-7B-Instruct seed 0, first 2 dev events, 52 prompts, all conditions).
+Resume (only when GPU 0 is fully idle and the authors says resume):
+  tmux new-session -d -s dv-ts1abl-dev "G=0 bash server_work/telemetry_s1_ablations_20261215/code/dev_chain.sh > server_work/telemetry_s1_ablations_20261215/logs/dev_chain_outer.log 2>&1"
+The chain skips model x seed whose raw_<model>_seed<k>.jsonl exists, waits for a fully idle GPU before each generation.

@@ -1,0 +1,17 @@
+DEV_CHAIN_START gpu0 2026-12-15T09:08:21Z
+DEV Qwen2.5-7B-Instruct seed0 rc=143 2026-12-15T09:35:44Z
+DEV_FAILED Qwen2.5-7B-Instruct seed0 rc=143 2026-12-15T09:35:44Z
+DEV_CHAIN_START gpu0 2026-12-15T10:00:08Z
+DEV Qwen2.5-7B-Instruct seed0 rc=0 2026-12-15T10:33:09Z
+DEV Qwen2.5-7B-Instruct seed1 rc=0 2026-12-15T11:05:54Z
+DEV Qwen2.5-7B-Instruct seed2 rc=0 2026-12-15T11:38:32Z
+DEV Qwen2.5-7B-Instruct-lora-sft-v2-retrain seed0 rc=0 2026-12-15T12:10:15Z
+DEV Qwen2.5-7B-Instruct-lora-sft-v2-retrain seed1 rc=0 2026-12-15T12:41:07Z
+DEV Qwen2.5-7B-Instruct-lora-sft-v2-retrain seed2 rc=0 2026-12-15T13:11:47Z
+DEV Qwen2.5-3B-Instruct seed0 rc=0 2026-12-15T13:32:45Z
+DEV Qwen2.5-3B-Instruct seed1 rc=0 2026-12-15T13:52:59Z
+DEV Qwen2.5-3B-Instruct seed2 rc=0 2026-12-15T14:13:13Z
+DEV Qwen2.5-3B-Instruct-lora-sft-v2-retrain seed0 rc=0 2026-12-15T14:33:05Z
+DEV Qwen2.5-3B-Instruct-lora-sft-v2-retrain seed1 rc=0 2026-12-15T14:52:28Z
+DEV Qwen2.5-3B-Instruct-lora-sft-v2-retrain seed2 rc=0 2026-12-15T15:11:37Z
+DEV_CHAIN_END 2026-12-15T15:11:37Z

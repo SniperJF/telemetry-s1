@@ -1,0 +1,19 @@
+# Task 3b detector sensitivity, DEV only (same 223 dev windows as the scale run, reused from run 2). table_cite+abstain,
+# perturb none, n=8 T=0.7, seeds 0-2. Plain "robust_z"/"lstm_telemanom" = frozen defaults (thr 5; NDT span 5, buffer 100, p 0.13).
+seed: 1
+split: dev
+n_samples: 8
+temperature: 0.7
+llm_seeds: [0, 1, 2]
+datasets: []
+detectors: [robust_z@thr=3.0, robust_z@thr=4.0, robust_z, robust_z@thr=6.0, robust_z@thr=7.0,
+            lstm_telemanom, lstm_telemanom@smoothing_span=10, lstm_telemanom@smoothing_span=30, lstm_telemanom@smoothing_span=105,
+            lstm_telemanom@p=0.05, lstm_telemanom@p=0.3]
+detector: {thr: 5.0, window: 31, merge_gap: 10, min_len: 2}
+conditions:
+  - {condition: table_cite, abstain: true}
+perturbation: {}
+raw_points: 40
+models:
+  - {name: Qwen2.5-7B-Instruct, max_model_len: 8192, gpu_mem: 0.90}
+  - {name: Qwen2.5-7B-Instruct-lora-sft-v2, max_model_len: 8192, gpu_mem: 0.9}

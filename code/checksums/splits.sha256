@@ -1,0 +1,6 @@
+7e0ccf90e0359aa60d94609babb12be9bddb7f51c7cb4d724464dfd5c284e54d  data/splits/mission1.test.index.json
+8cf63f0be584eaf5d936f740b958af73715632ae71392cab024d8030490bbf49  data/splits/mission2.test.index.json
+a75e1f3674fa9109a4e0676444cef7f90f0a301efbd18a77012d7176329289ef  data/splits/opssat.test.index.json
+ca66265acf04f1078f298c7378270fa7aef6907ce065070ee3333b647090dcf6  data/splits/mission1.train.index.json
+9bfea278a31e988414c6ed4082120e02c74765b2bc1bf7fd80530492208c34e3  data/splits/mission2.train.index.json
+abb8e1b22301420fad212373c132e2a00662ff68813b0404c64413c26cdb4150  data/splits/opssat.train.index.json

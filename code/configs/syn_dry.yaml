@@ -1,0 +1,19 @@
+seed: 0
+split: dev
+datasets:
+  - type: synthetic
+    kinds: [point, trend, range, freq]
+    n_series: 3
+    seed: 42
+    n_sensors: 6
+    n_samples: 1000
+    tol_s: 10
+detectors: [oracle, robust_z]
+detector: {thr: 5.0, window: 31, merge_gap: 10, min_len: 2}
+conditions:
+  - {condition: free_text, abstain: true}
+  - {condition: table_cite, abstain: true}
+perturbation: {n_events: 5}
+raw_points: 40
+models:
+  - {name: Qwen2.5-7B-Instruct}

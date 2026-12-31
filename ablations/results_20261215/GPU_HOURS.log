@@ -1,0 +1,78 @@
+smoke gpu0 start 2026-12-15T08:59:25Z
+smoke gpu0 end 2026-12-15T09:01:27Z rc=1
+smoke2 gpu0 start 2026-12-15T09:06:07Z
+smoke2 gpu0 end 2026-12-15T09:07:44Z rc=0 wall_s=97
+dev Qwen2.5-7B-Instruct seed0 gpu0 start 2026-12-15T09:08:21Z
+dev Qwen2.5-7B-Instruct seed0 gpu0 end 2026-12-15T09:35:44Z rc=143
+dev Qwen2.5-7B-Instruct seed0 gpu0 start 2026-12-15T10:00:08Z
+dev Qwen2.5-7B-Instruct seed0 gpu0 end 2026-12-15T10:33:09Z rc=0
+dev Qwen2.5-7B-Instruct seed1 gpu0 start 2026-12-15T10:33:09Z
+dev Qwen2.5-7B-Instruct seed1 gpu0 end 2026-12-15T11:05:54Z rc=0
+dev Qwen2.5-7B-Instruct seed2 gpu0 start 2026-12-15T11:05:54Z
+dev Qwen2.5-7B-Instruct seed2 gpu0 end 2026-12-15T11:38:32Z rc=0
+dev Qwen2.5-7B-Instruct-lora-sft-v2-retrain seed0 gpu0 start 2026-12-15T11:38:32Z
+dev Qwen2.5-7B-Instruct-lora-sft-v2-retrain seed0 gpu0 end 2026-12-15T12:10:15Z rc=0
+dev Qwen2.5-7B-Instruct-lora-sft-v2-retrain seed1 gpu0 start 2026-12-15T12:10:15Z
+dev Qwen2.5-7B-Instruct-lora-sft-v2-retrain seed1 gpu0 end 2026-12-15T12:41:07Z rc=0
+dev Qwen2.5-7B-Instruct-lora-sft-v2-retrain seed2 gpu0 start 2026-12-15T12:41:07Z
+dev Qwen2.5-7B-Instruct-lora-sft-v2-retrain seed2 gpu0 end 2026-12-15T13:11:47Z rc=0
+dev Qwen2.5-3B-Instruct seed0 gpu0 start 2026-12-15T13:11:47Z
+dev Qwen2.5-3B-Instruct seed0 gpu0 end 2026-12-15T13:32:45Z rc=0
+dev Qwen2.5-3B-Instruct seed1 gpu0 start 2026-12-15T13:32:45Z
+dev Qwen2.5-3B-Instruct seed1 gpu0 end 2026-12-15T13:52:59Z rc=0
+dev Qwen2.5-3B-Instruct seed2 gpu0 start 2026-12-15T13:52:59Z
+dev Qwen2.5-3B-Instruct seed2 gpu0 end 2026-12-15T14:13:13Z rc=0
+dev Qwen2.5-3B-Instruct-lora-sft-v2-retrain seed0 gpu0 start 2026-12-15T14:13:13Z
+dev Qwen2.5-3B-Instruct-lora-sft-v2-retrain seed0 gpu0 end 2026-12-15T14:33:05Z rc=0
+dev Qwen2.5-3B-Instruct-lora-sft-v2-retrain seed1 gpu0 start 2026-12-15T14:33:05Z
+dev Qwen2.5-3B-Instruct-lora-sft-v2-retrain seed1 gpu0 end 2026-12-15T14:52:28Z rc=0
+dev Qwen2.5-3B-Instruct-lora-sft-v2-retrain seed2 gpu0 start 2026-12-15T14:52:28Z
+dev Qwen2.5-3B-Instruct-lora-sft-v2-retrain seed2 gpu0 end 2026-12-15T15:11:37Z rc=0
+test_anchors Qwen2.5-7B-Instruct seed0 gpu0 start 2026-12-15T17:57:25Z
+test_anchors Qwen2.5-7B-Instruct seed0 gpu0 end 2026-12-15T18:10:53Z rc=0
+test_anchors Qwen2.5-7B-Instruct seed1 gpu0 start 2026-12-15T18:10:53Z
+test_anchors Qwen2.5-7B-Instruct seed1 gpu0 end 2026-12-15T18:24:19Z rc=0
+test_anchors Qwen2.5-7B-Instruct seed2 gpu0 start 2026-12-15T18:24:19Z
+test_anchors Qwen2.5-7B-Instruct seed2 gpu0 end 2026-12-15T18:37:44Z rc=0
+test_anchors Qwen2.5-7B-Instruct-lora-sft-v2-retrain seed0 gpu0 start 2026-12-15T18:37:44Z
+test_anchors Qwen2.5-7B-Instruct-lora-sft-v2-retrain seed0 gpu0 end 2026-12-15T18:49:50Z rc=0
+test_anchors Qwen2.5-7B-Instruct-lora-sft-v2-retrain seed1 gpu0 start 2026-12-15T18:49:50Z
+test_anchors Qwen2.5-7B-Instruct-lora-sft-v2-retrain seed1 gpu0 end 2026-12-15T19:01:52Z rc=0
+test_anchors Qwen2.5-7B-Instruct-lora-sft-v2-retrain seed2 gpu0 start 2026-12-15T19:01:52Z
+test_anchors Qwen2.5-7B-Instruct-lora-sft-v2-retrain seed2 gpu0 end 2026-12-15T19:13:59Z rc=0
+test_anchors Qwen2.5-3B-Instruct seed0 gpu0 start 2026-12-15T19:13:59Z
+test_anchors Qwen2.5-3B-Instruct seed0 gpu0 end 2026-12-15T19:22:24Z rc=0
+test_anchors Qwen2.5-3B-Instruct seed1 gpu0 start 2026-12-15T19:22:24Z
+test_anchors Qwen2.5-3B-Instruct seed1 gpu0 end 2026-12-15T19:30:52Z rc=0
+test_anchors Qwen2.5-3B-Instruct seed2 gpu0 start 2026-12-15T19:30:52Z
+test_anchors Qwen2.5-3B-Instruct seed2 gpu0 end 2026-12-15T19:39:17Z rc=0
+test_anchors Qwen2.5-3B-Instruct-lora-sft-v2-retrain seed0 gpu0 start 2026-12-15T19:39:17Z
+test_anchors Qwen2.5-3B-Instruct-lora-sft-v2-retrain seed0 gpu0 end 2026-12-15T19:46:55Z rc=0
+test_anchors Qwen2.5-3B-Instruct-lora-sft-v2-retrain seed1 gpu0 start 2026-12-15T19:46:55Z
+test_anchors Qwen2.5-3B-Instruct-lora-sft-v2-retrain seed1 gpu0 end 2026-12-15T19:54:34Z rc=0
+test_anchors Qwen2.5-3B-Instruct-lora-sft-v2-retrain seed2 gpu0 start 2026-12-15T19:54:34Z
+test_anchors Qwen2.5-3B-Instruct-lora-sft-v2-retrain seed2 gpu0 end 2026-12-15T20:02:19Z rc=0
+test_ablations Qwen2.5-7B-Instruct seed0 gpu0 start 2026-12-15T20:53:10Z
+test_ablations Qwen2.5-7B-Instruct seed0 gpu0 end 2026-12-15T21:15:09Z rc=0
+test_ablations Qwen2.5-7B-Instruct seed1 gpu0 start 2026-12-15T21:15:09Z
+test_ablations Qwen2.5-7B-Instruct seed1 gpu0 end 2026-12-15T21:37:06Z rc=0
+test_ablations Qwen2.5-7B-Instruct seed2 gpu0 start 2026-12-15T21:37:06Z
+test_ablations Qwen2.5-7B-Instruct seed2 gpu0 end 2026-12-15T21:59:09Z rc=0
+test_ablations Qwen2.5-7B-Instruct-lora-sft-v2-retrain seed0 gpu0 start 2026-12-15T21:59:10Z
+test_ablations Qwen2.5-7B-Instruct-lora-sft-v2-retrain seed0 gpu0 end 2026-12-15T22:20:42Z rc=0
+test_ablations Qwen2.5-7B-Instruct-lora-sft-v2-retrain seed1 gpu0 start 2026-12-15T22:20:42Z
+test_ablations Qwen2.5-7B-Instruct-lora-sft-v2-retrain seed1 gpu0 end 2026-12-15T22:42:22Z rc=0
+test_ablations Qwen2.5-7B-Instruct-lora-sft-v2-retrain seed2 gpu0 start 2026-12-15T22:42:23Z
+test_ablations Qwen2.5-7B-Instruct-lora-sft-v2-retrain seed2 gpu0 end 2026-12-15T23:03:53Z rc=0
+test_ablations Qwen2.5-3B-Instruct seed0 gpu0 start 2026-12-15T23:03:53Z
+test_ablations Qwen2.5-3B-Instruct seed0 gpu0 end 2026-12-15T23:17:36Z rc=0
+test_ablations Qwen2.5-3B-Instruct seed1 gpu0 start 2026-12-15T23:17:36Z
+test_ablations Qwen2.5-3B-Instruct seed1 gpu0 end 2026-12-15T23:31:12Z rc=0
+test_ablations Qwen2.5-3B-Instruct seed2 gpu0 start 2026-12-15T23:31:12Z
+test_ablations Qwen2.5-3B-Instruct seed2 gpu0 end 2026-12-15T23:44:50Z rc=0
+test_ablations Qwen2.5-3B-Instruct-lora-sft-v2-retrain seed0 gpu0 start 2026-12-15T23:44:50Z
+test_ablations Qwen2.5-3B-Instruct-lora-sft-v2-retrain seed0 gpu0 end 2026-12-15T23:58:01Z rc=0
+test_ablations Qwen2.5-3B-Instruct-lora-sft-v2-retrain seed1 gpu0 start 2026-12-15T23:58:01Z
+test_ablations Qwen2.5-3B-Instruct-lora-sft-v2-retrain seed1 gpu0 end 2026-12-16T00:11:15Z rc=0
+test_ablations Qwen2.5-3B-Instruct-lora-sft-v2-retrain seed2 gpu0 start 2026-12-16T00:11:15Z
+test_ablations Qwen2.5-3B-Instruct-lora-sft-v2-retrain seed2 gpu0 end 2026-12-16T00:24:31Z rc=0

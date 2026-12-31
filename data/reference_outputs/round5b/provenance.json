@@ -1,0 +1,68 @@
+{
+ "devcheck:lstm_static vs abl_dev:lstm_static": {
+  "events_a": 223,
+  "events_b": 223,
+  "common": 223,
+  "identical_tables": 223,
+  "rows_a": 1556,
+  "rows_b": 1556
+ },
+ "devcheck:lstm_static vs abl_dev:lstm_telemanom": {
+  "events_a": 223,
+  "events_b": 223,
+  "common": 223,
+  "identical_tables": 20,
+  "rows_a": 1556,
+  "rows_b": 985
+ },
+ "abl_dev:lstm_static vs abl_dev:lstm_telemanom": {
+  "events_a": 223,
+  "events_b": 223,
+  "common": 223,
+  "identical_tables": 20,
+  "rows_a": 1556,
+  "rows_b": 985
+ },
+ "devcheck:oracle vs abl_dev:oracle": {
+  "events_a": 223,
+  "events_b": 223,
+  "common": 223,
+  "identical_tables": 223,
+  "rows_a": 1006,
+  "rows_b": 1006
+ },
+ "devcheck:robust_z vs abl_dev:robust_z": {
+  "events_a": 223,
+  "events_b": 223,
+  "common": 223,
+  "identical_tables": 223,
+  "rows_a": 1194,
+  "rows_b": 1194
+ },
+ "devcheck_detectors": [
+  "lstm_static",
+  "oracle",
+  "robust_z"
+ ],
+ "abl_dev_detectors": [
+  "lstm_static",
+  "lstm_telemanom",
+  "oracle",
+  "robust_z"
+ ],
+ "row_fields": [
+  "baseline_mean",
+  "baseline_std",
+  "channel",
+  "direction",
+  "duration_s",
+  "evidence_id",
+  "mean_shift_raw",
+  "mean_shift_z",
+  "n_samples",
+  "onset_lag_s",
+  "peak_z",
+  "t_end",
+  "t_start"
+ ]
+}

@@ -1,0 +1,14 @@
+TEST_anchors_CHAIN_START gpu0 2026-12-15T17:57:25Z
+TEST_anchors Qwen2.5-7B-Instruct seed0 rc=0 2026-12-15T18:10:53Z
+TEST_anchors Qwen2.5-7B-Instruct seed1 rc=0 2026-12-15T18:24:19Z
+TEST_anchors Qwen2.5-7B-Instruct seed2 rc=0 2026-12-15T18:37:44Z
+TEST_anchors Qwen2.5-7B-Instruct-lora-sft-v2-retrain seed0 rc=0 2026-12-15T18:49:50Z
+TEST_anchors Qwen2.5-7B-Instruct-lora-sft-v2-retrain seed1 rc=0 2026-12-15T19:01:52Z
+TEST_anchors Qwen2.5-7B-Instruct-lora-sft-v2-retrain seed2 rc=0 2026-12-15T19:13:59Z
+TEST_anchors Qwen2.5-3B-Instruct seed0 rc=0 2026-12-15T19:22:24Z
+TEST_anchors Qwen2.5-3B-Instruct seed1 rc=0 2026-12-15T19:30:52Z
+TEST_anchors Qwen2.5-3B-Instruct seed2 rc=0 2026-12-15T19:39:17Z
+TEST_anchors Qwen2.5-3B-Instruct-lora-sft-v2-retrain seed0 rc=0 2026-12-15T19:46:55Z
+TEST_anchors Qwen2.5-3B-Instruct-lora-sft-v2-retrain seed1 rc=0 2026-12-15T19:54:34Z
+TEST_anchors Qwen2.5-3B-Instruct-lora-sft-v2-retrain seed2 rc=0 2026-12-15T20:02:19Z
+TEST_anchors_CHAIN_END 2026-12-15T20:02:19Z

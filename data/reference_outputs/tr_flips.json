@@ -1,0 +1,5247 @@
+{
+ "counts": {
+  "Qwen2.5-3B-Instruct|table_cite|lstm_telemanom|old_fail_new_pass": 177,
+  "Qwen2.5-3B-Instruct|table_cite|lstm_telemanom|old_pass_new_fail": 9,
+  "Qwen2.5-3B-Instruct|table_cite|lstm_telemanom|tr": 4139,
+  "Qwen2.5-3B-Instruct|table_cite|oracle|old_fail_new_pass": 140,
+  "Qwen2.5-3B-Instruct|table_cite|oracle|old_pass_new_fail": 2,
+  "Qwen2.5-3B-Instruct|table_cite|oracle|tr": 4232,
+  "Qwen2.5-3B-Instruct|table_cite|robust_z|old_fail_new_pass": 133,
+  "Qwen2.5-3B-Instruct|table_cite|robust_z|old_pass_new_fail": 10,
+  "Qwen2.5-3B-Instruct|table_cite|robust_z|tr": 3866,
+  "Qwen2.5-3B-Instruct|table_cite+abstain|lstm_telemanom|old_fail_new_pass": 186,
+  "Qwen2.5-3B-Instruct|table_cite+abstain|lstm_telemanom|old_pass_new_fail": 10,
+  "Qwen2.5-3B-Instruct|table_cite+abstain|lstm_telemanom|tr": 3113,
+  "Qwen2.5-3B-Instruct|table_cite+abstain|oracle|old_fail_new_pass": 198,
+  "Qwen2.5-3B-Instruct|table_cite+abstain|oracle|tr": 3587,
+  "Qwen2.5-3B-Instruct|table_cite+abstain|robust_z|old_fail_new_pass": 150,
+  "Qwen2.5-3B-Instruct|table_cite+abstain|robust_z|old_pass_new_fail": 9,
+  "Qwen2.5-3B-Instruct|table_cite+abstain|robust_z|tr": 3161,
+  "Qwen2.5-3B-Instruct-lora-sft-v2-retrain|table_cite|lstm_telemanom|tr": 1649,
+  "Qwen2.5-3B-Instruct-lora-sft-v2-retrain|table_cite|oracle|tr": 1724,
+  "Qwen2.5-3B-Instruct-lora-sft-v2-retrain|table_cite|robust_z|tr": 1702,
+  "Qwen2.5-3B-Instruct-lora-sft-v2-retrain|table_cite+abstain|lstm_telemanom|tr": 1505,
+  "Qwen2.5-3B-Instruct-lora-sft-v2-retrain|table_cite+abstain|oracle|tr": 1550,
+  "Qwen2.5-3B-Instruct-lora-sft-v2-retrain|table_cite+abstain|robust_z|tr": 1367,
+  "Qwen2.5-7B-Instruct|table_cite|lstm_telemanom|old_fail_new_pass": 75,
+  "Qwen2.5-7B-Instruct|table_cite|lstm_telemanom|tr": 2574,
+  "Qwen2.5-7B-Instruct|table_cite|oracle|old_fail_new_pass": 66,
+  "Qwen2.5-7B-Instruct|table_cite|oracle|tr": 2316,
+  "Qwen2.5-7B-Instruct|table_cite|robust_z|old_fail_new_pass": 59,
+  "Qwen2.5-7B-Instruct|table_cite|robust_z|tr": 2503,
+  "Qwen2.5-7B-Instruct|table_cite+abstain|lstm_telemanom|old_fail_new_pass": 23,
+  "Qwen2.5-7B-Instruct|table_cite+abstain|lstm_telemanom|tr": 2123,
+  "Qwen2.5-7B-Instruct|table_cite+abstain|oracle|old_fail_new_pass": 41,
+  "Qwen2.5-7B-Instruct|table_cite+abstain|oracle|tr": 2286,
+  "Qwen2.5-7B-Instruct|table_cite+abstain|robust_z|old_fail_new_pass": 45,
+  "Qwen2.5-7B-Instruct|table_cite+abstain|robust_z|tr": 2161,
+  "Qwen2.5-7B-Instruct-lora-sft-v2-retrain|table_cite|lstm_telemanom|tr": 1484,
+  "Qwen2.5-7B-Instruct-lora-sft-v2-retrain|table_cite|oracle|tr": 1417,
+  "Qwen2.5-7B-Instruct-lora-sft-v2-retrain|table_cite|robust_z|tr": 1243,
+  "Qwen2.5-7B-Instruct-lora-sft-v2-retrain|table_cite+abstain|lstm_telemanom|tr": 1259,
+  "Qwen2.5-7B-Instruct-lora-sft-v2-retrain|table_cite+abstain|oracle|tr": 1280,
+  "Qwen2.5-7B-Instruct-lora-sft-v2-retrain|table_cite+abstain|robust_z|tr": 1004
+ },
+ "examples": [
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_353",
+   "text": "The deviation in channel 10 starts later than that in channel 17, indicating a temporal relation.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_10"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_353",
+   "text": "Channel channel_15 deviates later than channel_10, with the earliest onset at 2002-08-10T16:13:10.",
+   "ordering": {
+    "first": "channel_10",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_437",
+   "text": "Channel 24 deviates later than channel 22, with a peak z-score of 156.3, but the temporal relation between the deviations cannot be determined from the given data.",
+   "ordering": {
+    "first": "channel_22",
+    "then": "channel_24"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_368",
+   "text": "Channel 21 deviated first, followed by channel 22, then channel 23.",
+   "ordering": {
+    "first": "channel_21",
+    "then": "channel_23"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_368",
+   "text": "The deviation in channel_24 occurred later than that in channel_23, with the first deviation in channel_24 starting at 2002-09-09T22:42:30 and ending at 2002-09-09T22:44:30.",
+   "ordering": {
+    "first": "channel_23",
+    "then": "channel_24"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_512",
+   "text": "Channel 16 deviates first, from 2003-05-14T01:29:27 to 2003-05-14T01:41:09, followed by channel 17 starting from 2003-05-14T01:29:27 to 2003-05-14T01:42:39.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_512",
+   "text": "Channel 18 shows a mixed direction deviation from 2003-05-14T01:29:27 to 2003-05-14T01:44:45, following channel 16.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_495",
+   "text": "The deviation in channel_16 occurred later than the deviation in channel_15, with channel_16 starting at 2003-04-13T18:22:46 and channel_15 at 2003-04-13T18:22:46.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_16"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_478",
+   "text": "The downward trend in channel 20, which started at 19:53:30, was preceded by a mixed trend in channel 16, which started at 19:23:30.",
+   "ordering": {
+    "first": "channel_20",
+    "then": "channel_16"
+   },
+   "old_c": true,
+   "new_c": false
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_358",
+   "text": "Channel 15 deviated first, followed by Channel 17.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_503",
+   "text": "Channel 20's deviation started at 2003-05-03T05:59:30, followed by channel 17's deviation starting at 2003-05-03T05:59:30.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_20"
+   },
+   "old_c": true,
+   "new_c": false
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_415",
+   "text": "The deviation of channel_39 started later than channel_15 and channel_20, indicating a possible sequential or complex event.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_39"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_415",
+   "text": "Channel 39's deviations occurred later than those of Channel 17, as evidenced by their onset times.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_39"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_412",
+   "text": "Channel 20's anomaly followed channel 17's anomaly, with a temporal onset lag of 90 seconds, indicating a temporal sequence of events.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_20"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_520",
+   "text": "Channel_22 shows a mixed deviation with a robust z-score of 9.5 from 2003-06-04T00:06:40 to 2003-06-04T00:13:54, which follows the mixed deviation in Channel_16.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_22"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_499",
+   "text": "Channel channel_11 deviates first from 2003-04-25T09:42:30, followed by channel_17.",
+   "ordering": {
+    "first": "channel_11",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_499",
+   "text": "Channel channel_20 deviates first from 2003-04-25T09:42:30, followed by channel_46.",
+   "ordering": {
+    "first": "channel_20",
+    "then": "channel_46"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_344",
+   "text": "Channel 23 deviates later than Channel 15, with onset at 17:52:00, after Channel 15 ended at 18:17:30, indicating that Channel 23's anomaly is a later occurrence.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_23"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_451",
+   "text": "Channel channel_11 deviated first, followed by channel_12.",
+   "ordering": {
+    "first": "channel_11",
+    "then": "channel_12"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_521",
+   "text": "Channel 15 deviated mixed from 2003-06-07T05:16:36 to 2003-06-07T05:28:36 with an onset later than Channel 26 and 25.",
+   "ordering": {
+    "first": "channel_26",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_521",
+   "text": "Channel 17 deviated mixed from 2003-06-07T05:16:36 to 2003-06-07T05:28:18 with an onset later than Channel 26 and 25.",
+   "ordering": {
+    "first": "channel_26",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_377",
+   "text": "Channel 20 deviated from the baseline with a mixed direction, following Channel 15's deviation from 2002-09-30T06:47:12 to 2002-09-30T07:18:42.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_20"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_468",
+   "text": "Channel_19 showed a deviation that started later than Channel_15, with Channel_19's onset at February 12th, 2003, 20:37:00 and Channel_15's at February 12th, 2003, 21:26:00.",
+   "ordering": {
+    "first": "channel_19",
+    "then": "channel_15"
+   },
+   "old_c": true,
+   "new_c": false
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_580",
+   "text": "Channel 74 experienced a down-direction deviation that preceded and was followed by channel 82.",
+   "ordering": {
+    "first": "channel_74",
+    "then": "channel_82"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_498",
+   "text": "Channel 13 deviated later than Channel 24, with a peak z-score of 185.6 and onset at 2003-04-22T16:35:42, indicating that Channel 24's anomaly likely preceded Channel 13's.",
+   "ordering": {
+    "first": "channel_24",
+    "then": "channel_13"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_635",
+   "text": "Channel 71 deviated up from 2002-09-29T19:08:30 to 2002-09-29T19:29:30, followed by channel 72 which also deviated up from the same time.",
+   "ordering": {
+    "first": "channel_71",
+    "then": "channel_72"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_343",
+   "text": "Channel 15 deviated later than channel 10, with an onset at 2002-07-10T03:12:30 and a peak z-score of 250.3.",
+   "ordering": {
+    "first": "channel_10",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_366",
+   "text": "Channel 18's deviation starts later than channel 15 and 19 but ends later, indicating it follows the initial deviating channels.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_366",
+   "text": "Channel 18's deviation started at 2002-09-06T08:28:00, followed by channel 17's deviation starting at 2002-09-06T08:28:00.",
+   "ordering": {
+    "first": "channel_18",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_398",
+   "text": "The deviation in channel 23 started slightly later than channel 22, peaking up at a robust z-score of 120.0.",
+   "ordering": {
+    "first": "channel_22",
+    "then": "channel_23"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_416",
+   "text": "Channel 22 deviated later than channel 16, with an onset at 2002-12-14T15:16:00 and a peak z-score of -138.0 from 2002-12-14T15:16:00 to 2002-12-14T18:53:30.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_22"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_416",
+   "text": "Channel 21 deviated later than Channel 24, indicating a temporal progression of the anomaly.",
+   "ordering": {
+    "first": "channel_24",
+    "then": "channel_21"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_351",
+   "text": "Channel_68 began its mixed-direction anomaly at 2002-08-06T11:33:00 and was preceded by Channel_15's anomaly at 2002-08-06T19:13:30.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_68"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_362",
+   "text": "Channel 18 deviated later than Channel 17, as Channel 18's onset was 60 seconds after the onset of Channel 17.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_622",
+   "text": "The upward deviation in channel_96 was preceded by the upward deviation in channel_27, according to the evidence.",
+   "ordering": {
+    "first": "channel_27",
+    "then": "channel_96"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_622",
+   "text": "The upward deviation in channel_96 was preceded by the upward deviation in channel_27, according to the evidence.",
+   "ordering": {
+    "first": "channel_27",
+    "then": "channel_96"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_578",
+   "text": "Channel_73 deviated later than channel_10, indicating that the anomaly in channel_73 may have developed after the anomaly in channel_10.",
+   "ordering": {
+    "first": "channel_10",
+    "then": "channel_73"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_469",
+   "text": "Channel channel_18 deviated later than channel_17.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_469",
+   "text": "Channel 18 deviated later than channel 15, with a mixed direction between 2003-02-15T20:24:30 and 2003-02-15T21:25:00, reaching a peak z-score of 194.8.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_469",
+   "text": "Channel 44 deviated later than channel 20, with a mixed direction between 2003-02-15T20:24:30 and 2003-02-15T22:21:30, reaching a peak z-score of 20.5.",
+   "ordering": {
+    "first": "channel_20",
+    "then": "channel_44"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_444",
+   "text": "Channel 17's onset is later than channel 9's, with an onset lag of 1908 seconds.",
+   "ordering": {
+    "first": "channel_9",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_444",
+   "text": "Channel 9 deviates later than channel 12, peaking at 2003-01-03T15:01:00Z and channel 17 peaking at 2003-01-03T06:09:00Z.",
+   "ordering": {
+    "first": "channel_12",
+    "then": "channel_9"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_444",
+   "text": "Channel 9 deviates later than channel 17, peaking at 2003-01-03T15:01:00Z and channel 17 peaking at 2003-01-03T06:09:00Z.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_9"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_438",
+   "text": "Channel 19 deviates later than Channel 17; it starts from 2002-12-29T17:18:30 to 2002-12-29T18:18:30.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_19"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_597",
+   "text": "The onset of the anomaly in channel 8 (2003-02-26T04:00:30) follows the onset of the anomaly in channel 9 (2003-02-26T03:29:30), indicating that the anomaly in channel 9 might be a precursor to channel 8.",
+   "ordering": {
+    "first": "channel_9",
+    "then": "channel_8"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_597",
+   "text": "The deviation in channel 9 started first, then followed by the deviation in channel 81.",
+   "ordering": {
+    "first": "channel_9",
+    "then": "channel_81"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_597",
+   "text": "The onset of the deviation in channel 86, which shows a mixed direction, followed the onset of the deviation in channel 74 by approximately 750 seconds.",
+   "ordering": {
+    "first": "channel_74",
+    "then": "channel_86"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_372",
+   "text": "Channel 23 deviates later than channel 22; channel 23's onset at 2002-09-18T05:18:02 is after channel 22's onset.",
+   "ordering": {
+    "first": "channel_22",
+    "then": "channel_23"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_372",
+   "text": "Channel 22 deviates later than channel 15 from 2002-09-18T05:18:02 to 2002-09-18T05:25:16, suggesting a potential temporal sequence.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_22"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_370",
+   "text": "Channel 18's deviation onset is later than that of channel 17, with channel 18 starting at 2002-09-11T03:15:21.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_370",
+   "text": "Channel 16 deviates later than channel 15, starting 54 seconds after the first onset at 2002-09-11T03:15:21.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_16"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_370",
+   "text": "Channel 16 deviated first, followed by channel 15.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_375",
+   "text": "Channel 19 deviated first with a magnitude of -44.7 and mixed direction, followed by channel 24 with a magnitude of 38.1 and mixed direction.",
+   "ordering": {
+    "first": "channel_19",
+    "then": "channel_24"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_426",
+   "text": "The onset of the deviation in channel 24 followed that in channel 25 by 90 seconds.",
+   "ordering": {
+    "first": "channel_25",
+    "then": "channel_24"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_426",
+   "text": "Channel 21 showed a mixed upward trend from 2002-12-20T04:43:45 to 2002-12-20T04:54:00 with a peak z-score of 27.4, and it started later than channel 23.",
+   "ordering": {
+    "first": "channel_23",
+    "then": "channel_21"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_426",
+   "text": "Channel 24 deviates later than channel 21, with an onset lag of 30 seconds.",
+   "ordering": {
+    "first": "channel_21",
+    "then": "channel_24"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_516",
+   "text": "Channel 12 deviated first, followed by Channel 11, with Channel 12 deviating from 23:44:46 UTC on 2003-05-22 to 00:15:58 UTC on 2003-05-23, while Channel 11 deviated from 23:47:46 UTC on 2003-05-22 to 00:02:28 UTC on 2003-05-23.",
+   "ordering": {
+    "first": "channel_12",
+    "then": "channel_11"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_429",
+   "text": "Channel 19's anomaly starts later than channel 17's anomaly.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_19"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_429",
+   "text": "Channel_16 deviates first, followed by Channel_17, as evidenced by onset_lag_s of 36 seconds for Channel_16.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_433",
+   "text": "Channel 21 deviated later than channel 17; channel 17's deviation onset precedes channel 21's deviation onset at 2002-12-24T08:53:00 to 2002-12-24T08:55:30.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_21"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_433",
+   "text": "Channel channel_17 deviates later than channel_16, with the onset of channel_17 deviation at 2002-12-24T08:52:30 and its peak at 2002-12-24T09:00:36.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_488",
+   "text": "Channel 15 deviated first, followed by channel 20, with onset lags of 216 seconds.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_20"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_508",
+   "text": "Channel 14 deviated from 2003-05-04T09:32:43 to 2003-05-04T10:06:55, followed by channel 15.",
+   "ordering": {
+    "first": "channel_14",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_508",
+   "text": "The deviation in channel 14 occurred later than the deviation in channel 22, suggesting temporal sequence.",
+   "ordering": {
+    "first": "channel_22",
+    "then": "channel_14"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_436",
+   "text": "Channel 43 deviated later than channel 20, with deviations beginning from 08:37:00 to 09:53:00, indicating a temporal progression.",
+   "ordering": {
+    "first": "channel_20",
+    "then": "channel_43"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_436",
+   "text": "Channel channel_12 deviates first, followed by channel_20, with channel_12 starting at 2002-12-27T08:36:55 and channel_20 starting at 2002-12-27T08:37:13.",
+   "ordering": {
+    "first": "channel_12",
+    "then": "channel_20"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_472",
+   "text": "Channel 16 deviates later than Channel 18, with the deviation onset of Channel 16 at 15:43:39 and the onset of Channel 18 at 15:43:39.",
+   "ordering": {
+    "first": "channel_18",
+    "then": "channel_16"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_472",
+   "text": "Channel 16 deviates later than channel 15, with its onset at 2003-02-20T15:43:00 and peak z-score of 10.3.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_16"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_491",
+   "text": "Channel_15 deviates first from 2003-04-04T11:01:45 to 2003-04-04T11:09:31, followed by Channel_16 from 2003-04-04T11:01:27 to 2003-04-04T11:14:21; Channel_16 deviates second.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_16"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_387",
+   "text": "Channel 17 deviated later than channel 16, showing a peak z-score of -128.6 between 2002-10-21T04:06:27 and 2002-10-21T04:12:27.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_387",
+   "text": "Channel 18 deviated later than channel 16, showing a peak z-score of 63.1 between 2002-10-21T04:06:27 and 2002-10-21T04:28:57.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_387",
+   "text": "The anomaly in channel 20 started 30 seconds later than the anomaly in channel 17, suggesting a temporal sequence.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_20"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_387",
+   "text": "Channel 15 deviates first, from 2002-10-21T04:06:27 to 2002-10-21T04:19:03, followed by channel 16 starting from 2002-10-21T04:17:33.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_16"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_387",
+   "text": "Channel 17 deviates later than Channel 15, with an onset lag of 90 seconds.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_387",
+   "text": "Channel 18 deviates later than Channel 17, with an onset lag of 90 seconds.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_387",
+   "text": "The deviation in channel_17 occurred first, followed by the deviation in channel_20.",
+   "ordering": {
+    "first": "channel_20",
+    "then": "channel_17"
+   },
+   "old_c": true,
+   "new_c": false
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_455",
+   "text": "Channel 18's deviation occurred later than channel 16's deviation, with an onset 18 seconds after the earliest onset of channel 16's deviation.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_455",
+   "text": "Channel 17 deviates later than channel 12, with its onset at 2003-01-22T14:37:00.",
+   "ordering": {
+    "first": "channel_12",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_381",
+   "text": "Channel 21 deviated first, followed by Channel 12; Channel 21 showed an up direction deviation with a peak z-score of 7.7, while Channel 12 showed mixed direction deviations with a peak z-score of 97.7.",
+   "ordering": {
+    "first": "channel_21",
+    "then": "channel_12"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_394",
+   "text": "Channel 22 shows a mixed trend, preceded by channel 25's downward trend from 2002-11-08T03:59:54 to 2002-11-08T04:00:30.",
+   "ordering": {
+    "first": "channel_25",
+    "then": "channel_22"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_394",
+   "text": "Channel 24 shows a mixed trend, preceded by channel 25's downward trend from 2002-11-08T03:59:54 to 2002-11-08T04:00:30.",
+   "ordering": {
+    "first": "channel_25",
+    "then": "channel_24"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_388",
+   "text": "Channel 18 deviates first, followed by channel 19, both showing mixed direction deviations.",
+   "ordering": {
+    "first": "channel_18",
+    "then": "channel_19"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_406",
+   "text": "Channel channel_20 exhibited a significant up deviation that started slightly later than channel channel_13, with a peak z-score of 29.7 and magnitude shift of -1.0.",
+   "ordering": {
+    "first": "channel_13",
+    "then": "channel_20"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_406",
+   "text": "Channel 13 deviates first, followed by Channel 14 which starts deviating from 2002-11-29T03:16:30 to 2002-11-29T03:27:30.",
+   "ordering": {
+    "first": "channel_13",
+    "then": "channel_14"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_459",
+   "text": "Channel 17 deviates later than channel 12 with a peak z-score of 42.6, indicating channel 17's deviation starts at 2003-01-28T15:28:00 and ends at 2003-01-28T16:24:30.",
+   "ordering": {
+    "first": "channel_12",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_459",
+   "text": "Channel channel_17 deviates later than channel_20, with the earliest onset at 2003-01-28T15:28:17.",
+   "ordering": {
+    "first": "channel_20",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_459",
+   "text": "Channel channel_12 deviates later than channel_16, with the earliest onset at 2003-01-28T15:29:29.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_12"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_459",
+   "text": "Channel 19 deviated later than Channel 20 by up to 90 seconds.",
+   "ordering": {
+    "first": "channel_20",
+    "then": "channel_19"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_459",
+   "text": "Channel 16 deviates later than channel 17, with its onset at 2003-01-28T15:29:30 and peak z-score of 24.7; channel 17's deviation ends at 2003-01-28T15:35:00.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_16"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_459",
+   "text": "Channel 19 deviates later than channel 20, with its onset at 2003-01-28T15:30:30 and peak z-score of -39.9; channel 20's deviation ends at 2003-01-28T15:33:30.",
+   "ordering": {
+    "first": "channel_20",
+    "then": "channel_19"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_467",
+   "text": "The deviation in channel 13 occurred later than that in channel 11, with an onset lag of 0 seconds.",
+   "ordering": {
+    "first": "channel_11",
+    "then": "channel_13"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_467",
+   "text": "The deviation in Channel_15 occurred later than Channel_11, as Channel_15 began at 2003-02-09T20:48:00 and ended at 2003-02-09T20:53:00.",
+   "ordering": {
+    "first": "channel_11",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_384",
+   "text": "Channel channel_15 deviates first, followed by channel_16. The onset of channel_15's deviation precedes that of channel_16 by 36 seconds.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_16"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_384",
+   "text": "Channel 16 deviates later than channel 15, with channel 15 deviating at t_start: 2002-10-16T18:08:00 and channel 16 at t_start: 2002-10-16T18:08:30.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_16"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_384",
+   "text": "Channel_15 deviates first, followed by Channel_16, as evidenced by E1 and E2.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_16"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_384",
+   "text": "channel_19, which has a peak onset lag of 90 seconds, starts later than channel_15 which has an onset lag of 30 seconds; channel_15 precedes channel_19.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_19"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_515",
+   "text": "Channel 19 deviates later than Channel 17, with its onset at 2003-05-21T05:09:30, suggesting Channel 19 may be following or reacting to Channel 17's anomaly.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_19"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_515",
+   "text": "Channel 17 deviated later than channel 15, with its onset lagging channel 15's onset by 0 seconds.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_501",
+   "text": "Channel 18's anomaly, which started later than channel 15, may be related to the same systemic issue affecting channel 15 but with a different component malfunction.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_501",
+   "text": "Channel 17's deviation began later than channel 16's deviation and was of a mixed direction, with an onset lag of 30 seconds.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_531",
+   "text": "The deviation in channel 18 occurred later than the deviation in channel 15, with channel 15 starting at 2003-06-30T05:19:58 and channel 18 starting at 2003-06-30T05:19:58.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_511",
+   "text": "Channel 17 deviates later than channel 18, with onset 18 seconds after channel 18's onset.",
+   "ordering": {
+    "first": "channel_18",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_511",
+   "text": "Channel 15 deviated later than channel 20, with the onset lagging by 18 seconds.",
+   "ordering": {
+    "first": "channel_20",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_511",
+   "text": "Channel 15 deviated first, followed by channel 20, with channel 20 deviating later.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_20"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_380",
+   "text": "Channel 15 deviates later than channel 14 from 2002-10-05T09:29:00 to 2002-10-05T10:27:30 with a peak z-score of 76.8.",
+   "ordering": {
+    "first": "channel_14",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_409",
+   "text": "The deviation in channel 83 followed the onset of the deviation in channel 93 by approximately 14790 seconds.",
+   "ordering": {
+    "first": "channel_93",
+    "then": "channel_83"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_449",
+   "text": "The onset of channel 16's deviation is later than channel 11's deviation.",
+   "ordering": {
+    "first": "channel_11",
+    "then": "channel_16"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_449",
+   "text": "The onset of channel 17's deviation is later than channel 11's deviation.",
+   "ordering": {
+    "first": "channel_11",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_449",
+   "text": "Channel 16 shows a mixed direction deviation from the baseline with a peak z-score of -80.8 during the period 2003-01-10T16:17:00 to 2003-01-10T16:35:30, which is later than the deviation of channel 17 and earlier than channel 20.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_16"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_449",
+   "text": "Channel 16 deviates first, followed by Channel 20 within the same time window.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_20"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_449",
+   "text": "Channel 17 deviates first, followed by Channel 20 within the same time window.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_20"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_386",
+   "text": "Channel 12 deviates later than channel 17, with an onset at 2002-10-21T00:51:45 that precedes channel 17's onset at 2002-10-21T00:51:27.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_12"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_386",
+   "text": "The deviation in channel 12 began at 2002-10-21T00:51:45 and was followed by the deviation in channel 18 at 2002-10-21T00:51:27, suggesting that channel 12's onset precedes channel 18's.",
+   "ordering": {
+    "first": "channel_12",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_386",
+   "text": "The deviation in channel 15 followed the deviation in channel 12 and had a higher z-score, indicating a temporal precedence.",
+   "ordering": {
+    "first": "channel_12",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_386",
+   "text": "Channel channel_18 deviates later than channel channel_10.",
+   "ordering": {
+    "first": "channel_10",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_446",
+   "text": "Channel 22 deviated from 2003-01-05T18:15:30 and deviated later than Channel 20, showing a mixed direction with a peak z-score of -169.4.",
+   "ordering": {
+    "first": "channel_20",
+    "then": "channel_22"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_446",
+   "text": "Channel 22 deviated from 2003-01-05T18:15:30 and deviated later than Channel 21, showing a mixed direction with a peak z-score of -169.4.",
+   "ordering": {
+    "first": "channel_21",
+    "then": "channel_22"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_492",
+   "text": "Channel 15 deviated later than channel 19; the onset of channel 15's deviation (17:30:16) is after the onset of channel 19's deviation (17:29:58).",
+   "ordering": {
+    "first": "channel_19",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_404",
+   "text": "Channel channel_12 deviates later than channel_13, with channel_12's onset lagging channel_13 by 38 seconds.",
+   "ordering": {
+    "first": "channel_13",
+    "then": "channel_12"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_404",
+   "text": "The deviation in channel 20 begins at 17:27:30 and ends at 17:28:00, which follows the deviation in channel 13, which starts at 17:09:30 and ends at 17:24:30.",
+   "ordering": {
+    "first": "channel_13",
+    "then": "channel_20"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_404",
+   "text": "The deviation in channel_94 occurred later than the deviation in channel_13, aligning with the evidence from E7 and E2.",
+   "ordering": {
+    "first": "channel_94",
+    "then": "channel_13"
+   },
+   "old_c": true,
+   "new_c": false
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_481",
+   "text": "Channel channel_11 deviated later than channel channel_12, with its onset following channel_12 by 180 seconds.",
+   "ordering": {
+    "first": "channel_12",
+    "then": "channel_11"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_481",
+   "text": "The anomalous behavior of Channel_11 began at 19:02:36 and was preceded by the anomaly in Channel_13.",
+   "ordering": {
+    "first": "channel_13",
+    "then": "channel_11"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_538",
+   "text": "Channel 74's deviation starts later than Channel 73's, with the earliest onset of deviation on Channel 73 occurring before that of Channel 74.",
+   "ordering": {
+    "first": "channel_73",
+    "then": "channel_74"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_363",
+   "text": "Channel 15 deviated first, followed by Channel 17, as seen in E1 and E2 respectively.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_399",
+   "text": "Channel 15 deviated later than channel 12, starting at 2002-11-14T03:35:00, peaking with a z-score of 84.0.",
+   "ordering": {
+    "first": "channel_12",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_399",
+   "text": "Channel 20 deviated later than channel 12, starting at 2002-11-14T03:35:00, peaking with a z-score of 128.3.",
+   "ordering": {
+    "first": "channel_12",
+    "then": "channel_20"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_399",
+   "text": "The deviation in channel 18 occurred later than the deviation in channel 15, as channel 15's onset is before channel 18's onset.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_431",
+   "text": "Channel_16 deviation started later than Channel_12's deviation. Channel_16 deviation started at 2002-12-22T19:37:30 and ended at 2002-19-22T19:47:00, while Channel_12 deviation started at 2002-12-22T19:34:30 and ended at 2002-12-22T19:57:30.",
+   "ordering": {
+    "first": "channel_12",
+    "then": "channel_16"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_356",
+   "text": "Channel 17 deviates first, followed by channel 20, as channel 17 starts at 2002-08-16T15:50:41 and channel 20 starts at 2002-08-16T15:50:41.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_20"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_11",
+   "text": "The deviation in channel 71 began at 2003-05-23T01:31:00 and occurred later than the deviation in channel 62.",
+   "ordering": {
+    "first": "channel_62",
+    "then": "channel_71"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_11",
+   "text": "The deviation in channel 72 began at 2003-05-23T01:31:00 and occurred later than the deviation in channel 62.",
+   "ordering": {
+    "first": "channel_62",
+    "then": "channel_72"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_11",
+   "text": "The deviation in channel 73 began at 2003-05-23T01:31:00 and occurred later than the deviation in channel 62.",
+   "ordering": {
+    "first": "channel_62",
+    "then": "channel_73"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_510",
+   "text": "Channel 16's anomaly begins May 8, 2003 01:55:30, followed by channel 18's anomaly beginning May 8, 2003 01:54:00.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_530",
+   "text": "Channel 18 deviates later than channel 15, as seen with its onset lag at 0 seconds from the first channel's onset.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_581",
+   "text": "Channel 20 deviates later than channel 19, with a peak magnitude of -14.9, peaking at 2002-11-05T06:02:53 and lasting for 1064 seconds.",
+   "ordering": {
+    "first": "channel_19",
+    "then": "channel_20"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_338",
+   "text": "Channel 20 followed a similar mixed trend to channel 19, starting around 2002-06-19T10:00:45 and peaking at a robust z-score of -104.0.",
+   "ordering": {
+    "first": "channel_19",
+    "then": "channel_20"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_338",
+   "text": "Channel 13's deviation onset was preceded by channel 28's deviation, from 2002-06-19T09:58:03 to 2002-06-19T10:06:09.",
+   "ordering": {
+    "first": "channel_28",
+    "then": "channel_13"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_471",
+   "text": "Channel 15's deviation starts 150 seconds later than that of channel 17 and shows a mixed direction with a peak z-score of -23.1 from 2003-02-18T20:15:00 to 2003-02-18T20:27:30.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_466",
+   "text": "Channel 19 deviated later than channel 18, with a mixed direction and a peak z-score of -12.8.",
+   "ordering": {
+    "first": "channel_18",
+    "then": "channel_19"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_466",
+   "text": "Channel 14 deviates later than Channel 18, with the deviation onset of Channel 14 being at 16:25:30 and ending at 18:15:00.",
+   "ordering": {
+    "first": "channel_18",
+    "then": "channel_14"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_524",
+   "text": "Channel 19 deviated down later than channel 24; channel 19 began deviating from the baseline from 2003-06-12T10:41:31 to 2003-06-12T10:55:37, with a peak z-score of -6.1.",
+   "ordering": {
+    "first": "channel_24",
+    "then": "channel_19"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_385",
+   "text": "Channel 22 deviates first, followed by Channel 12 from the baseline with a peak z-score of -176.8 before 2002-10-18T03:08:14.",
+   "ordering": {
+    "first": "channel_22",
+    "then": "channel_12"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_385",
+   "text": "Channel 12's peak deviation (down direction, -176.8) occurred later than Channel 16's mixed deviation (mixed direction, 24.7).",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_12"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_385",
+   "text": "Channel channel_22 deviates later than channel_12, with the onset of channel_22's deviation starting at 2002-10-18T03:07:00 and channel_12's deviation ending at 2002-10-18T04:05:30.",
+   "ordering": {
+    "first": "channel_22",
+    "then": "channel_12"
+   },
+   "old_c": true,
+   "new_c": false
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_442",
+   "text": "Channel_16 deviates first followed by Channel_17.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_354",
+   "text": "Channel 15 deviated later, from 2002-08-16T07:33:30 to 2002-08-16T07:56:00, following the deviation in channel 17.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_354",
+   "text": "Channel 15 deviated first from 2002-08-16T07:33:35 to 2002-08-16T07:59:41, followed by channel 18 from 2002-08-16T07:33:35 to 2002-08-16T08:11:41.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_457",
+   "text": "Channel channel_15 deviated first, followed by channel_11, with channel_11 deviating first from channel_15.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_11"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_457",
+   "text": "Channel_40 deviates later than Channel_16, with an onset at 2003-01-25T16:19:00.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_40"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_348",
+   "text": "Channel 18's anomaly started at 2002-07-31T03:14:30 and lasted until 2002-07-31T04:16:30, occurring later than channel 17's anomaly onset, suggesting channel 16 may have triggered channel 18's anomalies.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_348",
+   "text": "Channel 17's trend started slightly later than channel 13, but peaked around the same time.",
+   "ordering": {
+    "first": "channel_13",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_528",
+   "text": "Channel 15 deviated later than channel 12, with its onset at 2003-06-21T05:59:00 and peak z-score of 17.5.",
+   "ordering": {
+    "first": "channel_12",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_528",
+   "text": "The deviation in channel 12 occurs first, followed by the deviation in channel 15.",
+   "ordering": {
+    "first": "channel_12",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_487",
+   "text": "Channel 15 deviated first, with a peak z-score of 43.5 from 2003-03-23T11:45:30 to 2003-03-23T12:44:30, followed by Channel 12 with a peak z-score of 63.1 from 2003-03-23T11:45:30 to 2003-03-23T12:43:00.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_12"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_346",
+   "text": "Channel 16 deviated first, followed by channel 19 within the window.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_19"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_346",
+   "text": "Channel 21 deviated first, followed by channel 22 within the window.",
+   "ordering": {
+    "first": "channel_21",
+    "then": "channel_22"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_346",
+   "text": "The deviation in channel 16 occurred later than the deviation in channel 19, with channel 16 having an onset of 15 seconds after the earliest onset of channel 19.",
+   "ordering": {
+    "first": "channel_19",
+    "then": "channel_16"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_480",
+   "text": "Channel 18 deviated later than Channel 16, with its onset at 2003-03-09T18:10:00 and ending at 2003-03-09T19:13:30, indicating a temporal precedence.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_480",
+   "text": "Channel 19's deviation onsets later than channel 18's and precedes channel 16's.",
+   "ordering": {
+    "first": "channel_18",
+    "then": "channel_19"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_422",
+   "text": "Channel_20 deviates first followed by channel_17.",
+   "ordering": {
+    "first": "channel_20",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_422",
+   "text": "Channel_16 deviates first followed by channel_17.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_588",
+   "text": "Channel 11 deviated first, with its onset at 2002-12-19T10:20:06, followed by channel 21 at 2002-12-19T10:13:12, indicating a temporal precedence.",
+   "ordering": {
+    "first": "channel_11",
+    "then": "channel_21"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_588",
+   "text": "The mixed behavior in Channel 18 at 2002-12-19T11:00:00 was followed by the mixed behavior in Channel 23 at 2002-12-19T15:01:30.",
+   "ordering": {
+    "first": "channel_18",
+    "then": "channel_23"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_588",
+   "text": "Channel_23 deviates later than Channel_18, with an onset 4380 seconds after Channel_18's earliest onset.",
+   "ordering": {
+    "first": "channel_18",
+    "then": "channel_23"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_588",
+   "text": "Channel 23 deviated later than Channel 11; the onset of Channel 23's deviation is 10110 seconds after the earliest onset of Channel 11.",
+   "ordering": {
+    "first": "channel_11",
+    "then": "channel_23"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_427",
+   "text": "Channel 15 deviated first, followed by channel 27, then channel 25, with a mixed direction deviation for channel 16 and channel 22.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_27"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_427",
+   "text": "Channel 25 deviated first, followed by channel 27, with a mixed direction deviation for channel 16 and channel 22.",
+   "ordering": {
+    "first": "channel_25",
+    "then": "channel_27"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_395",
+   "text": "Channel 18 deviates subsequently, following Channel 15, with a peak z-score of -110.1 from 2002-11-11T03:49:00 to 2002-11-11T04:03:30.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_395",
+   "text": "The deviation in channel 16 occurred first, followed by the deviation in channel 15, both with a similar onset time.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_395",
+   "text": "Channel channel_15 experienced a mixed direction deviation first, followed by channel_18 with a mixed direction deviation.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_395",
+   "text": "The deviation in channel 18 occurs later than that in channel 17, with onset_lag_s of 0 seconds.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_456",
+   "text": "Channel 26 deviated later than channel 28, with the earlier deviation suggesting a potential precursor to channel 26's behavior.",
+   "ordering": {
+    "first": "channel_28",
+    "then": "channel_26"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_456",
+   "text": "Channel 17 deviated first, followed by Channel 15.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_342",
+   "text": "Channel 18 deviates later than channel 12, with its onset at 2002-07-05T11:21:30.",
+   "ordering": {
+    "first": "channel_12",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_435",
+   "text": "Channel 15 deviated first, followed by channel 17.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_435",
+   "text": "Channel 17 deviates first from the baseline, followed by channel 18, indicating a temporal sequence of events.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_435",
+   "text": "Channel_19 started deviating later than channel_17, with E1 being the first to show the deviation.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_19"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_475",
+   "text": "Telemetry channel_16 deviated first, followed by channel_25, as evidenced by the onset_lag_s of 0.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_25"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_461",
+   "text": "The channel 92 deviation started later than channel 12, suggesting channel 12 may indicate a more immediate issue.",
+   "ordering": {
+    "first": "channel_12",
+    "then": "channel_92"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_407",
+   "text": "The deviation in channel 2 occurred first, followed by the deviation in channel 14. This sequence indicates a temporal precedence.",
+   "ordering": {
+    "first": "channel_2",
+    "then": "channel_14"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_413",
+   "text": "The anomaly in channel 15 followed the anomaly in channel 16, as channel 15's onset is later by 164 seconds.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_383",
+   "text": "Channel 16 deviates later than channel 17, with its onset at 2002-10-13T19:59:30 and a peak z-score of 77.1, suggesting channel 16's deviation begins after channel 17.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_16"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_464",
+   "text": "Channel 22 deviated downward later than channel 21 during the telemetry window, with an onset lag of 15 minutes relative to channel 21.",
+   "ordering": {
+    "first": "channel_21",
+    "then": "channel_22"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_497",
+   "text": "Channel 15 deviated later than channel 17, with its onset lagging by 30 seconds.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_462",
+   "text": "Channel 20's deviation began at 2003-02-03T15:07:00 and overlapped with channel 16 and 17's deviations; it ended later than channel 19's deviation.",
+   "ordering": {
+    "first": "channel_20",
+    "then": "channel_19"
+   },
+   "old_c": true,
+   "new_c": false
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_462",
+   "text": "Channel 19 deviates later than channel 16, with its onset lagging channel 16's by 0 seconds.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_19"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_421",
+   "text": "Channel 15 deviates later than Channel 28, with the onset of Channel 28 occurring first, from 2002-12-18T01:00:15 to 2002-12-18T01:05:23.",
+   "ordering": {
+    "first": "channel_28",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_527",
+   "text": "Channel 20 deviated later than channel 17 and 18, with a peak z-score of 60.3 and a mean shift z-score of 0.8 from 2003-06-18T08:32:30 to 2003-06-18T09:36:00.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_20"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_411",
+   "text": "Channel 12 deviated first, with a peak z-score of 98.8 from 2002-12-05T02:06:52 to 2002-12-05T02:27:34, followed by Channel 13 with -85.2.",
+   "ordering": {
+    "first": "channel_12",
+    "then": "channel_13"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_411",
+   "text": "Channel_15 deviated first from 2002-12-05T02:09:00, followed by Channel_12 at 2002-12-05T02:09:30.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_12"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_382",
+   "text": "Channel 15 deviated first, with a peak z-score of -81.1 from 2002-10-10T20:08:49 to 2002-10-10T20:23:31, followed by Channel 17 with a peak z-score of 28.9 from 2002-10-10T20:08:31 to 2002-10-10T20:23:13.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_382",
+   "text": "Channel 15 deviated later than channel 17, with its onset lagging by 18 seconds.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_382",
+   "text": "The deviation in channel 17 starts later than that in channel 20, indicating a temporal relation.",
+   "ordering": {
+    "first": "channel_20",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_360",
+   "text": "Channel channel_15 deviated first, followed by channel_16, channel_17, and channel_18 with a mixed direction.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_16"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_477",
+   "text": "Channel channel_22 deviates later than channel_15, with the onset of channel_22's deviation occurring after channel_15's onset by at least 0 seconds.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_22"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_440",
+   "text": "Channel 15 deviates from 2002-12-31T05:11:07 to 2003-01-01T12:27:02, which follows the deviation of channel 11 from 2002-12-31T05:06:17 to 2003-01-01T11:58:50.",
+   "ordering": {
+    "first": "channel_11",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_440",
+   "text": "Channel 19 deviates from 2002-12-31T05:11:07 to 2003-01-01T12:22:14, which follows the deviation of channel 11 from 2002-12-31T05:06:17 to 2003-01-01T11:58:50.",
+   "ordering": {
+    "first": "channel_11",
+    "then": "channel_19"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_504",
+   "text": "The anomaly in channel channel_13 started later than the anomaly in channel channel_10, with its onset at 2003-05-03T11:34:00.",
+   "ordering": {
+    "first": "channel_10",
+    "then": "channel_13"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_410",
+   "text": "Channel 17's deviation starts later than channel 12, with an onset at 2002-12-02T02:20:30 and ending at 2002-12-02T03:21:00.",
+   "ordering": {
+    "first": "channel_12",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_450",
+   "text": "Channel_13 deviates first, followed by Channel_15, as evidenced by E3 and E4.",
+   "ordering": {
+    "first": "channel_13",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_450",
+   "text": "Channel 15's deviation from 2003-01-13T16:23:00 to 2003-01-13T16:32:30 follows Channel 12's deviation from 2003-01-13T16:22:00 to 2003-01-13T16:28:00, with a 60-second onset lag.",
+   "ordering": {
+    "first": "channel_12",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_490",
+   "text": "The deviation in channel 16 occurs first, followed by the deviation in channel 22.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_22"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_490",
+   "text": "The deviation in channel 16 occurs first, followed by the deviation in channel 22.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_22"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_424",
+   "text": "Channel 22 showed a mixed-direction deviation from 2002-12-19T04:45:00 to 2002-12-19T05:43:48, closely following channel 17.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_22"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_424",
+   "text": "Channel 17 deviates later than channel 21, with 21's peak z-score of 16.5 occurring before 17's peak z-score of 505.8.",
+   "ordering": {
+    "first": "channel_21",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_393",
+   "text": "Channel 16 deviates later than Channel 12, with the deviation onset of Channel 16 at 18:34:59 and the onset of Channel 12 at 18:33:47.",
+   "ordering": {
+    "first": "channel_12",
+    "then": "channel_16"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_526",
+   "text": "Channel 18 followed Channel 16 with a strong upward deviation, indicated by its onset_lag_s value relative to Channel 16.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_447",
+   "text": "Channel channel_17 deviates later than channel_11 with an onset lag of 32340 seconds.",
+   "ordering": {
+    "first": "channel_11",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_447",
+   "text": "Channel_15's anomaly started later than Channel_17's, indicating a possible sequential or secondary effect.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_447",
+   "text": "Channel 15 deviates first, followed by Channel 17; the onset of Channel 15 is 30 seconds before the onset of Channel 17.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_390",
+   "text": "Telemetry channel_12 deviated first from the pre-event baseline, followed by channel_17. This sequence is supported by the evidence_ids E2 and E1.",
+   "ordering": {
+    "first": "channel_12",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_390",
+   "text": "Channel_18 deviated later than channel_12 from 2002-10-27T04:53:00 to 2002-10-27T05:18:00 with a peak z-score of -98.0.",
+   "ordering": {
+    "first": "channel_12",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_507",
+   "text": "Channel channel_11 deviates later than channel_20, with the earliest onset at 2003-05-03T12:01:13.",
+   "ordering": {
+    "first": "channel_20",
+    "then": "channel_11"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_507",
+   "text": "Channel_11 anomaly occurs first, followed by Channel_14 anomaly.",
+   "ordering": {
+    "first": "channel_11",
+    "then": "channel_14"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_389",
+   "text": "Channel 20 deviates later than Channel 15, with their onset_lag_s at 36 seconds.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_20"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_522",
+   "text": "The channel 21 deviation started later than the channel 16 deviation and is of a different direction.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_21"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_522",
+   "text": "Channel 17 deviates first, followed by Channel 20.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_20"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_522",
+   "text": "Channel 20 deviates first, followed by Channel 21.",
+   "ordering": {
+    "first": "channel_20",
+    "then": "channel_21"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_337",
+   "text": "Channel 18 deviated later than channel 11 with a mixed direction and a robust z-score of 456.5 at a magnitude shift of 0.6 during the period from 2002-06-19T03:14:00 to 2002-06-19T04:19:00.",
+   "ordering": {
+    "first": "channel_11",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_337",
+   "text": "Channel 19 deviated later than channel 11 with a mixed direction and a robust z-score of 467.5 at a magnitude shift of -2.1 during the period from 2002-06-19T03:14:00 to 2002-06-19T04:08:30.",
+   "ordering": {
+    "first": "channel_11",
+    "then": "channel_19"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_473",
+   "text": "Channel_16 deviates later than Channel_15, with a peak z-score of 6.9 from 19:59:00 to 20:05:30, and is in a mixed direction.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_16"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_473",
+   "text": "Telemetry channel_13 deviated first, followed by channel_12, with onset_lag of 0 seconds.",
+   "ordering": {
+    "first": "channel_13",
+    "then": "channel_12"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_473",
+   "text": "Channel 16's deviation onset is later than channel 11's, which precedes channel 12's deviation onset.",
+   "ordering": {
+    "first": "channel_11",
+    "then": "channel_16"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_523",
+   "text": "Channel 67 deviated later than channel 15, with the earliest onset of channel 15 preceding channel 67 by 2010 seconds.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_67"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_340",
+   "text": "Channel_18 deviated later than Channel_17, with the peak deviation occurring between 2002-06-23T10:33:00 and 2002-06-23T11:35:30.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_339",
+   "text": "Channel 18 deviates later than Channel 16, with the onset of the deviation at 2002-06-21T05:58:00.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_339",
+   "text": "Channel 19 deviates later than Channel 16, with the onset of the deviation at 2002-06-21T05:58:00.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_19"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_518",
+   "text": "Channel 20 deviated with a peak z-score of 49.5 from 2003-05-28T17:41:00 to 2003-05-28T18:06:30, which followed Channel 17's deviation by approximately 60 seconds.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_20"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_518",
+   "text": "Channel 20 deviated later than channel 15 and 17, showing mixed direction deviation from its baseline with a peak z-score of 80.7 and a duration of 3720 seconds.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_20"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_417",
+   "text": "Channel 83 experienced a mixed direction deviation that started later than Channel 17 and had a peak z-score of 39.8 from the pre-event baseline between 2002-12-14T23:13:30 and 2002-12-15T00:29:30.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_83"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_417",
+   "text": "Channel 21 deviates later than channel 17, with an onset at 23:17:59 on December 14, 2002.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_21"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_361",
+   "text": "Channel 18 deviated first from 22:44:30 to 23:50:30 with a peak z-score of 317.9, followed by channel 17 from 22:44:30 to 23:39:30 with a peak z-score of 248.8.",
+   "ordering": {
+    "first": "channel_18",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_361",
+   "text": "Channel 20 deviated first from 22:44:30 to 23:44:00 with a peak z-score of 159.9, followed by channel 67 from 22:44:30 to 23:53:00 with a peak z-score of 38.7.",
+   "ordering": {
+    "first": "channel_20",
+    "then": "channel_67"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_361",
+   "text": "Channel 18 deviated later than Channel 15, as its onset at 2002-08-26T22:45:00 preceded Channel 15's deviation at 2002-08-26T22:44:30.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_485",
+   "text": "The deviation in Channel 11 occurs later than the deviation in Channel 27, suggesting a sequence of events.",
+   "ordering": {
+    "first": "channel_27",
+    "then": "channel_11"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_485",
+   "text": "The anomaly in channel 17 occurred later than the anomaly in channel 11, as indicated by the onset_lag_s value.",
+   "ordering": {
+    "first": "channel_11",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_485",
+   "text": "The anomaly in channel 11 occurs first, followed by the anomaly in channel 83.",
+   "ordering": {
+    "first": "channel_11",
+    "then": "channel_83"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_392",
+   "text": "Channel 13 deviated first, followed by channel 16.",
+   "ordering": {
+    "first": "channel_13",
+    "then": "channel_16"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_392",
+   "text": "Channel_14 deviated later than Channel_16, with an onset at 18:45:46 and a peak z-score of 110.3 from 18:45:46 to 19:28:58.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_14"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_403",
+   "text": "Channel 21 deviates later than channel 15, with the onset of channel 21 at 2002-11-21T13:01:41 and channel 15 at 2002-11-21T13:01:26, suggesting channel 21 may be related to channel 15.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_21"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_403",
+   "text": "Channel 22 deviates later than channel 15, with the onset of channel 22 at 2002-11-21T13:01:41 and channel 15 at 2002-11-21T13:01:26, suggesting channel 22 may be related to channel 15.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_22"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_583",
+   "text": "Channel 61 deviated later than channel 58, with an onset lag of 0 seconds, indicating channel 61's deviation was not a direct cause but rather a later occurrence.",
+   "ordering": {
+    "first": "channel_58",
+    "then": "channel_61"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_583",
+   "text": "The anomaly in channel_61 occurs later than the anomaly in channel_58, with an onset lag of 0 seconds.",
+   "ordering": {
+    "first": "channel_58",
+    "then": "channel_61"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_489",
+   "text": "Channel 20's anomaly starts later than Channel 12's but ends before Channel 12's, indicating Channel 20's anomaly occurs after Channel 12's.",
+   "ordering": {
+    "first": "channel_12",
+    "then": "channel_20"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_489",
+   "text": "The deviation in channel_17 occurred later than the deviation in channel_15, as channel_17's onset is later than channel_15's onset by 270 seconds.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_489",
+   "text": "Channel channel_12 deviates later than channel_15, with the onset of channel_15 being before the onset of channel_12.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_12"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_489",
+   "text": "Channel channel_12 deviates later than channel_11, with the earliest onset at 2003-03-29T17:55:30.",
+   "ordering": {
+    "first": "channel_11",
+    "then": "channel_12"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_434",
+   "text": "Channel 24 deviates later than Channel 20, starting from 19:16:46 and ending at 19:25:31.",
+   "ordering": {
+    "first": "channel_20",
+    "then": "channel_24"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_341",
+   "text": "Channel channel_27 deviated later than channel_19, with its onset at 2002-06-29T17:50:50 and channel_19 at 2002-06-29T17:50:34.",
+   "ordering": {
+    "first": "channel_19",
+    "then": "channel_27"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_341",
+   "text": "Channel 19 deviated later than channel 15, with the earliest onset of channel 19 deviation being at 2002-06-29T17:49:30, followed by channel 15 deviation at 2002-06-0629T17:49:30.",
+   "ordering": {
+    "first": "channel_19",
+    "then": "channel_15"
+   },
+   "old_c": true,
+   "new_c": false
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_458",
+   "text": "Channel 23's downward trend began at 2003-01-26T18:15:21 and ended at 2003-01-26T19:21:59, with a peak z-score of 210.2, and followed channel 21's trend.",
+   "ordering": {
+    "first": "channel_21",
+    "then": "channel_23"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_458",
+   "text": "Channel 23's upward trend started later than channel 21's downward trend, indicating a possible sequence of events.",
+   "ordering": {
+    "first": "channel_21",
+    "then": "channel_23"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_458",
+   "text": "The upward trend in channel 23 followed the upward trend in channel 24, as channel 23's deviation starts at 18:14:00 and channel 24's at 18:14:00.",
+   "ordering": {
+    "first": "channel_23",
+    "then": "channel_24"
+   },
+   "old_c": true,
+   "new_c": false
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_458",
+   "text": "Channel channel_23 deviates later than channel_21 but earlier than channel_22.",
+   "ordering": {
+    "first": "channel_21",
+    "then": "channel_23"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_359",
+   "text": "The anomaly in channel channel_23 occurred later than the anomaly in channel_15, with E4 preceding E1 in onset.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_23"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_571",
+   "text": "Channel 82's deviation occurs later than Channel 74's: Channel 82's onset at 2002-10-23T00:15:30 precedes Channel 74's at 2002-10-23T00:15:30 with an onset lag of 0 seconds.",
+   "ordering": {
+    "first": "channel_82",
+    "then": "channel_74"
+   },
+   "old_c": true,
+   "new_c": false
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_571",
+   "text": "Channel 73's upward trend started later than channel_2's but was more significant, with a robust z-score of 61.8.",
+   "ordering": {
+    "first": "channel_2",
+    "then": "channel_73"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_432",
+   "text": "Channel 15 deviated later than channel 11, with the deviation starting after the peak of channel 11's deviation.",
+   "ordering": {
+    "first": "channel_11",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_432",
+   "text": "The deviation in channel_15 occurred first, followed by the deviation in channel_17. The onset of the channel_15 deviation was 0 seconds after the earliest onset, while the onset of the channel_17 deviation was 60 seconds later than the channel_15 onset.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_454",
+   "text": "The onset of the deviation in Channel 11 followed that of Channel 16, as E1's onset is before E3's onset.",
+   "ordering": {
+    "first": "channel_11",
+    "then": "channel_16"
+   },
+   "old_c": true,
+   "new_c": false
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_460",
+   "text": "Channel_17 deviated later than channel_15, with an onset 234 seconds after the earliest onset of channel_15.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_460",
+   "text": "Channel 17's anomaly onset is preceded by that of channel 15 by 0 seconds.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_460",
+   "text": "Channel 17's deviation starts later than channel 15 and is of mixed direction, with the onset varying slightly across the window.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_364",
+   "text": "Channel_18's deviation onset is later than that of Channel_15 but earlier than that of Channel_16.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_364",
+   "text": "Channel_17's deviation onset is later than that of Channel_15 and Channel_18.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_400",
+   "text": "Channel_17's deviation onset was later than that of Channel_15, with an onset lag of 0 seconds.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_400",
+   "text": "Channel_11 deviates later than Channel_17, with Channel_17 starting earlier and ending at 2002-11-15T18:36:31.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_11"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_479",
+   "text": "The deviation in channel 13 occurs later than the deviation in channel 12, with E1 being the first in time.",
+   "ordering": {
+    "first": "channel_12",
+    "then": "channel_13"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_479",
+   "text": "Channel channel_20's deviation onset occurred later than channel_13's.",
+   "ordering": {
+    "first": "channel_13",
+    "then": "channel_20"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_369",
+   "text": "Channel 18 deviated later than channel 17 with a peak z-score of -126.8 between 2002-09-10T21:57:30 and 2002-09-10T22:16:00.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_369",
+   "text": "Channel 18 deviated later than Channel 15 and 17, with a peak onset lag of 0 seconds, indicating these deviations might be related.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_369",
+   "text": "Channel channel_17 deviated later than channel_15, with the earliest onset at 2002-09-10T21:57:30 and lasting until 2002-09-10T22:05:00.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_369",
+   "text": "Channel 18 deviated later than channel 15, with onset from 2002-09-10T21:57:30 to 2002-09-10T22:16:00, indicating a temporal sequence.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_369",
+   "text": "Channel 16 deviates later than Channel 15, showing a deviation from 21:59:00 to 22:08:30 with a peak z-score of 72.0.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_16"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission1:id_48",
+   "text": "Channel 41 deviated first, followed by channel 42 and channel 43, with no clear temporal precedence between 42 and 43.",
+   "ordering": {
+    "first": "channel_41",
+    "then": "channel_42"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission1:id_46",
+   "text": "The deviation in channel 14 occurred after channel 29 and preceded channel 21, showing a downward direction.",
+   "ordering": {
+    "first": "channel_29",
+    "then": "channel_21"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission1:id_46",
+   "text": "The downward deviation in channel 14 began slightly later than the deviation in channel 29, suggesting a temporal relationship between the two.",
+   "ordering": {
+    "first": "channel_29",
+    "then": "channel_14"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission1:id_149",
+   "text": "Channel 65's deviation starts later than channel 43's deviation and continues after it has ended, indicating a temporal relationship.",
+   "ordering": {
+    "first": "channel_43",
+    "then": "channel_65"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission1:id_140",
+   "text": "The upward trends in channels channel_41, channel_42, and channel_43 were followed by an upward trend in channel_45, suggesting a sequential pattern.",
+   "ordering": {
+    "first": "channel_41",
+    "then": "channel_45"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission1:id_140",
+   "text": "The mixed trend in channel_43 was followed by upward trends in channel_41 and channel_42, indicating a possible causal relationship.",
+   "ordering": {
+    "first": "channel_43",
+    "then": "channel_41"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission1:id_140",
+   "text": "Channel 43 deviated later than channel 44, beginning at 2010-03-22T01:07:00 and peaking with a robust z-score of 138.4 and a magnitude of 11.9, and its deviation ended at 2010-03-22T01:08:30.",
+   "ordering": {
+    "first": "channel_44",
+    "then": "channel_43"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission1:id_187",
+   "text": "Channel 44 started deviating later than channel 41, with an onset 30 seconds after channel 41's onset.",
+   "ordering": {
+    "first": "channel_41",
+    "then": "channel_44"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission1:id_187",
+   "text": "The deviation in Channel 29 begins at 2013-11-19T15:06:00 and ends at 2013-11-19T15:07:00, following the deviation in Channel 44.",
+   "ordering": {
+    "first": "channel_44",
+    "then": "channel_29"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission1:id_147",
+   "text": "The deviation in channel 28 started later than the deviation in channel 41, with channel 28 deviating from 2010-08-19T06:11:30 to 2010-08-19T07:51:30.",
+   "ordering": {
+    "first": "channel_41",
+    "then": "channel_28"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission1:id_188",
+   "text": "Channel 21 followed Channel 33's deviation, showing an upward trend from 9:06 to 9:07 UTC.",
+   "ordering": {
+    "first": "channel_33",
+    "then": "channel_21"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission1:id_164",
+   "text": "The deviation in channel_41 occurred first and was followed by the deviations in channel_45.",
+   "ordering": {
+    "first": "channel_41",
+    "then": "channel_45"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission1:id_141",
+   "text": "The deviation in channel 22 occurred later than channel 15, with channel 22 starting at 2010-04-28T08:31:30 and channel 15 at 2010-04-28T06:00:00.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_22"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission1:id_183",
+   "text": "The deviations in channel 26 followed the deviations in channel 33.",
+   "ordering": {
+    "first": "channel_33",
+    "then": "channel_26"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission1:id_162",
+   "text": "The deviation in channel 13 followed channel 28 by approximately 180 seconds.",
+   "ordering": {
+    "first": "channel_28",
+    "then": "channel_13"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission1:id_162",
+   "text": "Channel_21's deviation starts later than Channel_28 and shows an upward trend from 2011-09-17T16:16:00 to 2011-09-17T17:56:30.",
+   "ordering": {
+    "first": "channel_28",
+    "then": "channel_21"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission1:id_146",
+   "text": "Channel 21 deviates from 2010-05-23T23:07:30 to 2010-05-23T23:09:30, followed by Channel 33 deviating from 2010-05-23T22:24:30 to 2010-05-23T22:30:00.",
+   "ordering": {
+    "first": "channel_21",
+    "then": "channel_33"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission1:id_174",
+   "text": "The deviation in Channel 33 started later than Channel 58 but ended after it, indicating that Channel 33 began its deviation after Channel 58.",
+   "ordering": {
+    "first": "channel_58",
+    "then": "channel_33"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission1:id_179",
+   "text": "The upward deviation of channel 14 started at 2013-07-23T22:34:30 and ended at 2013-07-23T22:35:30, following the upward deviation of channel 21 from 2013-07-23T22:18:00 to 2013-07-23T22:19:30.",
+   "ordering": {
+    "first": "channel_21",
+    "then": "channel_14"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission1:id_182",
+   "text": "The deviations in channel 41 and channel 42 both followed the onset of the deviation in channel 15, with channel 15 being the first to deviate.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_41"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission1:id_182",
+   "text": "Channel 6 deviated first, followed by Channel 15.",
+   "ordering": {
+    "first": "channel_6",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission1:id_178",
+   "text": "Channel 21 deviated first from 2013-04-25T01:13:30 to 2013-04-25T01:34:30, followed by channel 14 from 2013-04-25T01:13:30 to 2013-04-25T03:31:00.",
+   "ordering": {
+    "first": "channel_21",
+    "then": "channel_14"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission1:id_49",
+   "text": "Channel 47's deviation began later and was preceded by the deviation in channel 50.",
+   "ordering": {
+    "first": "channel_50",
+    "then": "channel_47"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission1:id_49",
+   "text": "Channel 50 shows an upward deviation from 2011-10-08T08:26:30 to 2011-10-08T08:32:00, which follows the mixed deviation in channel 19 from 2011-10-08T08:12:30 to 2011-10-08T08:13:30.",
+   "ordering": {
+    "first": "channel_19",
+    "then": "channel_50"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission1:id_49",
+   "text": "Channel 58 deviated upward from 2011-10-08T10:09:30 to 2011-10-08T12:52:00, following the upward deviation of channel 47 from 2011-10-08T07:48:00 to 2011-10-08T11:07:00.",
+   "ordering": {
+    "first": "channel_47",
+    "then": "channel_58"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission1:id_176",
+   "text": "Channel 42 deviated later than channel 41, as its onset lagged channel 41's onset by 0 seconds.",
+   "ordering": {
+    "first": "channel_41",
+    "then": "channel_42"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission1:id_176",
+   "text": "Channel 43 deviated later than channel 41, as its onset lagged channel 41's onset by 0 seconds.",
+   "ordering": {
+    "first": "channel_41",
+    "then": "channel_43"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission1:id_176",
+   "text": "Channel 44 deviated later than channel 41, as its onset lagged channel 41's onset by 0 seconds.",
+   "ordering": {
+    "first": "channel_41",
+    "then": "channel_44"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission1:id_176",
+   "text": "Channel 52 deviated later than channel 41, as its onset lagged channel 41's onset by 0 seconds.",
+   "ordering": {
+    "first": "channel_41",
+    "then": "channel_52"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission1:id_165",
+   "text": "Channel 43 deviated later than channel 41, with its onset 1 minute and 55 seconds after channel 41's onset.",
+   "ordering": {
+    "first": "channel_41",
+    "then": "channel_43"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission1:id_44",
+   "text": "The up trend in channel 67 began later than the down trend in channel 54, with E6 being the most recent in the up trend and E1 being the most recent in the down trend.",
+   "ordering": {
+    "first": "channel_67",
+    "then": "channel_54"
+   },
+   "old_c": true,
+   "new_c": false
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission1:id_44",
+   "text": "Channel 45 deviates later than channel 43, both showing mixed direction deviations.",
+   "ordering": {
+    "first": "channel_43",
+    "then": "channel_45"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission1:id_181",
+   "text": "The deviation in channel 54 occurred first, followed by deviations in other channels: channel_14, channel_16, channel_21, channel_29, channel_30, and channel_55.",
+   "ordering": {
+    "first": "channel_54",
+    "then": "channel_55"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission1:id_181",
+   "text": "Channel channel_29 showed an up trend from 2013-08-27T17:32:59 to 2013-08-29T17:26:30, following the up trend of channel channel_14.",
+   "ordering": {
+    "first": "channel_14",
+    "then": "channel_29"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission1:id_186",
+   "text": "Channel 43's deviation followed that of channel 41.",
+   "ordering": {
+    "first": "channel_41",
+    "then": "channel_43"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission1:id_139",
+   "text": "Channel 43's downward deviation occurred slightly later than Channel 41's, with the onset lag at 150 seconds.",
+   "ordering": {
+    "first": "channel_41",
+    "then": "channel_43"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission1:id_139",
+   "text": "Channel 41 deviated later than channel 8, with E2 occurring after E1",
+   "ordering": {
+    "first": "channel_8",
+    "then": "channel_41"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission1:id_143",
+   "text": "The deviation in channel 22 occurred first, starting at 2010-05-04T02:48:30 and ending at 2010-05-04T02:49:30, followed by the deviation in channel 60 from 2010-05-04T02:04:30 to 2010-05-04T02:06:00.",
+   "ordering": {
+    "first": "channel_22",
+    "then": "channel_60"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission1:id_138",
+   "text": "The onset of the mixed deviations in channel_59 preceded by 2011 seconds the onset of deviations in channel_52.",
+   "ordering": {
+    "first": "channel_59",
+    "then": "channel_52"
+   },
+   "old_c": true,
+   "new_c": false
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission1:id_138",
+   "text": "The deviation in channel_52 started later than in channel_19 and was of a mixed direction: channel_52's onset at 2009-10-14T08:18:00 and channel_19's at 2009-10-13T08:31:00.",
+   "ordering": {
+    "first": "channel_19",
+    "then": "channel_52"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission1:id_155",
+   "text": "Channel_48 deviated later on April 21, 2011, starting at 22:19:00 and ending at 22:23:00, with a direction of up and a peak z-score of 5.9. This deviation began later than the channel_52 deviation.",
+   "ordering": {
+    "first": "channel_52",
+    "then": "channel_48"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission1:id_155",
+   "text": "Channel 50 deviates later than Channel 48, with an onset after 2011-04-22T03:16:30.",
+   "ordering": {
+    "first": "channel_48",
+    "then": "channel_50"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission1:id_161",
+   "text": "Channel 29's deviation started later than channel 21's, and it lasted longer, ending at 2011-08-16T21:24:00.",
+   "ordering": {
+    "first": "channel_21",
+    "then": "channel_29"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission1:id_148",
+   "text": "Channel channel_29 deviated upward from 2010-07-31T08:43:30 to 2010-07-31T09:46:30, occurring later than channel_21.",
+   "ordering": {
+    "first": "channel_21",
+    "then": "channel_29"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission1:id_148",
+   "text": "Channel 21 deviated first, followed by channel 29, and then channel 14.",
+   "ordering": {
+    "first": "channel_21",
+    "then": "channel_14"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission1:id_148",
+   "text": "The deviation in channel 21 starts later than the deviation in channel 43, indicating that channel 43's deviation is likely the first.",
+   "ordering": {
+    "first": "channel_43",
+    "then": "channel_21"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission1:id_14",
+   "text": "Channel 15 deviated later than channel 25; channel 15 showed mixed direction deviation from 2013-07-02T10:32:00 to 2013-07-02T12:12:30 with a peak z-score of 18.9.",
+   "ordering": {
+    "first": "channel_25",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "syn_point:3007",
+   "text": "The deviation in telemetry channel S4 occurred later than the deviation in S2, with its onset at 2020-01-08T00:06:19, and ended at 2020-01-08T00:08:14, lasting for 115 seconds.",
+   "ordering": {
+    "first": "S2",
+    "then": "S4"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "syn_point:3014",
+   "text": "Channel S4 deviates first from 2020-01-15T00:05:39 to 2020-01-15T00:05:57, followed by channel S1 from 2020-01-15T00:03:20 to 2020-01-15T00:03:46.",
+   "ordering": {
+    "first": "S4",
+    "then": "S1"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "syn_trend:3001",
+   "text": "The onset of the upward deviation in channel S1 occurred after the deviations in channels S2, S3, S4, and S5, with the first onset at 2020-01-02T00:13:32 and a 12 second lag from the start of the deviation window.",
+   "ordering": {
+    "first": "S2",
+    "then": "S3"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "syn_trend:3005",
+   "text": "The upward deviation in channel S1 occurred later than the deviations in channels S0, S2, S3, S4, and S5, as channel S1's deviation onset is 11 seconds after the onset of the deviations in channel S0, S2, S3, S4, and S5.",
+   "ordering": {
+    "first": "S0",
+    "then": "S1"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "syn_range:3000",
+   "text": "The deviation in channel S4 began later, at 2020-01-01T00:11:06 and lasted until 2020-01-01T00:11:23, and was observed later than S3.",
+   "ordering": {
+    "first": "S3",
+    "then": "S4"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "syn_range:3001",
+   "text": "The anomaly in telemetry channel S4 occurred slightly later than the anomaly in S0 (2020-01-02T00:08:01 vs 2020-01-02T00:07:27), suggesting S4's anomaly is a delayed response to the initial event in S0.",
+   "ordering": {
+    "first": "S0",
+    "then": "S4"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "syn_range:3003",
+   "text": "The anomaly in channel S5 began later than the anomaly in channel S4, as channel S5's onset lagged behind channel S4 by 246 seconds.",
+   "ordering": {
+    "first": "S4",
+    "then": "S5"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "syn_range:3010",
+   "text": "Channel S1 deviated differently from the baseline, showing mixed behavior starting at 2020-01-11T00:09:31 and ending at 2020-01-11T00:12:49, following the upward deviation of S0.",
+   "ordering": {
+    "first": "S0",
+    "then": "S1"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "syn_range:3010",
+   "text": "Channel S1 deviates mixed from 2020-01-11T00:09:31 to 2020-01-11T00:12:49, following the upward deviation of channel S3 seen from 2020-01-11T00:05:48 to 2020-01-11T00:07:56.",
+   "ordering": {
+    "first": "S3",
+    "then": "S1"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "syn_range:3011",
+   "text": "The deviation in telemetry channel S4 on 2020-01-12T00:01:04 was the first to occur, followed by a deviation in telemetry channel S3 on 2020-01-12T00:04:36.",
+   "ordering": {
+    "first": "S4",
+    "then": "S3"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "syn_freq:3000",
+   "text": "The S5 deviation occurred first, followed by the S2 deviation.",
+   "ordering": {
+    "first": "S5",
+    "then": "S2"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "syn_freq:3004",
+   "text": "The deviation in channel S2 follows the deviation in channel S0 by an onset lag of 8.3 seconds.",
+   "ordering": {
+    "first": "S0",
+    "then": "S2"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "syn_freq:3007",
+   "text": "The deviation in channel S2 occurred later than that in channel S4, with the onset of S2's deviation preceding S4's by 8 seconds.",
+   "ordering": {
+    "first": "S4",
+    "then": "S2"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "syn_freq:3012",
+   "text": "The deviation in telemetry channel S5 occurred first, followed by another deviation in telemetry channel S4.",
+   "ordering": {
+    "first": "S5",
+    "then": "S4"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_353",
+   "text": "The deviation in channel 10 starts later than that in channel 17, indicating a temporal relation.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_10"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_353",
+   "text": "Channel channel_15 deviates later than channel_10, with the earliest onset at 2002-08-10T16:13:10.",
+   "ordering": {
+    "first": "channel_10",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_437",
+   "text": "Channel 24 deviates later than channel 22, with a peak z-score of 156.3, but the temporal relation between the deviations cannot be determined from the given data.",
+   "ordering": {
+    "first": "channel_22",
+    "then": "channel_24"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_368",
+   "text": "Channel 21 deviated first, followed by channel 22, then channel 23.",
+   "ordering": {
+    "first": "channel_21",
+    "then": "channel_23"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_368",
+   "text": "The deviation in channel_24 occurred later than that in channel_23, with the first deviation in channel_24 starting at 2002-09-09T22:42:30 and ending at 2002-09-09T22:44:30.",
+   "ordering": {
+    "first": "channel_23",
+    "then": "channel_24"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_352",
+   "text": "Channel_16 deviated later than channel_18 from 2002-08-08T10:02:40 to 2002-08-08T12:00:30 with a peak z-score of -41.8, implying that channel_18's anomaly occurred before channel_16.",
+   "ordering": {
+    "first": "channel_18",
+    "then": "channel_16"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_367",
+   "text": "Channel_18 deviates later than Channel_15, with an onset lag of 0 seconds from 2002-09-07T22:07:30 to 2002-09-07T23:13:00.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_512",
+   "text": "Channel 18 deviated down later than channel 17 by 30 seconds, both deviating within the same window.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_512",
+   "text": "Channel 16 deviates first, from 2003-05-14T01:29:27 to 2003-05-14T01:41:09, followed by channel 17 starting from 2003-05-14T01:29:27 to 2003-05-14T01:42:39.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_512",
+   "text": "Channel 18 shows a mixed direction deviation from 2003-05-14T01:29:27 to 2003-05-14T01:44:45, following channel 16.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_478",
+   "text": "The downward trend in channel 20, which started at 19:53:30, was preceded by a mixed trend in channel 16, which started at 19:23:30.",
+   "ordering": {
+    "first": "channel_20",
+    "then": "channel_16"
+   },
+   "old_c": true,
+   "new_c": false
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_358",
+   "text": "Channel 15 deviated first, followed by Channel 17.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_503",
+   "text": "Channel 20's deviation started at 2003-05-03T05:59:30, followed by channel 17's deviation starting at 2003-05-03T05:59:30.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_20"
+   },
+   "old_c": true,
+   "new_c": false
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_415",
+   "text": "Channel 39's deviations occurred later than those of Channel 17, as evidenced by their onset times.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_39"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_415",
+   "text": "Channel 21 deviates later than Channel 22, with a peak z-score of 5.0 from 15:51:00 to 16:42:00.",
+   "ordering": {
+    "first": "channel_22",
+    "then": "channel_21"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_415",
+   "text": "Channel_22 deviates later than Channel_17, with Channel_17 deviating from 2002-12-12T15:51:00 to 2002-12-12T16:46:30 and Channel_22 deviating from 2002-12-12T15:51:00 to 2002-12-12T16:47:30.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_22"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_412",
+   "text": "Channel 20's anomaly followed channel 17's anomaly, with a temporal onset lag of 90 seconds, indicating a temporal sequence of events.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_20"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_520",
+   "text": "Channel_22 shows a mixed deviation with a robust z-score of 9.5 from 2003-06-04T00:06:40 to 2003-06-04T00:13:54, which follows the mixed deviation in Channel_16.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_22"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_499",
+   "text": "Channel channel_11 deviates first from 2003-04-25T09:42:30, followed by channel_17.",
+   "ordering": {
+    "first": "channel_11",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_499",
+   "text": "Channel channel_20 deviates first from 2003-04-25T09:42:30, followed by channel_46.",
+   "ordering": {
+    "first": "channel_20",
+    "then": "channel_46"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_344",
+   "text": "Channel 23 deviates later than Channel 15, with onset at 17:52:00, after Channel 15 ended at 18:17:30, indicating that Channel 23's anomaly is a later occurrence.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_23"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_451",
+   "text": "Channel channel_11 deviated first, followed by channel_12.",
+   "ordering": {
+    "first": "channel_11",
+    "then": "channel_12"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_451",
+   "text": "Channel 13 deviates later than channel 12, with its onset at 2003-01-16T16:11:30 and a peak z-score of 27.0, indicating that the deviation in channel 12 precedes that in channel 13.",
+   "ordering": {
+    "first": "channel_12",
+    "then": "channel_13"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_521",
+   "text": "Channel 15 deviated mixed from 2003-06-07T05:16:36 to 2003-06-07T05:28:36 with an onset later than Channel 26 and 25.",
+   "ordering": {
+    "first": "channel_26",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_521",
+   "text": "Channel 17 deviated mixed from 2003-06-07T05:16:36 to 2003-06-07T05:28:18 with an onset later than Channel 26 and 25.",
+   "ordering": {
+    "first": "channel_26",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_377",
+   "text": "Channel 20 deviated from the baseline with a mixed direction, following Channel 15's deviation from 2002-09-30T06:47:12 to 2002-09-30T07:18:42.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_20"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_468",
+   "text": "Channel_19 showed a deviation that started later than Channel_15, with Channel_19's onset at February 12th, 2003, 20:37:00 and Channel_15's at February 12th, 2003, 21:26:00.",
+   "ordering": {
+    "first": "channel_19",
+    "then": "channel_15"
+   },
+   "old_c": true,
+   "new_c": false
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_580",
+   "text": "Channel 74 experienced a down-direction deviation that preceded and was followed by channel 82.",
+   "ordering": {
+    "first": "channel_74",
+    "then": "channel_82"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_498",
+   "text": "Channel 13 deviated later than Channel 24, with a peak z-score of 185.6 and onset at 2003-04-22T16:35:42, indicating that Channel 24's anomaly likely preceded Channel 13's.",
+   "ordering": {
+    "first": "channel_24",
+    "then": "channel_13"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_635",
+   "text": "Channel 71 deviated up from 2002-09-29T19:08:30 to 2002-09-29T19:29:30, followed by channel 72 which also deviated up from the same time.",
+   "ordering": {
+    "first": "channel_71",
+    "then": "channel_72"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_343",
+   "text": "Channel 15 deviated later than channel 10, with an onset at 2002-07-10T03:12:30 and a peak z-score of 250.3.",
+   "ordering": {
+    "first": "channel_10",
+    "then": "channel_15"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_343",
+   "text": "The down deviation in channel 12 began at July 10, 2002 03:15:00 UTC and ended at 2002-07-10T03:50:00 UTC, following the mixed deviation in channel 15.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_12"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_366",
+   "text": "Channel 18's deviation starts later than channel 15 and 19 but ends later, indicating it follows the initial deviating channels.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_366",
+   "text": "Channel 18's deviation started at 2002-09-06T08:28:00, followed by channel 17's deviation starting at 2002-09-06T08:28:00.",
+   "ordering": {
+    "first": "channel_18",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_416",
+   "text": "Channel 22 deviated later than channel 16, with an onset at 2002-12-14T15:16:00 and a peak z-score of -138.0 from 2002-12-14T15:16:00 to 2002-12-14T18:53:30.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_22"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_416",
+   "text": "Channel 21 deviated later than Channel 24, indicating a temporal progression of the anomaly.",
+   "ordering": {
+    "first": "channel_24",
+    "then": "channel_21"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_351",
+   "text": "Channel_68 began its mixed-direction anomaly at 2002-08-06T11:33:00 and was preceded by Channel_15's anomaly at 2002-08-06T19:13:30.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_68"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_362",
+   "text": "Channel 18 deviated later than Channel 17, as Channel 18's onset was 60 seconds after the onset of Channel 17.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_622",
+   "text": "The upward deviation in channel_96 was preceded by the upward deviation in channel_27, according to the evidence.",
+   "ordering": {
+    "first": "channel_27",
+    "then": "channel_96"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_622",
+   "text": "Channel 29 deviated later than channel 96, as channel 96's deviation onset lagged behind channel 29's onset by more than 0 seconds.",
+   "ordering": {
+    "first": "channel_96",
+    "then": "channel_29"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_622",
+   "text": "Channel 99 deviated later than channel 96, as channel 96's deviation onset lagged behind channel 99's onset by more than 0 seconds.",
+   "ordering": {
+    "first": "channel_96",
+    "then": "channel_99"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_622",
+   "text": "The upward deviation in channel_96 was preceded by the upward deviation in channel_27, according to the evidence.",
+   "ordering": {
+    "first": "channel_27",
+    "then": "channel_96"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "robust_z",
+   "event_id": "mission2:id_578",
+   "text": "Channel_73 deviated later than channel_10, indicating that the anomaly in channel_73 may have developed after the anomaly in channel_10.",
+   "ordering": {
+    "first": "channel_10",
+    "then": "channel_73"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_469",
+   "text": "Channel channel_18 deviated later than channel_17.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_469",
+   "text": "Channel 18 deviated later than channel 15, with a mixed direction between 2003-02-15T20:24:30 and 2003-02-15T21:25:00, reaching a peak z-score of 194.8.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_469",
+   "text": "Channel 44 deviated later than channel 20, with a mixed direction between 2003-02-15T20:24:30 and 2003-02-15T22:21:30, reaching a peak z-score of 20.5.",
+   "ordering": {
+    "first": "channel_20",
+    "then": "channel_44"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_444",
+   "text": "Channel 17's onset is later than channel 9's, with an onset lag of 1908 seconds.",
+   "ordering": {
+    "first": "channel_9",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_444",
+   "text": "Channel 9 deviates later than channel 12, peaking at 2003-01-03T15:01:00Z and channel 17 peaking at 2003-01-03T06:09:00Z.",
+   "ordering": {
+    "first": "channel_12",
+    "then": "channel_9"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_444",
+   "text": "Channel 9 deviates later than channel 17, peaking at 2003-01-03T15:01:00Z and channel 17 peaking at 2003-01-03T06:09:00Z.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_9"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_438",
+   "text": "Channel 19 deviates later than Channel 17; it starts from 2002-12-29T17:18:30 to 2002-12-29T18:18:30.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_19"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_597",
+   "text": "The deviation in channel 9 started first, then followed by the deviation in channel 81.",
+   "ordering": {
+    "first": "channel_9",
+    "then": "channel_81"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_597",
+   "text": "The onset of the deviation in channel 86, which shows a mixed direction, followed the onset of the deviation in channel 74 by approximately 750 seconds.",
+   "ordering": {
+    "first": "channel_74",
+    "then": "channel_86"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_372",
+   "text": "Channel 23 deviates later than channel 22; channel 23's onset at 2002-09-18T05:18:02 is after channel 22's onset.",
+   "ordering": {
+    "first": "channel_22",
+    "then": "channel_23"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_370",
+   "text": "Channel 18's deviation onset is later than that of channel 17, with channel 18 starting at 2002-09-11T03:15:21.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_18"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_375",
+   "text": "Channel 19 deviated first with a magnitude of -44.7 and mixed direction, followed by channel 24 with a magnitude of 38.1 and mixed direction.",
+   "ordering": {
+    "first": "channel_19",
+    "then": "channel_24"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_349",
+   "text": "Channel 79's anomaly starts later than Channel 17's anomaly, indicating that Channel 79's deviation is temporally related to the earlier Channel 17 anomaly.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_79"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "oracle",
+   "event_id": "mission2:id_426",
+   "text": "Channel 21 showed a mixed upward trend from 2002-12-20T04:43:45 to 2002-12-20T04:54:00 with a peak z-score of 27.4, and it started later than channel 23.",
+   "ordering": {
+    "first": "channel_23",
+    "then": "channel_21"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_426",
+   "text": "Channel 24 deviates later than channel 21, with an onset lag of 30 seconds.",
+   "ordering": {
+    "first": "channel_21",
+    "then": "channel_24"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_516",
+   "text": "Channel 12 deviated first, followed by Channel 11, with Channel 12 deviating from 23:44:46 UTC on 2003-05-22 to 00:15:58 UTC on 2003-05-23, while Channel 11 deviated from 23:47:46 UTC on 2003-05-22 to 00:02:28 UTC on 2003-05-23.",
+   "ordering": {
+    "first": "channel_12",
+    "then": "channel_11"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_516",
+   "text": "Channel 11 deviates first, followed by channel 13. The deviation in channel 11 starts at t=2003-05-22T23:47:46 and the deviation in channel 13 starts at t=2003-05-22T23:47:46.",
+   "ordering": {
+    "first": "channel_11",
+    "then": "channel_13"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_429",
+   "text": "Channel 17's anomaly starts later than channel 15's anomaly.",
+   "ordering": {
+    "first": "channel_15",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "lstm_telemanom",
+   "event_id": "mission2:id_429",
+   "text": "Channel 19's anomaly starts later than channel 17's anomaly.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_19"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite+abstain",
+   "det": "oracle",
+   "event_id": "mission2:id_429",
+   "text": "Channel_16 deviates first, followed by Channel_17, as evidenced by onset_lag_s of 36 seconds for Channel_16.",
+   "ordering": {
+    "first": "channel_16",
+    "then": "channel_17"
+   },
+   "old_c": false,
+   "new_c": true
+  },
+  {
+   "model": "Qwen2.5-3B-Instruct",
+   "cond": "table_cite",
+   "det": "robust_z",
+   "event_id": "mission2:id_433",
+   "text": "Channel 21 deviated later than channel 17; channel 17's deviation onset precedes channel 21's deviation onset at 2002-12-24T08:53:00 to 2002-12-24T08:55:30.",
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_21"
+   },
+   "old_c": false,
+   "new_c": true
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+ANCHOR CHECK: PASS 2026-12-15T20:53:10Z
+logs/TEST_anchors_DONE present (12/12 model x seed rc=0, chain end 2026-12-15T20:02:19Z)
+aggregate: work/runs/abl_test/anchors_agg.{json,md} via frozen code/aggregate_ablation.py (sha256 651917ea...a85b)
+compare: work/runs/abl_test/anchors_vs_published.{md,json} via frozen code/compare_anchors.py (sha256 fcd34882...4d66)
+published: server_work/telemetry_s1_backup_20261123/repo/results/main_test.csv sha256 529980ac...ee37 (identical to results/main_test.csv at the private code backup 5a4b456)
+Primary cells compared: 28; failures: 0
+cf5aa355dcafc92750e21c305be41435c9e43487339a4fda0fb17e88a05f0530  work/runs/abl_test/anchors_agg.json
+f97e37eef55bdb40c8fe1395cff1cc0fe167ade84bc0c3f9753e4c500c08cfb3  work/runs/abl_test/anchors_vs_published.json
+35e5502fcf44c4290d7acdff38e96b6b85cbf13ad4ed95d50600df9d41027c86  work/runs/abl_test/anchors_vs_published.md

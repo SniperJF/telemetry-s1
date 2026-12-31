@@ -1,0 +1,14 @@
+TEST_ablations_CHAIN_START gpu0 2026-12-15T20:53:10Z
+TEST_ablations Qwen2.5-7B-Instruct seed0 rc=0 2026-12-15T21:15:09Z
+TEST_ablations Qwen2.5-7B-Instruct seed1 rc=0 2026-12-15T21:37:06Z
+TEST_ablations Qwen2.5-7B-Instruct seed2 rc=0 2026-12-15T21:59:09Z
+TEST_ablations Qwen2.5-7B-Instruct-lora-sft-v2-retrain seed0 rc=0 2026-12-15T22:20:42Z
+TEST_ablations Qwen2.5-7B-Instruct-lora-sft-v2-retrain seed1 rc=0 2026-12-15T22:42:22Z
+TEST_ablations Qwen2.5-7B-Instruct-lora-sft-v2-retrain seed2 rc=0 2026-12-15T23:03:53Z
+TEST_ablations Qwen2.5-3B-Instruct seed0 rc=0 2026-12-15T23:17:36Z
+TEST_ablations Qwen2.5-3B-Instruct seed1 rc=0 2026-12-15T23:31:12Z
+TEST_ablations Qwen2.5-3B-Instruct seed2 rc=0 2026-12-15T23:44:50Z
+TEST_ablations Qwen2.5-3B-Instruct-lora-sft-v2-retrain seed0 rc=0 2026-12-15T23:58:01Z
+TEST_ablations Qwen2.5-3B-Instruct-lora-sft-v2-retrain seed1 rc=0 2026-12-16T00:11:15Z
+TEST_ablations Qwen2.5-3B-Instruct-lora-sft-v2-retrain seed2 rc=0 2026-12-16T00:24:31Z
+TEST_ablations_CHAIN_END 2026-12-16T00:24:31Z

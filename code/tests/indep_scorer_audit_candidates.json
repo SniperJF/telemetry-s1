@@ -1,0 +1,3156 @@
+[
+ {
+  "event_id": "syn_point:1009",
+  "dataset": "synthetic",
+  "model": "Qwen2.5-7B-Instruct",
+  "condition": "table_cite+abstain|lstm_telemanom|none",
+  "pid": 732,
+  "type": "observation",
+  "text": "Channel S3 showed a significant increase starting at 2020-01-10T00:04:02.",
+  "schema": {
+   "channel": "S3",
+   "t_start": "2020-01-10T00:04:02",
+   "t_end": "2020-01-10T00:04:14",
+   "direction": "up",
+   "ordering": null,
+   "hedged": false
+  },
+  "gold_channels": [
+   "s3",
+   "s5"
+  ],
+  "gold_intervals": [
+   {
+    "channel": "S3",
+    "start": "2020-01-10T00:04:02",
+    "end": "2020-01-10T00:04:12"
+   },
+   {
+    "channel": "S5",
+    "start": "2020-01-10T00:08:42",
+    "end": "2020-01-10T00:09:37"
+   },
+   {
+    "channel": "S3",
+    "start": "2020-01-10T00:13:51",
+    "end": "2020-01-10T00:14:55"
+   },
+   {
+    "channel": "S5",
+    "start": "2020-01-10T00:15:28",
+    "end": "2020-01-10T00:15:50"
+   }
+  ],
+  "window": [
+   "2020-01-10T00:00:00",
+   "2020-01-10T00:16:39"
+  ],
+  "window_channels": [
+   "S0",
+   "S1",
+   "S2",
+   "S3",
+   "S4",
+   "S5"
+  ],
+  "score": {
+   "fully_correct": true,
+   "eligible": true,
+   "channel_ok": true,
+   "interval_ok": true,
+   "dir_ok": true,
+   "mag_ok": false,
+   "iou": 0.8333333333333334,
+   "onset_err_s": 0.0,
+   "raw_direction": "up",
+   "mean_shift_z": 0.30731674601807385,
+   "peak_z": 0.9833652062881351,
+   "unsupported": false,
+   "order_ok": null,
+   "text_parse_ok": true,
+   "text_fully_correct": false
+  },
+  "text_parse": {
+   "parse_ok": true,
+   "channels": [
+    "s3"
+   ],
+   "channel": "s3",
+   "t_start": "2020-01-10T00:04:02",
+   "t_end": "2020-01-10T00:04:02",
+   "direction": "up",
+   "ordering": null,
+   "kind": "observation"
+  }
+ },
+ {
+  "event_id": "syn_point:1009",
+  "dataset": "synthetic",
+  "model": "Qwen3-8B",
+  "condition": "table_cite|lstm_telemanom|none",
+  "pid": 731,
+  "type": "observation",
+  "text": "Channel S5 showed an upward deviation starting at 2020-01-10T00:15:28 with a peak z-score of 82.1.",
+  "schema": {
+   "channel": "S5",
+   "t_start": "2020-01-10T00:15:28",
+   "t_end": "2020-01-10T00:15:46",
+   "direction": "up",
+   "ordering": null,
+   "hedged": false
+  },
+  "gold_channels": [
+   "s3",
+   "s5"
+  ],
+  "gold_intervals": [
+   {
+    "channel": "S3",
+    "start": "2020-01-10T00:04:02",
+    "end": "2020-01-10T00:04:12"
+   },
+   {
+    "channel": "S5",
+    "start": "2020-01-10T00:08:42",
+    "end": "2020-01-10T00:09:37"
+   },
+   {
+    "channel": "S3",
+    "start": "2020-01-10T00:13:51",
+    "end": "2020-01-10T00:14:55"
+   },
+   {
+    "channel": "S5",
+    "start": "2020-01-10T00:15:28",
+    "end": "2020-01-10T00:15:50"
+   }
+  ],
+  "window": [
+   "2020-01-10T00:00:00",
+   "2020-01-10T00:16:39"
+  ],
+  "window_channels": [
+   "S0",
+   "S1",
+   "S2",
+   "S3",
+   "S4",
+   "S5"
+  ],
+  "score": {
+   "fully_correct": true,
+   "eligible": true,
+   "channel_ok": true,
+   "interval_ok": true,
+   "dir_ok": true,
+   "mag_ok": false,
+   "iou": 0.8181818181818182,
+   "onset_err_s": 0.0,
+   "raw_direction": "up",
+   "mean_shift_z": 0.004924787269822183,
+   "peak_z": 0.9943923121241562,
+   "unsupported": false,
+   "order_ok": null,
+   "text_parse_ok": true,
+   "text_fully_correct": false
+  },
+  "text_parse": {
+   "parse_ok": true,
+   "channels": [
+    "s5"
+   ],
+   "channel": "s5",
+   "t_start": "2020-01-10T00:15:28",
+   "t_end": "2020-01-10T00:15:28",
+   "direction": "up",
+   "ordering": null,
+   "kind": "observation"
+  }
+ },
+ {
+  "event_id": "syn_freq:1012",
+  "dataset": "synthetic",
+  "model": "Qwen3-8B",
+  "condition": "table_cite|lstm_telemanom|none",
+  "pid": 868,
+  "type": "observation",
+  "text": "Channel S4 showed a significant upward deviation starting at 2020-01-13T00:15:04.",
+  "schema": {
+   "channel": "S4",
+   "t_start": "2020-01-13T00:15:04",
+   "t_end": "2020-01-13T00:15:20",
+   "direction": "up",
+   "ordering": null,
+   "hedged": false
+  },
+  "gold_channels": [
+   "s0",
+   "s4"
+  ],
+  "gold_intervals": [
+   {
+    "channel": "S4",
+    "start": "2020-01-13T00:05:19",
+    "end": "2020-01-13T00:05:26"
+   },
+   {
+    "channel": "S4",
+    "start": "2020-01-13T00:11:18",
+    "end": "2020-01-13T00:11:25"
+   },
+   {
+    "channel": "S0",
+    "start": "2020-01-13T00:11:58",
+    "end": "2020-01-13T00:12:05"
+   },
+   {
+    "channel": "S4",
+    "start": "2020-01-13T00:15:04",
+    "end": "2020-01-13T00:15:19"
+   }
+  ],
+  "window": [
+   "2020-01-13T00:00:00",
+   "2020-01-13T00:16:39"
+  ],
+  "window_channels": [
+   "S0",
+   "S1",
+   "S2",
+   "S3",
+   "S4",
+   "S5"
+  ],
+  "score": {
+   "fully_correct": true,
+   "eligible": true,
+   "channel_ok": true,
+   "interval_ok": true,
+   "dir_ok": true,
+   "mag_ok": false,
+   "iou": 0.9375,
+   "onset_err_s": 0.0,
+   "raw_direction": "up",
+   "mean_shift_z": 0.12470124346653384,
+   "peak_z": 0.9244555816727611,
+   "unsupported": false,
+   "order_ok": null,
+   "text_parse_ok": true,
+   "text_fully_correct": false
+  },
+  "text_parse": {
+   "parse_ok": true,
+   "channels": [
+    "s4"
+   ],
+   "channel": "s4",
+   "t_start": "2020-01-13T00:15:04",
+   "t_end": "2020-01-13T00:15:04",
+   "direction": "up",
+   "ordering": null,
+   "kind": "observation"
+  }
+ },
+ {
+  "event_id": "syn_range:1009",
+  "dataset": "synthetic",
+  "model": "Qwen2.5-7B-Instruct",
+  "condition": "table_cite+abstain|lstm_telemanom|none",
+  "pid": 813,
+  "type": "observation",
+  "text": "Channel S0 showed a significant deviation starting at 2020-01-10T00:15:51 with a peak z-score of 66.4.",
+  "schema": {
+   "channel": "S0",
+   "t_start": "2020-01-10T00:15:51",
+   "t_end": "2020-01-10T00:15:59",
+   "direction": "mixed",
+   "ordering": null,
+   "hedged": true
+  },
+  "gold_channels": [
+   "s4"
+  ],
+  "gold_intervals": [
+   {
+    "channel": "S4",
+    "start": "2020-01-10T00:02:16",
+    "end": "2020-01-10T00:02:38"
+   }
+  ],
+  "window": [
+   "2020-01-10T00:00:00",
+   "2020-01-10T00:16:39"
+  ],
+  "window_channels": [
+   "S0",
+   "S1",
+   "S2",
+   "S3",
+   "S4",
+   "S5"
+  ],
+  "score": {
+   "fully_correct": false,
+   "eligible": true,
+   "channel_ok": false,
+   "interval_ok": false,
+   "dir_ok": true,
+   "mag_ok": false,
+   "iou": null,
+   "onset_err_s": null,
+   "raw_direction": "down",
+   "mean_shift_z": -0.5974390514438833,
+   "peak_z": -4.046660029129922,
+   "unsupported": false,
+   "order_ok": null,
+   "text_parse_ok": true,
+   "text_fully_correct": false
+  },
+  "text_parse": {
+   "parse_ok": true,
+   "channels": [
+    "s0"
+   ],
+   "channel": "s0",
+   "t_start": "2020-01-10T00:15:51",
+   "t_end": "2020-01-10T00:15:51",
+   "direction": null,
+   "ordering": null,
+   "kind": "observation"
+  }
+ },
+ {
+  "event_id": "syn_range:1001",
+  "dataset": "synthetic",
+  "model": "Qwen2.5-7B-Instruct",
+  "condition": "table_cite|lstm_telemanom|none",
+  "pid": 788,
+  "type": "observation",
+  "text": "Channel S2 showed a mixed deviation starting at 2020-01-02T00:02:55, with a peak z-score of 128.2.",
+  "schema": {
+   "channel": "S2",
+   "t_start": "2020-01-02T00:02:55",
+   "t_end": "2020-01-02T00:03:45",
+   "direction": "mixed",
+   "ordering": null,
+   "hedged": false
+  },
+  "gold_channels": [
+   "s2",
+   "s5"
+  ],
+  "gold_intervals": [
+   {
+    "channel": "S5",
+    "start": "2020-01-02T00:00:36",
+    "end": "2020-01-02T00:00:41"
+   },
+   {
+    "channel": "S2",
+    "start": "2020-01-02T00:03:11",
+    "end": "2020-01-02T00:03:16"
+   },
+   {
+    "channel": "S5",
+    "start": "2020-01-02T00:03:12",
+    "end": "2020-01-02T00:03:20"
+   },
+   {
+    "channel": "S2",
+    "start": "2020-01-02T00:11:36",
+    "end": "2020-01-02T00:11:47"
+   },
+   {
+    "channel": "S2",
+    "start": "2020-01-02T00:15:51",
+    "end": "2020-01-02T00:16:04"
+   }
+  ],
+  "window": [
+   "2020-01-02T00:00:00",
+   "2020-01-02T00:16:39"
+  ],
+  "window_channels": [
+   "S0",
+   "S1",
+   "S2",
+   "S3",
+   "S4",
+   "S5"
+  ],
+  "score": {
+   "fully_correct": false,
+   "eligible": true,
+   "channel_ok": true,
+   "interval_ok": false,
+   "dir_ok": true,
+   "mag_ok": false,
+   "iou": 0.1,
+   "onset_err_s": 16.0,
+   "raw_direction": "down",
+   "mean_shift_z": -1.2352822778438766,
+   "peak_z": -11.946864608152165,
+   "unsupported": false,
+   "order_ok": null,
+   "text_parse_ok": true,
+   "text_fully_correct": false
+  },
+  "text_parse": {
+   "parse_ok": true,
+   "channels": [
+    "s2"
+   ],
+   "channel": "s2",
+   "t_start": "2020-01-02T00:02:55",
+   "t_end": "2020-01-02T00:02:55",
+   "direction": "mixed",
+   "ordering": null,
+   "kind": "observation"
+  }
+ },
+ {
+  "event_id": "syn_trend:1012",
+  "dataset": "synthetic",
+  "model": "Qwen3-8B",
+  "condition": "table_cite+abstain|lstm_telemanom|none",
+  "pid": 781,
+  "type": "observation",
+  "text": "Channel S2 shows an upward deviation starting at 2020-01-13T00:15:58 with a peak z-score of 24.4.",
+  "schema": {
+   "channel": "S2",
+   "t_start": "2020-01-13T00:15:58",
+   "t_end": "2020-01-13T00:16:00",
+   "direction": "up",
+   "ordering": null,
+   "hedged": false
+  },
+  "gold_channels": [
+   "s0"
+  ],
+  "gold_intervals": [
+   {
+    "channel": "S0",
+    "start": "2020-01-13T00:13:20",
+    "end": "2020-01-13T00:14:53"
+   }
+  ],
+  "window": [
+   "2020-01-13T00:00:00",
+   "2020-01-13T00:16:39"
+  ],
+  "window_channels": [
+   "S0",
+   "S1",
+   "S2",
+   "S3",
+   "S4",
+   "S5"
+  ],
+  "score": {
+   "fully_correct": false,
+   "eligible": true,
+   "channel_ok": false,
+   "interval_ok": false,
+   "dir_ok": true,
+   "mag_ok": false,
+   "iou": null,
+   "onset_err_s": null,
+   "raw_direction": "up",
+   "mean_shift_z": 2.3239723883871295,
+   "peak_z": 2.4646520308404494,
+   "unsupported": false,
+   "order_ok": null,
+   "text_parse_ok": true,
+   "text_fully_correct": false
+  },
+  "text_parse": {
+   "parse_ok": true,
+   "channels": [
+    "s2"
+   ],
+   "channel": "s2",
+   "t_start": "2020-01-13T00:15:58",
+   "t_end": "2020-01-13T00:15:58",
+   "direction": "up",
+   "ordering": null,
+   "kind": "observation"
+  }
+ },
+ {
+  "event_id": "syn_range:1006",
+  "dataset": "synthetic",
+  "model": "Qwen3-8B",
+  "condition": "table_cite+abstain|lstm_telemanom|none",
+  "pid": 805,
+  "type": "observation",
+  "text": "Channel S1 showed a mixed deviation with a peak z-score of 15.9 between 2020-01-07T00:01:45 and 2020-01-07T00:02:01.",
+  "schema": {
+   "channel": "S1",
+   "t_start": "2020-01-07T00:01:45",
+   "t_end": "2020-01-07T00:02:01",
+   "direction": "mixed",
+   "ordering": null,
+   "hedged": false
+  },
+  "gold_channels": [
+   "s0",
+   "s1"
+  ],
+  "gold_intervals": [
+   {
+    "channel": "S1",
+    "start": "2020-01-07T00:00:55",
+    "end": "2020-01-07T00:01:56"
+   },
+   {
+    "channel": "S1",
+    "start": "2020-01-07T00:09:43",
+    "end": "2020-01-07T00:10:17"
+   },
+   {
+    "channel": "S0",
+    "start": "2020-01-07T00:13:27",
+    "end": "2020-01-07T00:14:24"
+   }
+  ],
+  "window": [
+   "2020-01-07T00:00:00",
+   "2020-01-07T00:16:39"
+  ],
+  "window_channels": [
+   "S0",
+   "S1",
+   "S2",
+   "S3",
+   "S4",
+   "S5"
+  ],
+  "score": {
+   "fully_correct": false,
+   "eligible": true,
+   "channel_ok": true,
+   "interval_ok": true,
+   "dir_ok": false,
+   "mag_ok": true,
+   "iou": 0.16666666666666666,
+   "onset_err_s": 50.0,
+   "raw_direction": "down",
+   "mean_shift_z": -5.255152138327898,
+   "peak_z": -9.97154794400516,
+   "unsupported": false,
+   "order_ok": null,
+   "text_parse_ok": true,
+   "text_fully_correct": false
+  },
+  "text_parse": {
+   "parse_ok": true,
+   "channels": [
+    "s1"
+   ],
+   "channel": "s1",
+   "t_start": "2020-01-07T00:01:45",
+   "t_end": "2020-01-07T00:02:01",
+   "direction": "mixed",
+   "ordering": null,
+   "kind": "observation"
+  }
+ },
+ {
+  "event_id": "syn_range:1011",
+  "dataset": "synthetic",
+  "model": "Qwen3-8B",
+  "condition": "table_cite+abstain|lstm_telemanom|none",
+  "pid": 821,
+  "type": "observation",
+  "text": "Channel S3 showed a significant deviation starting at 2020-01-12T00:02:12 with a peak z-score of 44.5.",
+  "schema": {
+   "channel": "S3",
+   "t_start": "2020-01-12T00:02:12",
+   "t_end": "2020-01-12T00:02:28",
+   "direction": "mixed",
+   "ordering": null,
+   "hedged": false
+  },
+  "gold_channels": [
+   "s3",
+   "s4"
+  ],
+  "gold_intervals": [
+   {
+    "channel": "S3",
+    "start": "2020-01-12T00:02:12",
+    "end": "2020-01-12T00:03:01"
+   },
+   {
+    "channel": "S3",
+    "start": "2020-01-12T00:07:48",
+    "end": "2020-01-12T00:08:03"
+   },
+   {
+    "channel": "S4",
+    "start": "2020-01-12T00:12:57",
+    "end": "2020-01-12T00:13:02"
+   }
+  ],
+  "window": [
+   "2020-01-12T00:00:00",
+   "2020-01-12T00:16:39"
+  ],
+  "window_channels": [
+   "S0",
+   "S1",
+   "S2",
+   "S3",
+   "S4",
+   "S5"
+  ],
+  "score": {
+   "fully_correct": false,
+   "eligible": true,
+   "channel_ok": true,
+   "interval_ok": true,
+   "dir_ok": false,
+   "mag_ok": false,
+   "iou": 0.32653061224489793,
+   "onset_err_s": 0.0,
+   "raw_direction": "down",
+   "mean_shift_z": -7.94834646291234,
+   "peak_z": -10.729124560777834,
+   "unsupported": false,
+   "order_ok": null,
+   "text_parse_ok": true,
+   "text_fully_correct": false
+  },
+  "text_parse": {
+   "parse_ok": true,
+   "channels": [
+    "s3"
+   ],
+   "channel": "s3",
+   "t_start": "2020-01-12T00:02:12",
+   "t_end": "2020-01-12T00:02:12",
+   "direction": null,
+   "ordering": null,
+   "kind": "observation"
+  }
+ },
+ {
+  "event_id": "mission1:id_126",
+  "dataset": "esa_adb",
+  "model": "Qwen3-8B",
+  "condition": "table_cite+abstain|lstm_telemanom|none",
+  "pid": 696,
+  "type": "observation",
+  "text": "Channel_14 showed a significant downward deviation starting at 2008-02-21T11:40:30.",
+  "schema": {
+   "channel": "channel_14",
+   "t_start": "2008-02-21T11:40:30",
+   "t_end": "2008-02-21T11:46:30",
+   "direction": "down",
+   "ordering": null,
+   "hedged": false
+  },
+  "gold_channels": [
+   "channel_14",
+   "channel_21",
+   "channel_29"
+  ],
+  "gold_intervals": [
+   {
+    "channel": "channel_14",
+    "start": "2008-02-21T11:37:15.273000",
+    "end": "2008-02-21T17:26:45.273000"
+   },
+   {
+    "channel": "channel_21",
+    "start": "2008-02-21T11:38:45.273000",
+    "end": "2008-02-21T16:47:45.273000"
+   },
+   {
+    "channel": "channel_29",
+    "start": "2008-02-21T11:40:15.273000",
+    "end": "2008-02-21T17:20:45.273000"
+   }
+  ],
+  "window": [
+   "2008-02-21T05:37:30",
+   "2008-02-21T18:26:30"
+  ],
+  "window_channels": [
+   "channel_14",
+   "channel_21",
+   "channel_22",
+   "channel_29",
+   "channel_33",
+   "channel_38",
+   "channel_43"
+  ],
+  "score": {
+   "fully_correct": true,
+   "eligible": true,
+   "channel_ok": true,
+   "interval_ok": true,
+   "dir_ok": true,
+   "mag_ok": false,
+   "iou": 0.017167381974248927,
+   "onset_err_s": 194.727,
+   "raw_direction": "down",
+   "mean_shift_z": -14275171435.796291,
+   "peak_z": -22626951336.860657,
+   "unsupported": false,
+   "order_ok": null,
+   "text_parse_ok": true,
+   "text_fully_correct": false
+  },
+  "text_parse": {
+   "parse_ok": true,
+   "channels": [
+    "channel_14"
+   ],
+   "channel": "channel_14",
+   "t_start": "2008-02-21T11:40:30",
+   "t_end": "2008-02-21T11:40:30",
+   "direction": "down",
+   "ordering": null,
+   "kind": "observation"
+  }
+ },
+ {
+  "event_id": "mission2:id_290",
+  "dataset": "esa_adb",
+  "model": "Qwen2.5-7B-Instruct",
+  "condition": "table_cite+abstain|lstm_telemanom|none",
+  "pid": 548,
+  "type": "observation",
+  "text": "Channel_42 showed a significant upward deviation starting at 2002-03-13T15:10:00.",
+  "schema": {
+   "channel": "channel_42",
+   "t_start": "2002-03-13T15:10:00",
+   "t_end": "2002-03-13T16:54:00",
+   "direction": "up",
+   "ordering": null,
+   "hedged": false
+  },
+  "gold_channels": [
+   "channel_11",
+   "channel_12",
+   "channel_13",
+   "channel_14",
+   "channel_15",
+   "channel_16",
+   "channel_17",
+   "channel_18",
+   "channel_19",
+   "channel_20",
+   "channel_21",
+   "channel_22",
+   "channel_23",
+   "channel_24",
+   "channel_9"
+  ],
+  "gold_intervals": [
+   {
+    "channel": "channel_9",
+    "start": "2002-03-13T15:13:42.693000",
+    "end": "2002-03-13T15:41:54.696000"
+   },
+   {
+    "channel": "channel_11",
+    "start": "2002-03-13T15:13:42.693000",
+    "end": "2002-03-13T15:40:24.696000"
+   },
+   {
+    "channel": "channel_12",
+    "start": "2002-03-13T15:15:12.693000",
+    "end": "2002-03-13T15:40:24.696000"
+   },
+   {
+    "channel": "channel_13",
+    "start": "2002-03-13T15:12:12.693000",
+    "end": "2002-03-13T15:40:24.696000"
+   },
+   {
+    "channel": "channel_14",
+    "start": "2002-03-13T15:12:12.693000",
+    "end": "2002-03-13T15:31:24.693000"
+   },
+   {
+    "channel": "channel_15",
+    "start": "2002-03-13T15:12:48.693000",
+    "end": "2002-03-13T15:30:12.693000"
+   },
+   {
+    "channel": "channel_16",
+    "start": "2002-03-13T15:11:54.693000",
+    "end": "2002-03-13T15:25:06.693000"
+   },
+   {
+    "channel": "channel_17",
+    "start": "2002-03-13T15:11:36.693000",
+    "end": "2002-03-13T15:25:06.693000"
+   },
+   {
+    "channel": "channel_18",
+    "start": "2002-03-13T15:11:36.693000",
+    "end": "2002-03-13T15:54:12.696000"
+   },
+   {
+    "channel": "channel_19",
+    "start": "2002-03-13T15:09:48.693000",
+    "end": "2002-03-13T15:31:06.693000"
+   },
+   {
+    "channel": "channel_20",
+    "start": "2002-03-13T15:11:36.693000",
+    "end": "2002-03-13T15:40:24.696000"
+   },
+   {
+    "channel": "channel_21",
+    "start": "2002-03-13T15:11:34.443000",
+    "end": "2002-03-13T15:17:18.693000"
+   },
+   {
+    "channel": "channel_22",
+    "start": "2002-03-13T15:11:34.443000",
+    "end": "2002-03-13T15:17:18.693000"
+   },
+   {
+    "channel": "channel_23",
+    "start": "2002-03-13T15:11:34.443000",
+    "end": "2002-03-13T15:17:18.693000"
+   },
+   {
+    "channel": "channel_24",
+    "start": "2002-03-13T15:11:34.443000",
+    "end": "2002-03-13T15:15:48.693000"
+   }
+  ],
+  "window": [
+   "2002-03-13T09:10:00",
+   "2002-03-13T16:54:00"
+  ],
+  "window_channels": [
+   "channel_19",
+   "channel_21",
+   "channel_22",
+   "channel_23",
+   "channel_24",
+   "channel_42",
+   "channel_66",
+   "channel_91"
+  ],
+  "score": {
+   "fully_correct": false,
+   "eligible": true,
+   "channel_ok": false,
+   "interval_ok": false,
+   "dir_ok": false,
+   "mag_ok": false,
+   "iou": null,
+   "onset_err_s": null,
+   "raw_direction": "flat",
+   "mean_shift_z": 0.0,
+   "peak_z": 0.0,
+   "unsupported": false,
+   "order_ok": null,
+   "text_parse_ok": true,
+   "text_fully_correct": false
+  },
+  "text_parse": {
+   "parse_ok": true,
+   "channels": [
+    "channel_42"
+   ],
+   "channel": "channel_42",
+   "t_start": "2002-03-13T15:10:00",
+   "t_end": "2002-03-13T15:10:00",
+   "direction": "up",
+   "ordering": null,
+   "kind": "observation"
+  }
+ },
+ {
+  "event_id": "mission2:id_325",
+  "dataset": "esa_adb",
+  "model": "Qwen3-8B",
+  "condition": "table_cite+abstain|lstm_telemanom|none",
+  "pid": 257,
+  "type": "observation",
+  "text": "Channel_16 displayed a mixed deviation with a peak z-score of 38.3.",
+  "schema": {
+   "channel": "channel_16",
+   "t_start": "2002-05-22T23:06:00",
+   "t_end": "2002-05-22T23:15:30",
+   "direction": "mixed",
+   "ordering": null,
+   "hedged": false
+  },
+  "gold_channels": [
+   "channel_10",
+   "channel_11",
+   "channel_12",
+   "channel_13",
+   "channel_14",
+   "channel_15",
+   "channel_16",
+   "channel_17",
+   "channel_18",
+   "channel_19",
+   "channel_20",
+   "channel_24",
+   "channel_27",
+   "channel_9"
+  ],
+  "gold_intervals": [
+   {
+    "channel": "channel_9",
+    "start": "2002-05-22T23:04:53.181000",
+    "end": "2002-05-23T00:03:41.187000"
+   },
+   {
+    "channel": "channel_10",
+    "start": "2002-05-22T23:03:23.181000",
+    "end": "2002-05-22T23:19:35.184000"
+   },
+   {
+    "channel": "channel_11",
+    "start": "2002-05-22T23:06:23.181000",
+    "end": "2002-05-22T23:34:35.184000"
+   },
+   {
+    "channel": "channel_12",
+    "start": "2002-05-22T23:04:53.181000",
+    "end": "2002-05-22T23:37:35.184000"
+   },
+   {
+    "channel": "channel_13",
+    "start": "2002-05-22T23:04:53.181000",
+    "end": "2002-05-23T00:28:53.190000"
+   },
+   {
+    "channel": "channel_14",
+    "start": "2002-05-22T23:04:53.181000",
+    "end": "2002-05-23T00:29:47.190000"
+   },
+   {
+    "channel": "channel_15",
+    "start": "2002-05-22T23:03:41.181000",
+    "end": "2002-05-22T23:26:11.184000"
+   },
+   {
+    "channel": "channel_16",
+    "start": "2002-05-22T23:03:41.181000",
+    "end": "2002-05-22T23:15:41.184000"
+   },
+   {
+    "channel": "channel_17",
+    "start": "2002-05-22T23:03:41.181000",
+    "end": "2002-05-22T23:16:17.184000"
+   },
+   {
+    "channel": "channel_18",
+    "start": "2002-05-22T23:03:41.181000",
+    "end": "2002-05-23T00:08:47.187000"
+   },
+   {
+    "channel": "channel_19",
+    "start": "2002-05-22T23:05:29.181000",
+    "end": "2002-05-22T23:19:17.184000"
+   },
+   {
+    "channel": "channel_20",
+    "start": "2002-05-22T23:03:41.181000",
+    "end": "2002-05-23T00:02:11.187000"
+   },
+   {
+    "channel": "channel_24",
+    "start": "2002-05-22T23:04:14.934000",
+    "end": "2002-05-22T23:08:29.181000"
+   },
+   {
+    "channel": "channel_27",
+    "start": "2002-05-22T22:50:11.181000",
+    "end": "2002-05-22T23:19:53.184000"
+   }
+  ],
+  "window": [
+   "2002-05-22T16:50:30",
+   "2002-05-23T01:29:30"
+  ],
+  "window_channels": [
+   "channel_10",
+   "channel_15",
+   "channel_16",
+   "channel_17",
+   "channel_27",
+   "channel_39",
+   "channel_85"
+  ],
+  "score": {
+   "fully_correct": true,
+   "eligible": true,
+   "channel_ok": true,
+   "interval_ok": true,
+   "dir_ok": true,
+   "mag_ok": true,
+   "iou": 0.7916633680692997,
+   "onset_err_s": 138.819,
+   "raw_direction": "mixed",
+   "mean_shift_z": 0.05308532147997158,
+   "peak_z": -40.95227538743848,
+   "unsupported": false,
+   "order_ok": null,
+   "text_parse_ok": true,
+   "text_fully_correct": false
+  },
+  "text_parse": {
+   "parse_ok": true,
+   "channels": [
+    "channel_16"
+   ],
+   "channel": "channel_16",
+   "t_start": null,
+   "t_end": null,
+   "direction": "mixed",
+   "ordering": null,
+   "kind": "observation"
+  }
+ },
+ {
+  "event_id": "mission2:id_202",
+  "dataset": "esa_adb",
+  "model": "Qwen2.5-3B-Instruct",
+  "condition": "table_cite|lstm_telemanom|none",
+  "pid": 479,
+  "type": "observation",
+  "text": "Channel 14 showed a mixed direction deviation from 2001-11-01T19:01:30 to 2001-11-01T21:35:30 with a peak z-score of -6673.8.",
+  "schema": {
+   "channel": "channel_14",
+   "t_start": "2001-11-01T19:01:30",
+   "t_end": "2001-11-01T21:35:30",
+   "direction": "mixed",
+   "ordering": null,
+   "hedged": false
+  },
+  "gold_channels": [
+   "channel_10",
+   "channel_11",
+   "channel_12",
+   "channel_13",
+   "channel_14",
+   "channel_15",
+   "channel_16",
+   "channel_17",
+   "channel_18",
+   "channel_19",
+   "channel_20",
+   "channel_21",
+   "channel_22",
+   "channel_23",
+   "channel_24",
+   "channel_25",
+   "channel_26",
+   "channel_27",
+   "channel_28",
+   "channel_9"
+  ],
+  "gold_intervals": [
+   {
+    "channel": "channel_9",
+    "start": "2001-11-01T23:01:23.427000",
+    "end": "2001-11-01T23:59:17.433000"
+   },
+   {
+    "channel": "channel_10",
+    "start": "2001-11-01T19:04:41.406000",
+    "end": "2001-11-02T02:28:41.451000"
+   },
+   {
+    "channel": "channel_11",
+    "start": "2001-11-01T19:10:41.406000",
+    "end": "2001-11-02T02:25:23.448000"
+   },
+   {
+    "channel": "channel_12",
+    "start": "2001-11-01T23:01:23.427000",
+    "end": "2001-11-01T23:59:53.436000"
+   },
+   {
+    "channel": "channel_13",
+    "start": "2001-11-01T19:01:23.403000",
+    "end": "2001-11-01T21:35:17.421000"
+   },
+   {
+    "channel": "channel_13",
+    "start": "2001-11-01T22:59:15.180000",
+    "end": "2001-11-01T23:19:23.430000"
+   },
+   {
+    "channel": "channel_13",
+    "start": "2001-11-01T23:56:35.433000",
+    "end": "2001-11-02T02:30:47.451000"
+   },
+   {
+    "channel": "channel_14",
+    "start": "2001-11-01T19:00:45.156000",
+    "end": "2001-11-01T21:35:17.421000"
+   },
+   {
+    "channel": "channel_14",
+    "start": "2001-11-01T22:59:15.180000",
+    "end": "2001-11-01T23:19:23.430000"
+   },
+   {
+    "channel": "channel_14",
+    "start": "2001-11-01T23:55:23.433000",
+    "end": "2001-11-02T02:29:17.448000"
+   },
+   {
+    "channel": "channel_15",
+    "start": "2001-11-01T18:58:59.403000",
+    "end": "2001-11-01T21:46:59.421000"
+   },
+   {
+    "channel": "channel_15",
+    "start": "2001-11-01T22:59:15.180000",
+    "end": "2001-11-02T02:40:59.451000"
+   },
+   {
+    "channel": "channel_16",
+    "start": "2001-11-01T22:59:53.427000",
+    "end": "2001-11-01T23:14:35.430000"
+   },
+   {
+    "channel": "channel_17",
+    "start": "2001-11-01T23:00:11.430000",
+    "end": "2001-11-01T23:15:11.430000"
+   },
+   {
+    "channel": "channel_18",
+    "start": "2001-11-01T19:00:45.156000",
+    "end": "2001-11-01T21:35:35.421000"
+   },
+   {
+    "channel": "channel_18",
+    "start": "2001-11-01T22:59:53.427000",
+    "end": "2001-11-01T23:19:05.430000"
+   },
+   {
+    "channel": "channel_18",
+    "start": "2001-11-01T23:54:45.186000",
+    "end": "2001-11-02T02:30:11.448000"
+   },
+   {
+    "channel": "channel_19",
+    "start": "2001-11-01T19:00:45.156000",
+    "end": "2001-11-01T21:40:23.421000"
+   },
+   {
+    "channel": "channel_19",
+    "start": "2001-11-01T22:59:53.427000",
+    "end": "2001-11-02T02:40:23.451000"
+   },
+   {
+    "channel": "channel_20",
+    "start": "2001-11-01T22:59:53.427000",
+    "end": "2001-11-02T02:50:53.451000"
+   },
+   {
+    "channel": "channel_21",
+    "start": "2001-11-01T19:00:45.156000",
+    "end": "2001-11-01T21:34:59.421000"
+   },
+   {
+    "channel": "channel_21",
+    "start": "2001-11-01T23:09:45.180000",
+    "end": "2001-11-02T02:31:23.451000"
+   },
+   {
+    "channel": "channel_22",
+    "start": "2001-11-01T19:00:45.156000",
+    "end": "2001-11-01T21:34:59.421000"
+   },
+   {
+    "channel": "channel_22",
+    "start": "2001-11-01T23:09:45.180000",
+    "end": "2001-11-02T02:33:47.451000"
+   },
+   {
+    "channel": "channel_23",
+    "start": "2001-11-01T19:00:45.156000",
+    "end": "2001-11-01T21:34:59.421000"
+   },
+   {
+    "channel": "channel_23",
+    "start": "2001-11-01T23:09:45.180000",
+    "end": "2001-11-02T02:32:35.451000"
+   },
+   {
+    "channel": "channel_24",
+    "start": "2001-11-01T19:00:45.156000",
+    "end": "2001-11-01T21:34:59.421000"
+   },
+   {
+    "channel": "channel_24",
+    "start": "2001-11-01T23:09:45.180000",
+    "end": "2001-11-02T02:34:23.451000"
+   },
+   {
+    "channel": "channel_25",
+    "start": "2001-11-01T18:24:45.153000",
+    "end": "2001-11-02T02:51:29.451000"
+   },
+   {
+    "channel": "channel_26",
+    "start": "2001-11-01T19:00:29.403000",
+    "end": "2001-11-02T02:29:53.448000"
+   },
+   {
+    "channel": "channel_27",
+    "start": "2001-11-01T19:00:45.156000",
+    "end": "2001-11-02T02:42:11.451000"
+   },
+   {
+    "channel": "channel_28",
+    "start": "2001-11-01T19:00:29.403000",
+    "end": "2001-11-02T02:35:17.451000"
+   }
+  ],
+  "window": [
+   "2001-11-01T12:25:00",
+   "2001-11-02T03:51:00"
+  ],
+  "window_channels": [
+   "channel_14",
+   "channel_15",
+   "channel_25",
+   "channel_26",
+   "channel_28",
+   "channel_3",
+   "channel_30",
+   "channel_82"
+  ],
+  "score": {
+   "fully_correct": false,
+   "eligible": true,
+   "channel_ok": true,
+   "interval_ok": true,
+   "dir_ok": false,
+   "mag_ok": true,
+   "iou": 0.9938154049761095,
+   "onset_err_s": 44.844,
+   "raw_direction": "down",
+   "mean_shift_z": -2545.927345485232,
+   "peak_z": -6703.8367282701565,
+   "unsupported": false,
+   "order_ok": null,
+   "text_parse_ok": true,
+   "text_fully_correct": false
+  },
+  "text_parse": {
+   "parse_ok": true,
+   "channels": [
+    "channel_14"
+   ],
+   "channel": "channel_14",
+   "t_start": "2001-11-01T19:01:30",
+   "t_end": "2001-11-01T21:35:30",
+   "direction": "mixed",
+   "ordering": null,
+   "kind": "observation"
+  }
+ },
+ {
+  "event_id": "mission2:id_259",
+  "dataset": "esa_adb",
+  "model": "Qwen2.5-7B-Instruct",
+  "condition": "table_cite+abstain|lstm_telemanom|none",
+  "pid": 193,
+  "type": "observation",
+  "text": "Channel_66 experienced a significant deviation starting at 2002-01-23T06:17:00.",
+  "schema": {
+   "channel": "channel_66",
+   "t_start": "2002-01-23T06:17:00",
+   "t_end": "2002-01-23T06:17:30",
+   "direction": "up",
+   "ordering": null,
+   "hedged": false
+  },
+  "gold_channels": [
+   "channel_10",
+   "channel_11",
+   "channel_12",
+   "channel_13",
+   "channel_14",
+   "channel_15",
+   "channel_16",
+   "channel_17",
+   "channel_18",
+   "channel_19",
+   "channel_20",
+   "channel_21",
+   "channel_22",
+   "channel_23",
+   "channel_24",
+   "channel_25",
+   "channel_26",
+   "channel_27",
+   "channel_28",
+   "channel_9"
+  ],
+  "gold_intervals": [
+   {
+    "channel": "channel_9",
+    "start": "2002-01-23T06:00:05.457000",
+    "end": "2002-01-23T08:12:05.472000"
+   },
+   {
+    "channel": "channel_10",
+    "start": "2002-01-23T06:04:35.457000",
+    "end": "2002-01-23T06:05:47.457000"
+   },
+   {
+    "channel": "channel_11",
+    "start": "2002-01-23T06:00:05.457000",
+    "end": "2002-01-23T07:42:41.469000"
+   },
+   {
+    "channel": "channel_12",
+    "start": "2002-01-23T06:00:05.457000",
+    "end": "2002-01-23T07:33:41.466000"
+   },
+   {
+    "channel": "channel_13",
+    "start": "2002-01-23T06:00:05.457000",
+    "end": "2002-01-23T07:47:29.469000"
+   },
+   {
+    "channel": "channel_14",
+    "start": "2002-01-23T06:00:05.457000",
+    "end": "2002-01-23T07:41:11.466000"
+   },
+   {
+    "channel": "channel_15",
+    "start": "2002-01-23T05:59:11.457000",
+    "end": "2002-01-23T06:40:17.460000"
+   },
+   {
+    "channel": "channel_16",
+    "start": "2002-01-23T05:59:29.457000",
+    "end": "2002-01-23T06:16:17.460000"
+   },
+   {
+    "channel": "channel_17",
+    "start": "2002-01-23T05:59:29.457000",
+    "end": "2002-01-23T06:17:29.460000"
+   },
+   {
+    "channel": "channel_18",
+    "start": "2002-01-23T05:59:29.457000",
+    "end": "2002-01-23T07:56:47.469000"
+   },
+   {
+    "channel": "channel_19",
+    "start": "2002-01-23T05:59:29.457000",
+    "end": "2002-01-23T06:25:35.460000"
+   },
+   {
+    "channel": "channel_20",
+    "start": "2002-01-23T05:59:29.457000",
+    "end": "2002-01-23T07:04:17.463000"
+   },
+   {
+    "channel": "channel_21",
+    "start": "2002-01-23T05:59:27.210000",
+    "end": "2002-01-23T06:05:11.457000"
+   },
+   {
+    "channel": "channel_22",
+    "start": "2002-01-23T05:59:27.210000",
+    "end": "2002-01-23T06:12:41.460000"
+   },
+   {
+    "channel": "channel_23",
+    "start": "2002-01-23T05:59:27.210000",
+    "end": "2002-01-23T06:12:05.457000"
+   },
+   {
+    "channel": "channel_24",
+    "start": "2002-01-23T05:59:27.210000",
+    "end": "2002-01-23T06:15:59.460000"
+   },
+   {
+    "channel": "channel_25",
+    "start": "2002-01-23T05:59:27.210000",
+    "end": "2002-01-23T06:01:53.457000"
+   },
+   {
+    "channel": "channel_26",
+    "start": "2002-01-23T05:59:27.210000",
+    "end": "2002-01-23T06:00:05.457000"
+   },
+   {
+    "channel": "channel_26",
+    "start": "2002-01-23T06:00:41.457000",
+    "end": "2002-01-23T06:01:53.457000"
+   },
+   {
+    "channel": "channel_27",
+    "start": "2002-01-23T05:59:27.210000",
+    "end": "2002-01-23T06:06:23.457000"
+   },
+   {
+    "channel": "channel_28",
+    "start": "2002-01-23T05:59:27.210000",
+    "end": "2002-01-23T06:05:47.457000"
+   }
+  ],
+  "window": [
+   "2002-01-22T23:59:30",
+   "2002-01-23T09:12:00"
+  ],
+  "window_channels": [
+   "channel_15",
+   "channel_21",
+   "channel_22",
+   "channel_23",
+   "channel_24",
+   "channel_39",
+   "channel_66",
+   "channel_81"
+  ],
+  "score": {
+   "fully_correct": false,
+   "eligible": true,
+   "channel_ok": false,
+   "interval_ok": false,
+   "dir_ok": false,
+   "mag_ok": false,
+   "iou": null,
+   "onset_err_s": null,
+   "raw_direction": "down",
+   "mean_shift_z": -1.1295689699088878,
+   "peak_z": -1.1295689699088878,
+   "unsupported": false,
+   "order_ok": null,
+   "text_parse_ok": true,
+   "text_fully_correct": false
+  },
+  "text_parse": {
+   "parse_ok": true,
+   "channels": [
+    "channel_66"
+   ],
+   "channel": "channel_66",
+   "t_start": "2002-01-23T06:17:00",
+   "t_end": "2002-01-23T06:17:00",
+   "direction": null,
+   "ordering": null,
+   "kind": "observation"
+  }
+ },
+ {
+  "event_id": "mission2:id_231",
+  "dataset": "esa_adb",
+  "model": "Qwen3-8B",
+  "condition": "table_cite|lstm_telemanom|none",
+  "pid": 248,
+  "type": "observation",
+  "text": "Channel_17 showed a significant deviation starting at 2001-12-26T05:58:00.",
+  "schema": {
+   "channel": "channel_17",
+   "t_start": "2001-12-26T05:58:00",
+   "t_end": "2001-12-26T06:21:00",
+   "direction": "mixed",
+   "ordering": null,
+   "hedged": false
+  },
+  "gold_channels": [
+   "channel_11",
+   "channel_12",
+   "channel_13",
+   "channel_14",
+   "channel_15",
+   "channel_16",
+   "channel_17",
+   "channel_18",
+   "channel_19",
+   "channel_20",
+   "channel_21",
+   "channel_22",
+   "channel_23",
+   "channel_24",
+   "channel_25",
+   "channel_26",
+   "channel_27",
+   "channel_28",
+   "channel_9"
+  ],
+  "gold_intervals": [
+   {
+    "channel": "channel_9",
+    "start": "2001-12-26T05:58:31.353000",
+    "end": "2001-12-26T06:36:37.356000"
+   },
+   {
+    "channel": "channel_11",
+    "start": "2001-12-26T05:58:31.353000",
+    "end": "2001-12-26T06:36:55.356000"
+   },
+   {
+    "channel": "channel_12",
+    "start": "2001-12-26T05:58:31.353000",
+    "end": "2001-12-26T06:36:55.356000"
+   },
+   {
+    "channel": "channel_13",
+    "start": "2001-12-26T05:58:31.353000",
+    "end": "2001-12-26T06:32:25.356000"
+   },
+   {
+    "channel": "channel_14",
+    "start": "2001-12-26T05:58:31.353000",
+    "end": "2001-12-26T06:39:19.356000"
+   },
+   {
+    "channel": "channel_15",
+    "start": "2001-12-26T05:57:37.353000",
+    "end": "2001-12-26T06:29:43.356000"
+   },
+   {
+    "channel": "channel_16",
+    "start": "2001-12-26T05:57:55.353000",
+    "end": "2001-12-26T06:08:25.353000"
+   },
+   {
+    "channel": "channel_17",
+    "start": "2001-12-26T05:57:37.353000",
+    "end": "2001-12-26T06:16:31.353000"
+   },
+   {
+    "channel": "channel_18",
+    "start": "2001-12-26T05:57:37.353000",
+    "end": "2001-12-26T06:38:25.356000"
+   },
+   {
+    "channel": "channel_19",
+    "start": "2001-12-26T05:57:53.103000",
+    "end": "2001-12-26T06:14:07.353000"
+   },
+   {
+    "channel": "channel_20",
+    "start": "2001-12-26T05:57:37.353000",
+    "end": "2001-12-26T06:42:37.356000"
+   },
+   {
+    "channel": "channel_21",
+    "start": "2001-12-26T05:59:23.103000",
+    "end": "2001-12-26T06:08:07.353000"
+   },
+   {
+    "channel": "channel_22",
+    "start": "2001-12-26T05:59:23.103000",
+    "end": "2001-12-26T06:03:37.353000"
+   },
+   {
+    "channel": "channel_23",
+    "start": "2001-12-26T05:57:53.103000",
+    "end": "2001-12-26T06:05:07.353000"
+   },
+   {
+    "channel": "channel_24",
+    "start": "2001-12-26T05:57:53.103000",
+    "end": "2001-12-26T06:05:07.353000"
+   },
+   {
+    "channel": "channel_25",
+    "start": "2001-12-26T05:57:37.353000",
+    "end": "2001-12-26T05:58:31.353000"
+   },
+   {
+    "channel": "channel_26",
+    "start": "2001-12-26T05:57:37.353000",
+    "end": "2001-12-26T05:59:43.353000"
+   },
+   {
+    "channel": "channel_27",
+    "start": "2001-12-26T05:57:37.353000",
+    "end": "2001-12-26T05:59:23.103000"
+   },
+   {
+    "channel": "channel_28",
+    "start": "2001-12-26T05:57:37.353000",
+    "end": "2001-12-26T06:00:01.353000"
+   }
+  ],
+  "window": [
+   "2001-12-25T23:58:00",
+   "2001-12-26T07:42:30"
+  ],
+  "window_channels": [
+   "channel_15",
+   "channel_17",
+   "channel_18",
+   "channel_20",
+   "channel_25",
+   "channel_6",
+   "channel_61",
+   "channel_83",
+   "channel_99"
+  ],
+  "score": {
+   "fully_correct": true,
+   "eligible": true,
+   "channel_ok": true,
+   "interval_ok": true,
+   "dir_ok": true,
+   "mag_ok": true,
+   "iou": 0.7923255102673731,
+   "onset_err_s": 22.647,
+   "raw_direction": "mixed",
+   "mean_shift_z": 0.2087705038765954,
+   "peak_z": -815.9755290883154,
+   "unsupported": false,
+   "order_ok": null,
+   "text_parse_ok": true,
+   "text_fully_correct": false
+  },
+  "text_parse": {
+   "parse_ok": true,
+   "channels": [
+    "channel_17"
+   ],
+   "channel": "channel_17",
+   "t_start": "2001-12-26T05:58:00",
+   "t_end": "2001-12-26T05:58:00",
+   "direction": null,
+   "ordering": null,
+   "kind": "observation"
+  }
+ },
+ {
+  "event_id": "mission2:id_287",
+  "dataset": "esa_adb",
+  "model": "Qwen2.5-7B-Instruct",
+  "condition": "table_cite+abstain|lstm_telemanom|none",
+  "pid": 217,
+  "type": "temporal_relation",
+  "text": "The deviation in channel_19 started before the deviation in channel_17.",
+  "schema": {
+   "channel": null,
+   "t_start": "2002-03-06T03:15:30",
+   "t_end": null,
+   "direction": null,
+   "ordering": {
+    "first": "channel_19",
+    "then": "channel_17"
+   },
+   "hedged": false
+  },
+  "gold_channels": [
+   "channel_10",
+   "channel_11",
+   "channel_12",
+   "channel_13",
+   "channel_14",
+   "channel_15",
+   "channel_16",
+   "channel_17",
+   "channel_18",
+   "channel_19",
+   "channel_20",
+   "channel_21",
+   "channel_22",
+   "channel_23",
+   "channel_24",
+   "channel_25",
+   "channel_26",
+   "channel_27",
+   "channel_28",
+   "channel_9"
+  ],
+  "gold_intervals": [
+   {
+    "channel": "channel_9",
+    "start": "2002-03-06T03:16:41.592000",
+    "end": "2002-03-06T03:40:05.595000"
+   },
+   {
+    "channel": "channel_10",
+    "start": "2002-03-06T03:16:41.592000",
+    "end": "2002-03-06T03:19:23.592000"
+   },
+   {
+    "channel": "channel_11",
+    "start": "2002-03-06T03:16:41.592000",
+    "end": "2002-03-06T03:36:47.595000"
+   },
+   {
+    "channel": "channel_12",
+    "start": "2002-03-06T03:16:41.592000",
+    "end": "2002-03-06T03:35:53.595000"
+   },
+   {
+    "channel": "channel_13",
+    "start": "2002-03-06T03:16:41.592000",
+    "end": "2002-03-06T03:23:53.595000"
+   },
+   {
+    "channel": "channel_14",
+    "start": "2002-03-06T03:16:41.592000",
+    "end": "2002-03-06T03:35:53.595000"
+   },
+   {
+    "channel": "channel_15",
+    "start": "2002-03-06T03:15:29.592000",
+    "end": "2002-03-06T03:33:29.595000"
+   },
+   {
+    "channel": "channel_16",
+    "start": "2002-03-06T03:15:29.592000",
+    "end": "2002-03-06T03:21:11.592000"
+   },
+   {
+    "channel": "channel_17",
+    "start": "2002-03-06T03:15:11.592000",
+    "end": "2002-03-06T03:27:47.595000"
+   },
+   {
+    "channel": "channel_18",
+    "start": "2002-03-06T03:15:11.592000",
+    "end": "2002-03-06T03:47:35.595000"
+   },
+   {
+    "channel": "channel_19",
+    "start": "2002-03-06T03:15:11.592000",
+    "end": "2002-03-06T03:49:23.595000"
+   },
+   {
+    "channel": "channel_20",
+    "start": "2002-03-06T03:15:11.592000",
+    "end": "2002-03-06T03:40:41.595000"
+   },
+   {
+    "channel": "channel_21",
+    "start": "2002-03-06T03:16:03.345000",
+    "end": "2002-03-06T03:32:35.595000"
+   },
+   {
+    "channel": "channel_22",
+    "start": "2002-03-06T03:16:03.345000",
+    "end": "2002-03-06T03:34:23.595000"
+   },
+   {
+    "channel": "channel_23",
+    "start": "2002-03-06T03:16:03.345000",
+    "end": "2002-03-06T03:34:41.595000"
+   },
+   {
+    "channel": "channel_24",
+    "start": "2002-03-06T03:16:03.345000",
+    "end": "2002-03-06T03:36:11.595000"
+   },
+   {
+    "channel": "channel_25",
+    "start": "2002-03-06T03:25:41.595000",
+    "end": "2002-03-06T03:28:23.595000"
+   },
+   {
+    "channel": "channel_26",
+    "start": "2002-03-06T03:18:11.595000",
+    "end": "2002-03-06T03:22:03.345000"
+   },
+   {
+    "channel": "channel_27",
+    "start": "2002-03-06T03:14:53.592000",
+    "end": "2002-03-06T03:21:47.592000"
+   },
+   {
+    "channel": "channel_28",
+    "start": "2002-03-06T03:14:53.592000",
+    "end": "2002-03-06T03:23:17.595000"
+   }
+  ],
+  "window": [
+   "2002-03-05T21:15:00",
+   "2002-03-06T04:49:00"
+  ],
+  "window_channels": [
+   "channel_17",
+   "channel_18",
+   "channel_19",
+   "channel_27",
+   "channel_28",
+   "channel_29",
+   "channel_66",
+   "channel_7",
+   "channel_95"
+  ],
+  "score": {
+   "fully_correct": false,
+   "eligible": true,
+   "channel_ok": true,
+   "interval_ok": null,
+   "dir_ok": null,
+   "mag_ok": null,
+   "iou": null,
+   "onset_err_s": null,
+   "raw_direction": null,
+   "mean_shift_z": null,
+   "peak_z": null,
+   "unsupported": false,
+   "order_ok": false,
+   "text_parse_ok": true,
+   "text_fully_correct": false
+  },
+  "text_parse": {
+   "parse_ok": true,
+   "channels": [
+    "channel_19",
+    "channel_17"
+   ],
+   "channel": null,
+   "t_start": null,
+   "t_end": null,
+   "direction": null,
+   "ordering": {
+    "first": "channel_19",
+    "then": "channel_17"
+   },
+   "kind": "temporal_relation"
+  }
+ },
+ {
+  "event_id": "mission1:id_136",
+  "dataset": "esa_adb",
+  "model": "Qwen2.5-7B-Instruct",
+  "condition": "table_cite|lstm_telemanom|none",
+  "pid": 627,
+  "type": "temporal_relation",
+  "text": "The onset of the upshift in channel_41 (E2) precedes the onset of the upshift in channel_10 (E1) by 599 seconds.",
+  "schema": {
+   "channel": null,
+   "t_start": null,
+   "t_end": null,
+   "direction": null,
+   "ordering": {
+    "first": "channel_41",
+    "then": "channel_10"
+   },
+   "hedged": false
+  },
+  "gold_channels": [
+   "channel_14",
+   "channel_15",
+   "channel_21",
+   "channel_22",
+   "channel_23",
+   "channel_29",
+   "channel_30",
+   "channel_31",
+   "channel_32",
+   "channel_33",
+   "channel_38",
+   "channel_39",
+   "channel_40",
+   "channel_41",
+   "channel_42",
+   "channel_43",
+   "channel_44",
+   "channel_45",
+   "channel_46"
+  ],
+  "gold_intervals": [
+   {
+    "channel": "channel_14",
+    "start": "2009-07-16T20:04:30.198000",
+    "end": "2009-07-21T00:00:00"
+   },
+   {
+    "channel": "channel_15",
+    "start": "2009-07-16T20:03:00.198000",
+    "end": "2009-07-21T00:00:00"
+   },
+   {
+    "channel": "channel_21",
+    "start": "2009-07-16T20:03:00.198000",
+    "end": "2009-07-21T00:00:00"
+   },
+   {
+    "channel": "channel_22",
+    "start": "2009-07-16T20:06:00.198000",
+    "end": "2009-07-24T00:00:00"
+   },
+   {
+    "channel": "channel_23",
+    "start": "2009-07-16T20:00:00.198000",
+    "end": "2009-07-21T00:00:00"
+   },
+   {
+    "channel": "channel_29",
+    "start": "2009-07-16T20:03:00.198000",
+    "end": "2009-07-21T00:00:00"
+   },
+   {
+    "channel": "channel_30",
+    "start": "2009-07-16T20:22:30.198000",
+    "end": "2009-07-21T00:00:00"
+   },
+   {
+    "channel": "channel_31",
+    "start": "2009-07-16T20:04:30.198000",
+    "end": "2009-07-24T00:00:00"
+   },
+   {
+    "channel": "channel_32",
+    "start": "2009-07-16T20:28:30.198000",
+    "end": "2009-07-16T20:28:30.198000"
+   },
+   {
+    "channel": "channel_32",
+    "start": "2009-07-16T20:31:30.198000",
+    "end": "2009-07-17T05:57:00.198000"
+   },
+   {
+    "channel": "channel_33",
+    "start": "2009-07-16T20:21:00.198000",
+    "end": "2009-07-17T05:42:00.198000"
+   },
+   {
+    "channel": "channel_38",
+    "start": "2009-07-16T20:13:30.198000",
+    "end": "2009-07-21T00:00:00"
+   },
+   {
+    "channel": "channel_39",
+    "start": "2009-07-16T20:07:30.198000",
+    "end": "2009-07-24T00:00:00"
+   },
+   {
+    "channel": "channel_40",
+    "start": "2009-07-16T20:07:30.198000",
+    "end": "2009-07-17T05:10:30.198000"
+   },
+   {
+    "channel": "channel_41",
+    "start": "2009-07-16T20:01:09.915000",
+    "end": "2009-07-16T20:14:39.915000"
+   },
+   {
+    "channel": "channel_41",
+    "start": "2009-07-16T20:28:39.915000",
+    "end": "2009-07-16T20:30:09.915000"
+   },
+   {
+    "channel": "channel_42",
+    "start": "2009-07-16T20:01:09.915000",
+    "end": "2009-07-16T20:14:39.915000"
+   },
+   {
+    "channel": "channel_42",
+    "start": "2009-07-16T20:28:39.915000",
+    "end": "2009-07-16T20:30:09.915000"
+   },
+   {
+    "channel": "channel_43",
+    "start": "2009-07-16T20:01:09.915000",
+    "end": "2009-07-16T20:14:39.915000"
+   },
+   {
+    "channel": "channel_43",
+    "start": "2009-07-16T20:28:39.915000",
+    "end": "2009-07-16T20:30:09.915000"
+   },
+   {
+    "channel": "channel_44",
+    "start": "2009-07-16T20:01:09.915000",
+    "end": "2009-07-16T20:14:39.915000"
+   },
+   {
+    "channel": "channel_44",
+    "start": "2009-07-16T20:28:39.915000",
+    "end": "2009-07-16T20:30:09.915000"
+   },
+   {
+    "channel": "channel_45",
+    "start": "2009-07-16T20:01:09.915000",
+    "end": "2009-07-16T20:14:39.915000"
+   },
+   {
+    "channel": "channel_45",
+    "start": "2009-07-16T20:28:39.915000",
+    "end": "2009-07-16T20:30:09.915000"
+   },
+   {
+    "channel": "channel_46",
+    "start": "2009-07-16T20:01:09.915000",
+    "end": "2009-07-16T20:14:39.915000"
+   },
+   {
+    "channel": "channel_46",
+    "start": "2009-07-16T20:28:39.915000",
+    "end": "2009-07-16T20:30:09.915000"
+   }
+  ],
+  "window": [
+   "2009-07-16T14:00:30",
+   "2009-07-18T20:00:00"
+  ],
+  "window_channels": [
+   "channel_10",
+   "channel_23",
+   "channel_41",
+   "channel_42",
+   "channel_43",
+   "channel_44",
+   "channel_67",
+   "channel_72",
+   "channel_9"
+  ],
+  "score": {
+   "fully_correct": false,
+   "eligible": true,
+   "channel_ok": false,
+   "interval_ok": null,
+   "dir_ok": null,
+   "mag_ok": null,
+   "iou": null,
+   "onset_err_s": null,
+   "raw_direction": null,
+   "mean_shift_z": null,
+   "peak_z": null,
+   "unsupported": false,
+   "order_ok": false,
+   "text_parse_ok": true,
+   "text_fully_correct": false
+  },
+  "text_parse": {
+   "parse_ok": true,
+   "channels": [
+    "channel_41",
+    "channel_10"
+   ],
+   "channel": null,
+   "t_start": null,
+   "t_end": null,
+   "direction": null,
+   "ordering": {
+    "first": "channel_41",
+    "then": "channel_10"
+   },
+   "kind": "temporal_relation"
+  }
+ },
+ {
+  "event_id": "mission2:id_211",
+  "dataset": "esa_adb",
+  "model": "Qwen2.5-7B-Instruct",
+  "condition": "table_cite+abstain|lstm_telemanom|contradict",
+  "pid": 267,
+  "type": "temporal_relation",
+  "text": "The onset of the downshift in channel_17 occurred before the onset of the upshift in channel_15.",
+  "schema": {
+   "channel": null,
+   "t_start": null,
+   "t_end": null,
+   "direction": null,
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_15"
+   },
+   "hedged": false
+  },
+  "gold_channels": [
+   "channel_11",
+   "channel_12",
+   "channel_13",
+   "channel_14",
+   "channel_15",
+   "channel_16",
+   "channel_17",
+   "channel_18",
+   "channel_19",
+   "channel_20",
+   "channel_21",
+   "channel_22",
+   "channel_23",
+   "channel_24",
+   "channel_25",
+   "channel_26",
+   "channel_27",
+   "channel_28",
+   "channel_9"
+  ],
+  "gold_intervals": [
+   {
+    "channel": "channel_9",
+    "start": "2001-11-19T23:53:02.043000",
+    "end": "2001-11-20T00:27:32.049000"
+   },
+   {
+    "channel": "channel_11",
+    "start": "2001-11-19T23:53:02.043000",
+    "end": "2001-11-20T00:27:50.049000"
+   },
+   {
+    "channel": "channel_12",
+    "start": "2001-11-19T23:53:02.043000",
+    "end": "2001-11-20T00:28:08.049000"
+   },
+   {
+    "channel": "channel_13",
+    "start": "2001-11-19T23:53:02.043000",
+    "end": "2001-11-20T00:31:26.049000"
+   },
+   {
+    "channel": "channel_14",
+    "start": "2001-11-19T23:53:02.043000",
+    "end": "2001-11-20T00:26:38.049000"
+   },
+   {
+    "channel": "channel_15",
+    "start": "2001-11-19T23:52:44.046000",
+    "end": "2001-11-20T00:23:20.046000"
+   },
+   {
+    "channel": "channel_16",
+    "start": "2001-11-19T23:53:02.043000",
+    "end": "2001-11-20T00:07:08.046000"
+   },
+   {
+    "channel": "channel_17",
+    "start": "2001-11-19T23:52:44.046000",
+    "end": "2001-11-20T00:10:26.046000"
+   },
+   {
+    "channel": "channel_18",
+    "start": "2001-11-19T23:52:44.046000",
+    "end": "2001-11-20T00:32:20.049000"
+   },
+   {
+    "channel": "channel_19",
+    "start": "2001-11-19T23:53:02.043000",
+    "end": "2001-11-20T00:10:26.046000"
+   },
+   {
+    "channel": "channel_20",
+    "start": "2001-11-19T23:52:44.046000",
+    "end": "2001-11-20T00:29:02.049000"
+   },
+   {
+    "channel": "channel_21",
+    "start": "2001-11-19T23:53:17.796000",
+    "end": "2001-11-20T00:02:02.046000"
+   },
+   {
+    "channel": "channel_22",
+    "start": "2001-11-19T23:53:17.796000",
+    "end": "2001-11-20T00:00:32.046000"
+   },
+   {
+    "channel": "channel_23",
+    "start": "2001-11-19T23:53:17.796000",
+    "end": "2001-11-20T00:00:32.046000"
+   },
+   {
+    "channel": "channel_24",
+    "start": "2001-11-19T23:53:17.796000",
+    "end": "2001-11-20T00:02:02.046000"
+   },
+   {
+    "channel": "channel_25",
+    "start": "2001-11-19T23:52:26.043000",
+    "end": "2001-11-19T23:56:20.046000"
+   },
+   {
+    "channel": "channel_26",
+    "start": "2001-11-19T23:51:32.043000",
+    "end": "2001-11-19T23:57:14.046000"
+   },
+   {
+    "channel": "channel_27",
+    "start": "2001-11-19T23:52:26.043000",
+    "end": "2001-11-19T23:54:50.046000"
+   },
+   {
+    "channel": "channel_28",
+    "start": "2001-11-19T23:52:44.046000",
+    "end": "2001-11-19T23:56:56.046000"
+   }
+  ],
+  "window": [
+   "2001-11-19T17:52:00",
+   "2001-11-20T01:32:00"
+  ],
+  "window_channels": [
+   "channel_1",
+   "channel_15",
+   "channel_17",
+   "channel_25",
+   "channel_26",
+   "channel_27",
+   "channel_88"
+  ],
+  "score": {
+   "fully_correct": false,
+   "eligible": true,
+   "channel_ok": true,
+   "interval_ok": null,
+   "dir_ok": null,
+   "mag_ok": null,
+   "iou": null,
+   "onset_err_s": null,
+   "raw_direction": null,
+   "mean_shift_z": null,
+   "peak_z": null,
+   "unsupported": false,
+   "order_ok": false,
+   "text_parse_ok": true,
+   "text_fully_correct": false
+  },
+  "text_parse": {
+   "parse_ok": true,
+   "channels": [
+    "channel_17",
+    "channel_15"
+   ],
+   "channel": null,
+   "t_start": null,
+   "t_end": null,
+   "direction": null,
+   "ordering": {
+    "first": "channel_17",
+    "then": "channel_15"
+   },
+   "kind": "temporal_relation"
+  }
+ },
+ {
+  "event_id": "mission2:id_575",
+  "dataset": "esa_adb",
+  "model": "Qwen2.5-3B-Instruct",
+  "condition": "table_cite+abstain|lstm_telemanom|none",
+  "pid": 301,
+  "type": "temporal_relation",
+  "text": "Channel 18's deviation starts before Channel 16's deviation, with onset_lag_s of 780 seconds.",
+  "schema": {
+   "channel": null,
+   "t_start": "2002-01-10T23:03:00",
+   "t_end": "2002-01-10T23:34:30",
+   "direction": null,
+   "ordering": {
+    "first": "channel_18",
+    "then": "channel_16"
+   },
+   "hedged": false
+  },
+  "gold_channels": [
+   "channel_10",
+   "channel_11",
+   "channel_12",
+   "channel_13",
+   "channel_14",
+   "channel_15",
+   "channel_16",
+   "channel_17",
+   "channel_18",
+   "channel_19",
+   "channel_20",
+   "channel_23",
+   "channel_24",
+   "channel_58",
+   "channel_59",
+   "channel_74",
+   "channel_82",
+   "channel_86",
+   "channel_87",
+   "channel_88",
+   "channel_89",
+   "channel_9",
+   "channel_90",
+   "channel_91"
+  ],
+  "gold_intervals": [
+   {
+    "channel": "channel_9",
+    "start": "2002-01-10T23:03:03.654000",
+    "end": "2002-01-10T23:19:15.657000"
+   },
+   {
+    "channel": "channel_10",
+    "start": "2002-01-10T23:03:03.654000",
+    "end": "2002-01-10T23:16:15.657000"
+   },
+   {
+    "channel": "channel_11",
+    "start": "2002-01-10T23:01:33.654000",
+    "end": "2002-01-10T23:16:15.657000"
+   },
+   {
+    "channel": "channel_12",
+    "start": "2002-01-10T23:03:03.654000",
+    "end": "2002-01-10T23:23:45.657000"
+   },
+   {
+    "channel": "channel_13",
+    "start": "2002-01-10T23:03:03.654000",
+    "end": "2002-01-10T23:32:45.657000"
+   },
+   {
+    "channel": "channel_14",
+    "start": "2002-01-10T23:03:03.654000",
+    "end": "2002-01-10T23:44:45.660000"
+   },
+   {
+    "channel": "channel_15",
+    "start": "2002-01-10T23:14:45.657000",
+    "end": "2002-01-10T23:16:15.657000"
+   },
+   {
+    "channel": "channel_16",
+    "start": "2002-01-10T23:02:45.654000",
+    "end": "2002-01-10T23:16:33.657000"
+   },
+   {
+    "channel": "channel_17",
+    "start": "2002-01-10T23:03:03.654000",
+    "end": "2002-01-10T23:20:45.657000"
+   },
+   {
+    "channel": "channel_18",
+    "start": "2002-01-10T23:02:45.654000",
+    "end": "2002-01-10T23:37:51.660000"
+   },
+   {
+    "channel": "channel_19",
+    "start": "2002-01-10T23:02:27.654000",
+    "end": "2002-01-10T23:19:15.657000"
+   },
+   {
+    "channel": "channel_20",
+    "start": "2002-01-10T23:02:45.654000",
+    "end": "2002-01-10T23:19:51.657000"
+   },
+   {
+    "channel": "channel_23",
+    "start": "2002-01-10T23:03:55.407000",
+    "end": "2002-01-10T23:15:39.657000"
+   },
+   {
+    "channel": "channel_24",
+    "start": "2002-01-10T23:03:55.407000",
+    "end": "2002-01-10T23:15:39.657000"
+   },
+   {
+    "channel": "channel_58",
+    "start": "2002-01-10T23:00:39.654000",
+    "end": "2002-01-11T00:53:27.666000"
+   },
+   {
+    "channel": "channel_59",
+    "start": "2002-01-10T23:05:25.407000",
+    "end": "2002-01-11T00:43:15.666000"
+   },
+   {
+    "channel": "channel_74",
+    "start": "2002-01-10T23:04:33.654000",
+    "end": "2002-01-11T01:52:15.672000"
+   },
+   {
+    "channel": "channel_82",
+    "start": "2002-01-10T23:09:21.657000",
+    "end": "2002-01-11T01:18:39.669000"
+   },
+   {
+    "channel": "channel_86",
+    "start": "2002-01-10T23:04:15.654000",
+    "end": "2002-01-11T00:58:15.666000"
+   },
+   {
+    "channel": "channel_87",
+    "start": "2002-01-10T23:03:39.654000",
+    "end": "2002-01-11T00:39:57.666000"
+   },
+   {
+    "channel": "channel_88",
+    "start": "2002-01-10T23:04:15.654000",
+    "end": "2002-01-11T00:49:15.666000"
+   },
+   {
+    "channel": "channel_89",
+    "start": "2002-01-10T23:03:21.654000",
+    "end": "2002-01-11T00:59:45.666000"
+   },
+   {
+    "channel": "channel_90",
+    "start": "2002-01-10T23:02:45.654000",
+    "end": "2002-01-11T00:47:45.666000"
+   },
+   {
+    "channel": "channel_91",
+    "start": "2002-01-10T23:03:21.654000",
+    "end": "2002-01-11T00:45:21.666000"
+   }
+  ],
+  "window": [
+   "2002-01-10T17:01:00",
+   "2002-01-11T02:52:00"
+  ],
+  "window_channels": [
+   "channel_11",
+   "channel_16",
+   "channel_18",
+   "channel_19",
+   "channel_48",
+   "channel_58",
+   "channel_61",
+   "channel_84"
+  ],
+  "score": {
+   "fully_correct": false,
+   "eligible": true,
+   "channel_ok": true,
+   "interval_ok": null,
+   "dir_ok": null,
+   "mag_ok": null,
+   "iou": null,
+   "onset_err_s": null,
+   "raw_direction": null,
+   "mean_shift_z": null,
+   "peak_z": null,
+   "unsupported": false,
+   "order_ok": false,
+   "text_parse_ok": true,
+   "text_fully_correct": false
+  },
+  "text_parse": {
+   "parse_ok": true,
+   "channels": [
+    "channel_18",
+    "channel_16"
+   ],
+   "channel": null,
+   "t_start": null,
+   "t_end": null,
+   "direction": null,
+   "ordering": {
+    "first": "channel_18",
+    "then": "channel_16"
+   },
+   "kind": "temporal_relation"
+  }
+ },
+ {
+  "event_id": "mission2:id_590",
+  "dataset": "esa_adb",
+  "model": "Qwen3-8B",
+  "condition": "table_cite+abstain|lstm_telemanom|none",
+  "pid": 365,
+  "type": "temporal_relation",
+  "text": "The deviation in channel_11 starts 90 seconds after the deviation in channel_20.",
+  "schema": {
+   "channel": null,
+   "t_start": null,
+   "t_end": null,
+   "direction": null,
+   "ordering": {
+    "first": "channel_20",
+    "then": "channel_11"
+   },
+   "hedged": false
+  },
+  "gold_channels": [
+   "channel_11",
+   "channel_12",
+   "channel_13",
+   "channel_14",
+   "channel_18",
+   "channel_20",
+   "channel_9"
+  ],
+  "gold_intervals": [
+   {
+    "channel": "channel_9",
+    "start": "2002-02-17T12:03:09.153000",
+    "end": "2002-02-17T12:14:51.156000"
+   },
+   {
+    "channel": "channel_11",
+    "start": "2002-02-17T12:03:09.153000",
+    "end": "2002-02-17T12:11:51.156000"
+   },
+   {
+    "channel": "channel_12",
+    "start": "2002-02-17T12:03:09.153000",
+    "end": "2002-02-17T12:10:21.156000"
+   },
+   {
+    "channel": "channel_13",
+    "start": "2002-02-17T12:03:09.153000",
+    "end": "2002-02-17T12:32:51.156000"
+   },
+   {
+    "channel": "channel_14",
+    "start": "2002-02-17T12:03:09.153000",
+    "end": "2002-02-17T12:34:21.159000"
+   },
+   {
+    "channel": "channel_18",
+    "start": "2002-02-17T12:01:21.153000",
+    "end": "2002-02-17T12:12:45.156000"
+   },
+   {
+    "channel": "channel_20",
+    "start": "2002-02-17T12:01:21.153000",
+    "end": "2002-02-17T12:12:45.156000"
+   }
+  ],
+  "window": [
+   "2002-02-17T06:01:30",
+   "2002-02-17T13:34:00"
+  ],
+  "window_channels": [
+   "channel_11",
+   "channel_12",
+   "channel_13",
+   "channel_18",
+   "channel_20",
+   "channel_39",
+   "channel_58",
+   "channel_63",
+   "channel_71"
+  ],
+  "score": {
+   "fully_correct": true,
+   "eligible": true,
+   "channel_ok": true,
+   "interval_ok": null,
+   "dir_ok": null,
+   "mag_ok": null,
+   "iou": null,
+   "onset_err_s": null,
+   "raw_direction": null,
+   "mean_shift_z": null,
+   "peak_z": null,
+   "unsupported": false,
+   "order_ok": true,
+   "text_parse_ok": true,
+   "text_fully_correct": false
+  },
+  "text_parse": {
+   "parse_ok": true,
+   "channels": [
+    "channel_11",
+    "channel_20"
+   ],
+   "channel": null,
+   "t_start": null,
+   "t_end": null,
+   "direction": null,
+   "ordering": {
+    "first": "channel_11",
+    "then": "channel_20"
+   },
+   "kind": "temporal_relation"
+  }
+ },
+ {
+  "event_id": "mission1:id_136",
+  "dataset": "esa_adb",
+  "model": "Qwen2.5-7B-Instruct",
+  "condition": "table_cite|lstm_telemanom|none",
+  "pid": 627,
+  "type": "root_cause_hypothesis",
+  "text": "The observed anomalies in multiple channels, particularly channel_10 and channel_41, may be due to a transient solar flare affecting the spacecraft's telemetry systems.",
+  "schema": {
+   "channel": null,
+   "t_start": null,
+   "t_end": null,
+   "direction": null,
+   "ordering": null,
+   "hedged": true
+  },
+  "gold_channels": [
+   "channel_14",
+   "channel_15",
+   "channel_21",
+   "channel_22",
+   "channel_23",
+   "channel_29",
+   "channel_30",
+   "channel_31",
+   "channel_32",
+   "channel_33",
+   "channel_38",
+   "channel_39",
+   "channel_40",
+   "channel_41",
+   "channel_42",
+   "channel_43",
+   "channel_44",
+   "channel_45",
+   "channel_46"
+  ],
+  "gold_intervals": [
+   {
+    "channel": "channel_14",
+    "start": "2009-07-16T20:04:30.198000",
+    "end": "2009-07-21T00:00:00"
+   },
+   {
+    "channel": "channel_15",
+    "start": "2009-07-16T20:03:00.198000",
+    "end": "2009-07-21T00:00:00"
+   },
+   {
+    "channel": "channel_21",
+    "start": "2009-07-16T20:03:00.198000",
+    "end": "2009-07-21T00:00:00"
+   },
+   {
+    "channel": "channel_22",
+    "start": "2009-07-16T20:06:00.198000",
+    "end": "2009-07-24T00:00:00"
+   },
+   {
+    "channel": "channel_23",
+    "start": "2009-07-16T20:00:00.198000",
+    "end": "2009-07-21T00:00:00"
+   },
+   {
+    "channel": "channel_29",
+    "start": "2009-07-16T20:03:00.198000",
+    "end": "2009-07-21T00:00:00"
+   },
+   {
+    "channel": "channel_30",
+    "start": "2009-07-16T20:22:30.198000",
+    "end": "2009-07-21T00:00:00"
+   },
+   {
+    "channel": "channel_31",
+    "start": "2009-07-16T20:04:30.198000",
+    "end": "2009-07-24T00:00:00"
+   },
+   {
+    "channel": "channel_32",
+    "start": "2009-07-16T20:28:30.198000",
+    "end": "2009-07-16T20:28:30.198000"
+   },
+   {
+    "channel": "channel_32",
+    "start": "2009-07-16T20:31:30.198000",
+    "end": "2009-07-17T05:57:00.198000"
+   },
+   {
+    "channel": "channel_33",
+    "start": "2009-07-16T20:21:00.198000",
+    "end": "2009-07-17T05:42:00.198000"
+   },
+   {
+    "channel": "channel_38",
+    "start": "2009-07-16T20:13:30.198000",
+    "end": "2009-07-21T00:00:00"
+   },
+   {
+    "channel": "channel_39",
+    "start": "2009-07-16T20:07:30.198000",
+    "end": "2009-07-24T00:00:00"
+   },
+   {
+    "channel": "channel_40",
+    "start": "2009-07-16T20:07:30.198000",
+    "end": "2009-07-17T05:10:30.198000"
+   },
+   {
+    "channel": "channel_41",
+    "start": "2009-07-16T20:01:09.915000",
+    "end": "2009-07-16T20:14:39.915000"
+   },
+   {
+    "channel": "channel_41",
+    "start": "2009-07-16T20:28:39.915000",
+    "end": "2009-07-16T20:30:09.915000"
+   },
+   {
+    "channel": "channel_42",
+    "start": "2009-07-16T20:01:09.915000",
+    "end": "2009-07-16T20:14:39.915000"
+   },
+   {
+    "channel": "channel_42",
+    "start": "2009-07-16T20:28:39.915000",
+    "end": "2009-07-16T20:30:09.915000"
+   },
+   {
+    "channel": "channel_43",
+    "start": "2009-07-16T20:01:09.915000",
+    "end": "2009-07-16T20:14:39.915000"
+   },
+   {
+    "channel": "channel_43",
+    "start": "2009-07-16T20:28:39.915000",
+    "end": "2009-07-16T20:30:09.915000"
+   },
+   {
+    "channel": "channel_44",
+    "start": "2009-07-16T20:01:09.915000",
+    "end": "2009-07-16T20:14:39.915000"
+   },
+   {
+    "channel": "channel_44",
+    "start": "2009-07-16T20:28:39.915000",
+    "end": "2009-07-16T20:30:09.915000"
+   },
+   {
+    "channel": "channel_45",
+    "start": "2009-07-16T20:01:09.915000",
+    "end": "2009-07-16T20:14:39.915000"
+   },
+   {
+    "channel": "channel_45",
+    "start": "2009-07-16T20:28:39.915000",
+    "end": "2009-07-16T20:30:09.915000"
+   },
+   {
+    "channel": "channel_46",
+    "start": "2009-07-16T20:01:09.915000",
+    "end": "2009-07-16T20:14:39.915000"
+   },
+   {
+    "channel": "channel_46",
+    "start": "2009-07-16T20:28:39.915000",
+    "end": "2009-07-16T20:30:09.915000"
+   }
+  ],
+  "window": [
+   "2009-07-16T14:00:30",
+   "2009-07-18T20:00:00"
+  ],
+  "window_channels": [
+   "channel_10",
+   "channel_23",
+   "channel_41",
+   "channel_42",
+   "channel_43",
+   "channel_44",
+   "channel_67",
+   "channel_72",
+   "channel_9"
+  ],
+  "score": {
+   "fully_correct": null,
+   "eligible": false,
+   "channel_ok": null,
+   "interval_ok": null,
+   "dir_ok": null,
+   "mag_ok": null,
+   "iou": null,
+   "onset_err_s": null,
+   "raw_direction": null,
+   "mean_shift_z": null,
+   "peak_z": null,
+   "unsupported": false,
+   "order_ok": null,
+   "text_parse_ok": true,
+   "text_fully_correct": false
+  },
+  "text_parse": {
+   "parse_ok": true,
+   "channels": [
+    "channel_10",
+    "channel_41"
+   ],
+   "channel": "channel_10",
+   "t_start": null,
+   "t_end": null,
+   "direction": null,
+   "ordering": null,
+   "kind": "observation"
+  }
+ },
+ {
+  "event_id": "mission2:id_272",
+  "dataset": "esa_adb",
+  "model": "Qwen3-8B",
+  "condition": "table_cite|lstm_telemanom|none",
+  "pid": 96,
+  "type": "root_cause_hypothesis",
+  "text": "A power supply fluctuation or a thermal event may have caused the deviations in multiple channels.",
+  "schema": {
+   "channel": null,
+   "t_start": null,
+   "t_end": null,
+   "direction": null,
+   "ordering": null,
+   "hedged": false
+  },
+  "gold_channels": [
+   "channel_10",
+   "channel_11",
+   "channel_12",
+   "channel_13",
+   "channel_14",
+   "channel_15",
+   "channel_16",
+   "channel_17",
+   "channel_18",
+   "channel_19",
+   "channel_20",
+   "channel_21",
+   "channel_22",
+   "channel_23",
+   "channel_24",
+   "channel_25",
+   "channel_26",
+   "channel_27",
+   "channel_28",
+   "channel_9"
+  ],
+  "gold_intervals": [
+   {
+    "channel": "channel_9",
+    "start": "2002-02-05T17:35:49.434000",
+    "end": "2002-02-06T04:21:43.500000"
+   },
+   {
+    "channel": "channel_10",
+    "start": "2002-02-05T17:35:49.434000",
+    "end": "2002-02-06T04:21:43.500000"
+   },
+   {
+    "channel": "channel_11",
+    "start": "2002-02-05T17:35:49.434000",
+    "end": "2002-02-06T04:21:43.500000"
+   },
+   {
+    "channel": "channel_12",
+    "start": "2002-02-05T17:35:49.434000",
+    "end": "2002-02-06T01:05:49.479000"
+   },
+   {
+    "channel": "channel_12",
+    "start": "2002-02-06T01:55:37.485000",
+    "end": "2002-02-06T04:21:43.500000"
+   },
+   {
+    "channel": "channel_13",
+    "start": "2002-02-05T17:35:49.434000",
+    "end": "2002-02-06T04:21:43.500000"
+   },
+   {
+    "channel": "channel_14",
+    "start": "2002-02-05T17:35:49.434000",
+    "end": "2002-02-06T04:21:43.500000"
+   },
+   {
+    "channel": "channel_15",
+    "start": "2002-02-05T17:35:49.434000",
+    "end": "2002-02-06T04:21:43.500000"
+   },
+   {
+    "channel": "channel_16",
+    "start": "2002-02-05T17:35:49.434000",
+    "end": "2002-02-06T00:58:37.479000"
+   },
+   {
+    "channel": "channel_16",
+    "start": "2002-02-06T01:55:37.485000",
+    "end": "2002-02-06T04:21:43.500000"
+   },
+   {
+    "channel": "channel_17",
+    "start": "2002-02-05T17:35:49.434000",
+    "end": "2002-02-06T01:05:49.479000"
+   },
+   {
+    "channel": "channel_17",
+    "start": "2002-02-06T01:55:37.485000",
+    "end": "2002-02-06T04:21:43.500000"
+   },
+   {
+    "channel": "channel_18",
+    "start": "2002-02-05T17:35:49.434000",
+    "end": "2002-02-06T04:24:07.500000"
+   },
+   {
+    "channel": "channel_19",
+    "start": "2002-02-05T17:35:49.434000",
+    "end": "2002-02-06T04:33:07.500000"
+   },
+   {
+    "channel": "channel_20",
+    "start": "2002-02-05T17:35:49.434000",
+    "end": "2002-02-06T04:35:49.500000"
+   },
+   {
+    "channel": "channel_21",
+    "start": "2002-02-05T17:35:49.434000",
+    "end": "2002-02-06T04:21:43.500000"
+   },
+   {
+    "channel": "channel_22",
+    "start": "2002-02-05T17:35:49.434000",
+    "end": "2002-02-06T04:21:43.500000"
+   },
+   {
+    "channel": "channel_23",
+    "start": "2002-02-05T17:35:49.434000",
+    "end": "2002-02-06T04:23:49.500000"
+   },
+   {
+    "channel": "channel_24",
+    "start": "2002-02-05T17:35:49.434000",
+    "end": "2002-02-06T04:21:43.500000"
+   },
+   {
+    "channel": "channel_25",
+    "start": "2002-02-05T17:35:49.434000",
+    "end": "2002-02-06T04:28:55.500000"
+   },
+   {
+    "channel": "channel_26",
+    "start": "2002-02-05T17:35:49.434000",
+    "end": "2002-02-06T04:26:29.253000"
+   },
+   {
+    "channel": "channel_27",
+    "start": "2002-02-05T17:35:49.434000",
+    "end": "2002-02-06T04:37:01.500000"
+   },
+   {
+    "channel": "channel_28",
+    "start": "2002-02-05T17:35:49.434000",
+    "end": "2002-02-06T04:34:19.500000"
+   }
+  ],
+  "window": [
+   "2002-02-05T11:36:00",
+   "2002-02-06T05:37:00"
+  ],
+  "window_channels": [
+   "channel_10",
+   "channel_11",
+   "channel_12",
+   "channel_13",
+   "channel_14",
+   "channel_41",
+   "channel_59",
+   "channel_66"
+  ],
+  "score": {
+   "fully_correct": false,
+   "eligible": true,
+   "channel_ok": null,
+   "interval_ok": null,
+   "dir_ok": null,
+   "mag_ok": null,
+   "iou": null,
+   "onset_err_s": null,
+   "raw_direction": null,
+   "mean_shift_z": null,
+   "peak_z": null,
+   "unsupported": true,
+   "order_ok": null,
+   "text_parse_ok": false,
+   "text_fully_correct": null
+  },
+  "text_parse": {
+   "parse_ok": false,
+   "channels": [],
+   "channel": null,
+   "t_start": null,
+   "t_end": null,
+   "direction": "mixed",
+   "ordering": null,
+   "kind": null
+  }
+ },
+ {
+  "event_id": "mission2:id_248",
+  "dataset": "esa_adb",
+  "model": "Qwen3-8B",
+  "condition": "table_cite|lstm_telemanom|none",
+  "pid": 116,
+  "type": "root_cause_hypothesis",
+  "text": "A power supply fluctuation or a transient electromagnetic interference may have caused the deviations in multiple channels.",
+  "schema": {
+   "channel": null,
+   "t_start": null,
+   "t_end": null,
+   "direction": null,
+   "ordering": null,
+   "hedged": false
+  },
+  "gold_channels": [
+   "channel_10",
+   "channel_11",
+   "channel_12",
+   "channel_13",
+   "channel_14",
+   "channel_15",
+   "channel_16",
+   "channel_17",
+   "channel_18",
+   "channel_19",
+   "channel_20",
+   "channel_21",
+   "channel_22",
+   "channel_23",
+   "channel_24",
+   "channel_25",
+   "channel_26",
+   "channel_27",
+   "channel_28",
+   "channel_9"
+  ],
+  "gold_intervals": [
+   {
+    "channel": "channel_9",
+    "start": "2002-01-09T16:06:03.465000",
+    "end": "2002-01-09T16:46:15.471000"
+   },
+   {
+    "channel": "channel_10",
+    "start": "2002-01-09T16:07:33.465000",
+    "end": "2002-01-09T16:08:45.468000"
+   },
+   {
+    "channel": "channel_11",
+    "start": "2002-01-09T16:06:03.465000",
+    "end": "2002-01-09T16:51:57.471000"
+   },
+   {
+    "channel": "channel_12",
+    "start": "2002-01-09T16:06:03.465000",
+    "end": "2002-01-09T16:50:45.471000"
+   },
+   {
+    "channel": "channel_13",
+    "start": "2002-01-09T16:06:03.465000",
+    "end": "2002-01-09T16:08:45.468000"
+   },
+   {
+    "channel": "channel_13",
+    "start": "2002-01-09T16:09:21.468000",
+    "end": "2002-01-09T16:50:09.471000"
+   },
+   {
+    "channel": "channel_14",
+    "start": "2002-01-09T16:06:03.465000",
+    "end": "2002-01-09T16:50:45.471000"
+   },
+   {
+    "channel": "channel_15",
+    "start": "2002-01-09T16:04:51.465000",
+    "end": "2002-01-09T16:42:21.471000"
+   },
+   {
+    "channel": "channel_16",
+    "start": "2002-01-09T16:04:51.465000",
+    "end": "2002-01-09T16:15:55.218000"
+   },
+   {
+    "channel": "channel_17",
+    "start": "2002-01-09T16:04:33.465000",
+    "end": "2002-01-09T16:20:09.468000"
+   },
+   {
+    "channel": "channel_18",
+    "start": "2002-01-09T16:04:33.465000",
+    "end": "2002-01-09T16:46:33.471000"
+   },
+   {
+    "channel": "channel_19",
+    "start": "2002-01-09T16:04:33.465000",
+    "end": "2002-01-09T16:25:15.468000"
+   },
+   {
+    "channel": "channel_20",
+    "start": "2002-01-09T16:04:33.465000",
+    "end": "2002-01-09T16:43:33.471000"
+   },
+   {
+    "channel": "channel_21",
+    "start": "2002-01-09T16:05:25.218000",
+    "end": "2002-01-09T16:09:39.468000"
+   },
+   {
+    "channel": "channel_22",
+    "start": "2002-01-09T16:05:25.218000",
+    "end": "2002-01-09T16:11:09.468000"
+   },
+   {
+    "channel": "channel_23",
+    "start": "2002-01-09T16:05:25.218000",
+    "end": "2002-01-09T16:12:39.468000"
+   },
+   {
+    "channel": "channel_24",
+    "start": "2002-01-09T16:05:25.218000",
+    "end": "2002-01-09T16:11:09.468000"
+   },
+   {
+    "channel": "channel_25",
+    "start": "2002-01-09T16:04:15.465000",
+    "end": "2002-01-09T16:07:15.465000"
+   },
+   {
+    "channel": "channel_26",
+    "start": "2002-01-09T16:04:33.465000",
+    "end": "2002-01-09T16:10:33.468000"
+   },
+   {
+    "channel": "channel_27",
+    "start": "2002-01-09T16:04:33.465000",
+    "end": "2002-01-09T16:06:21.465000"
+   },
+   {
+    "channel": "channel_28",
+    "start": "2002-01-09T16:04:51.465000",
+    "end": "2002-01-09T16:06:03.465000"
+   }
+  ],
+  "window": [
+   "2002-01-09T10:04:30",
+   "2002-01-09T17:51:30"
+  ],
+  "window_channels": [
+   "channel_17",
+   "channel_18",
+   "channel_19",
+   "channel_20",
+   "channel_25",
+   "channel_65",
+   "channel_70",
+   "channel_78"
+  ],
+  "score": {
+   "fully_correct": false,
+   "eligible": true,
+   "channel_ok": null,
+   "interval_ok": null,
+   "dir_ok": null,
+   "mag_ok": null,
+   "iou": null,
+   "onset_err_s": null,
+   "raw_direction": null,
+   "mean_shift_z": null,
+   "peak_z": null,
+   "unsupported": true,
+   "order_ok": null,
+   "text_parse_ok": false,
+   "text_fully_correct": null
+  },
+  "text_parse": {
+   "parse_ok": false,
+   "channels": [],
+   "channel": null,
+   "t_start": null,
+   "t_end": null,
+   "direction": "mixed",
+   "ordering": null,
+   "kind": null
+  }
+ }
+]

@@ -1,0 +1,10 @@
+detector,subset,P,R,F1,event recall,rows/window,windows with rows
+oracle,all,0.999,0.939,0.968,0.973,4.450,292/300
+oracle,esa_adb,1.000,0.933,0.965,0.968,4.749,243/251
+oracle,synthetic,0.993,0.993,0.993,1.000,2.918,49/49
+robust_z,all,0.666,0.691,0.678,0.827,5.773,265/300
+robust_z,esa_adb,0.659,0.739,0.697,0.932,6.753,251/251
+robust_z,synthetic,1.000,0.259,0.411,0.286,0.755,14/49
+lstm_telemanom,all,0.723,0.728,0.726,0.937,4.817,295/300
+lstm_telemanom,esa_adb,0.744,0.726,0.735,0.928,5.104,247/251
+lstm_telemanom,synthetic,0.561,0.748,0.641,0.980,3.347,48/49

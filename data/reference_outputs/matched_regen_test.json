@@ -1,0 +1,2102 @@
+{
+ "oracle": {
+  "baseline": {
+   "yield": 4.698630136986301,
+   "curve": [
+    {
+     "t": 1.0,
+     "yield": 4.698630136986301,
+     "micro_frozen": 0.7113702623906706,
+     "micro_strict": 0.706997084548105,
+     "kept": 1372,
+     "macro_frozen": 0.7193533444506208,
+     "macro_strict": 0.7143598295349268
+    }
+   ],
+   "micro_frozen": 0.7113702623906706,
+   "micro_strict": 0.706997084548105,
+   "macro_frozen": 0.7193533444506208,
+   "macro_strict": 0.7143598295349268
+  },
+  "table_cite|oracle|none|Qwen2.5-3B-Instruct-lora-sft-v2-retrain": {
+   "yield_full": 6.364155251141553,
+   "curve": [
+    {
+     "t": 1.0,
+     "yield": 0.4132420091324201,
+     "micro_frozen": 0.8232044198895028,
+     "micro_strict": 0.8066298342541437,
+     "kept": 362,
+     "macro_frozen": 0.8377152235847888,
+     "macro_strict": 0.8234020810107766
+    },
+    {
+     "t": 0.875,
+     "yield": 1.1232876712328768,
+     "micro_frozen": 0.8079268292682927,
+     "micro_strict": 0.7936991869918699,
+     "kept": 984,
+     "macro_frozen": 0.8240266785603573,
+     "macro_strict": 0.8068217380393544
+    },
+    {
+     "t": 0.75,
+     "yield": 1.9166666666666667,
+     "micro_frozen": 0.7778439547349613,
+     "micro_strict": 0.7629541393686718,
+     "kept": 1679,
+     "macro_frozen": 0.7702329815157624,
+     "macro_strict": 0.7499174106804878
+    },
+    {
+     "t": 0.625,
+     "yield": 2.7534246575342465,
+     "micro_frozen": 0.7470978441127695,
+     "micro_strict": 0.7313432835820896,
+     "kept": 2412,
+     "macro_frozen": 0.7515422662002972,
+     "macro_strict": 0.7348134872234523
+    },
+    {
+     "t": 0.5,
+     "yield": 3.558219178082192,
+     "micro_frozen": 0.7282643567532884,
+     "micro_strict": 0.7135065768367019,
+     "kept": 3117,
+     "macro_frozen": 0.7389109316308864,
+     "macro_strict": 0.724361498353519
+    },
+    {
+     "t": 0.375,
+     "yield": 4.261415525114155,
+     "micro_frozen": 0.7197964103937852,
+     "micro_strict": 0.7053308331100991,
+     "kept": 3733,
+     "macro_frozen": 0.7304767340726245,
+     "macro_strict": 0.7172129810828439
+    },
+    {
+     "t": 0.25,
+     "yield": 5.066210045662101,
+     "micro_frozen": 0.6978368634520055,
+     "micro_strict": 0.6809373591707977,
+     "kept": 4438,
+     "macro_frozen": 0.7133425744727114,
+     "macro_strict": 0.6985499565122852
+    },
+    {
+     "t": 0.125,
+     "yield": 6.364155251141553,
+     "micro_frozen": 0.6692376681614349,
+     "micro_strict": 0.6541704035874439,
+     "kept": 5575,
+     "macro_frozen": 0.692207012926191,
+     "macro_strict": 0.6784757606675414
+    }
+   ],
+   "full_micro_frozen": 0.6692376681614349,
+   "full_micro_strict": 0.6541704035874439,
+   "at_baseline_yield": {
+    "micro_frozen": 0.7069333305764048,
+    "micro_strict": 0.6910420500520371,
+    "macro_frozen": 0.7204401853623189,
+    "macro_strict": 0.7062808805563031
+   }
+  },
+  "table_cite+abstain|oracle|none|Qwen2.5-3B-Instruct-lora-sft-v2-retrain": {
+   "yield_full": 6.191780821917807,
+   "curve": [
+    {
+     "t": 1.0,
+     "yield": 0.2191780821917808,
+     "micro_frozen": 0.8072916666666666,
+     "micro_strict": 0.78125,
+     "kept": 192,
+     "macro_frozen": 0.8020930594460006,
+     "macro_strict": 0.7727313147481215
+    },
+    {
+     "t": 0.875,
+     "yield": 0.708904109589041,
+     "micro_frozen": 0.7987117552334944,
+     "micro_strict": 0.7874396135265701,
+     "kept": 621,
+     "macro_frozen": 0.7890041320856934,
+     "macro_strict": 0.7785182793275461
+    },
+    {
+     "t": 0.75,
+     "yield": 1.4589041095890412,
+     "micro_frozen": 0.7550860719874805,
+     "micro_strict": 0.7402190923317684,
+     "kept": 1278,
+     "macro_frozen": 0.7620181118091076,
+     "macro_strict": 0.7476763742562561
+    },
+    {
+     "t": 0.625,
+     "yield": 2.3242009132420094,
+     "micro_frozen": 0.7391944990176817,
+     "micro_strict": 0.7175834970530451,
+     "kept": 2036,
+     "macro_frozen": 0.7485164966576404,
+     "macro_strict": 0.7231344081297956
+    },
+    {
+     "t": 0.5,
+     "yield": 3.1027397260273974,
+     "micro_frozen": 0.7310522442972774,
+     "micro_strict": 0.7100809418690214,
+     "kept": 2718,
+     "macro_frozen": 0.7454548363974176,
+     "macro_strict": 0.7199005906958144
+    },
+    {
+     "t": 0.375,
+     "yield": 3.8926940639269407,
+     "micro_frozen": 0.7211143695014662,
+     "micro_strict": 0.6991202346041056,
+     "kept": 3410,
+     "macro_frozen": 0.7383448255120505,
+     "macro_strict": 0.7167164333421169
+    },
+    {
+     "t": 0.25,
+     "yield": 4.795662100456621,
+     "micro_frozen": 0.7024517971911449,
+     "micro_strict": 0.6817424422756486,
+     "kept": 4201,
+     "macro_frozen": 0.7199753569616583,
+     "macro_strict": 0.700303055011959
+    },
+    {
+     "t": 0.125,
+     "yield": 6.191780821917807,
+     "micro_frozen": 0.6758849557522124,
+     "micro_strict": 0.6585545722713865,
+     "kept": 5424,
+     "macro_frozen": 0.7005612886606037,
+     "macro_strict": 0.6852831212420254
+    }
+   ],
+   "full_micro_frozen": 0.6758849557522124,
+   "full_micro_strict": 0.6585545722713865,
+   "at_baseline_yield": {
+    "micro_frozen": 0.7041132689304728,
+    "micro_strict": 0.6832895339822763,
+    "macro_frozen": 0.7216107345696029,
+    "macro_strict": 0.7017642878896674
+   }
+  },
+  "table_cite|oracle|none|Qwen2.5-3B-Instruct": {
+   "yield_full": 9.973744292237443,
+   "curve": [
+    {
+     "t": 1.0,
+     "yield": 0.5422374429223744,
+     "micro_frozen": 0.7810526315789473,
+     "micro_strict": 0.5515789473684211,
+     "kept": 475,
+     "macro_frozen": 0.7781850220776287,
+     "macro_strict": 0.5470140179686257
+    },
+    {
+     "t": 0.875,
+     "yield": 0.8321917808219178,
+     "micro_frozen": 0.7146776406035665,
+     "micro_strict": 0.5034293552812071,
+     "kept": 729,
+     "macro_frozen": 0.716003745217825,
+     "macro_strict": 0.5008784069648461
+    },
+    {
+     "t": 0.75,
+     "yield": 1.213470319634703,
+     "micro_frozen": 0.6472248353715898,
+     "micro_strict": 0.4619002822201317,
+     "kept": 1063,
+     "macro_frozen": 0.6720737913486005,
+     "macro_strict": 0.47593299406276507
+    },
+    {
+     "t": 0.625,
+     "yield": 1.6415525114155252,
+     "micro_frozen": 0.5952712100139083,
+     "micro_strict": 0.4102920723226704,
+     "kept": 1438,
+     "macro_frozen": 0.620811555414019,
+     "macro_strict": 0.42370544825751993
+    },
+    {
+     "t": 0.5,
+     "yield": 2.4063926940639266,
+     "micro_frozen": 0.530360531309298,
+     "micro_strict": 0.36195445920303604,
+     "kept": 2108,
+     "macro_frozen": 0.5646097727392013,
+     "macro_strict": 0.38576680837663363
+    },
+    {
+     "t": 0.375,
+     "yield": 3.4988584474885847,
+     "micro_frozen": 0.4838499184339315,
+     "micro_strict": 0.3200652528548124,
+     "kept": 3065,
+     "macro_frozen": 0.49213144161774297,
+     "macro_strict": 0.33014514024787994
+    },
+    {
+     "t": 0.25,
+     "yield": 5.3173515981735155,
+     "micro_frozen": 0.4308716187204809,
+     "micro_strict": 0.2838127951910691,
+     "kept": 4658,
+     "macro_frozen": 0.422451438718562,
+     "macro_strict": 0.2815317641516271
+    },
+    {
+     "t": 0.125,
+     "yield": 9.973744292237443,
+     "micro_frozen": 0.38926404944488957,
+     "micro_strict": 0.25042920911067873,
+     "kept": 8737,
+     "macro_frozen": 0.38379518001546603,
+     "macro_strict": 0.25126521715965716
+    }
+   ],
+   "full_micro_frozen": 0.38926404944488957,
+   "full_micro_strict": 0.25042920911067873,
+   "at_baseline_yield": {
+    "micro_frozen": 0.44429421844964334,
+    "micro_strict": 0.29299772998608464,
+    "macro_frozen": 0.44010558755122314,
+    "macro_strict": 0.29384846537368553
+   }
+  },
+  "table_cite+abstain|oracle|none|Qwen2.5-3B-Instruct": {
+   "yield_full": 8.557077625570777,
+   "curve": [
+    {
+     "t": 1.0,
+     "yield": 0.6621004566210046,
+     "micro_frozen": 0.7103448275862069,
+     "micro_strict": 0.5758620689655173,
+     "kept": 580,
+     "macro_frozen": 0.7119906391381564,
+     "macro_strict": 0.5768620047344223
+    },
+    {
+     "t": 0.875,
+     "yield": 1.023972602739726,
+     "micro_frozen": 0.717948717948718,
+     "micro_strict": 0.5618729096989966,
+     "kept": 897,
+     "macro_frozen": 0.719343078006795,
+     "macro_strict": 0.5653389319755056
+    },
+    {
+     "t": 0.75,
+     "yield": 1.3333333333333333,
+     "micro_frozen": 0.7097602739726028,
+     "micro_strict": 0.5513698630136986,
+     "kept": 1168,
+     "macro_frozen": 0.718135422148114,
+     "macro_strict": 0.5593586486970252
+    },
+    {
+     "t": 0.625,
+     "yield": 1.6860730593607307,
+     "micro_frozen": 0.7075152335815843,
+     "micro_strict": 0.5457007447528774,
+     "kept": 1477,
+     "macro_frozen": 0.7176957880082879,
+     "macro_strict": 0.5509245769662436
+    },
+    {
+     "t": 0.5,
+     "yield": 2.1541095890410955,
+     "micro_frozen": 0.6883942766295708,
+     "micro_strict": 0.5320614732379438,
+     "kept": 1887,
+     "macro_frozen": 0.6997716894977168,
+     "macro_strict": 0.538603500761035
+    },
+    {
+     "t": 0.375,
+     "yield": 2.867579908675799,
+     "micro_frozen": 0.634952229299363,
+     "micro_strict": 0.48527070063694266,
+     "kept": 2512,
+     "macro_frozen": 0.6497716894977169,
+     "macro_strict": 0.49520547945205484
+    },
+    {
+     "t": 0.25,
+     "yield": 4.263698630136986,
+     "micro_frozen": 0.5590361445783133,
+     "micro_strict": 0.42088353413654617,
+     "kept": 3735,
+     "macro_frozen": 0.5701474958324274,
+     "macro_strict": 0.43161556860186995
+    },
+    {
+     "t": 0.125,
+     "yield": 8.557077625570777,
+     "micro_frozen": 0.44223585912486657,
+     "micro_strict": 0.3204375667022412,
+     "kept": 7496,
+     "macro_frozen": 0.44643654322592674,
+     "macro_strict": 0.3285412409128163
+    }
+   ],
+   "full_micro_frozen": 0.44223585912486657,
+   "full_micro_strict": 0.3204375667022412,
+   "at_baseline_yield": {
+    "micro_frozen": 0.537487509912614,
+    "micro_strict": 0.402352128605459,
+    "macro_frozen": 0.5473239033085406,
+    "macro_strict": 0.4125992535118759
+   }
+  },
+  "table_cite|oracle|none|Qwen2.5-7B-Instruct-lora-sft-v2-retrain": {
+   "yield_full": 5.577625570776256,
+   "curve": [
+    {
+     "t": 1.0,
+     "yield": 1.100456621004566,
+     "micro_frozen": 0.9564315352697096,
+     "micro_strict": 0.9377593360995851,
+     "kept": 964,
+     "macro_frozen": 0.9491641864559129,
+     "macro_strict": 0.9280169326338245
+    },
+    {
+     "t": 0.875,
+     "yield": 1.8538812785388128,
+     "micro_frozen": 0.916256157635468,
+     "micro_strict": 0.8928571428571429,
+     "kept": 1624,
+     "macro_frozen": 0.9130335125448029,
+     "macro_strict": 0.8815424731182794
+    },
+    {
+     "t": 0.75,
+     "yield": 2.476027397260274,
+     "micro_frozen": 0.888427846934071,
+     "micro_strict": 0.8616874135546335,
+     "kept": 2169,
+     "macro_frozen": 0.8890958534380559,
+     "macro_strict": 0.8518830886216682
+    },
+    {
+     "t": 0.625,
+     "yield": 2.9988584474885847,
+     "micro_frozen": 0.8652455272173583,
+     "micro_strict": 0.8389798248953179,
+     "kept": 2627,
+     "macro_frozen": 0.8602482025017236,
+     "macro_strict": 0.8275511069525153
+    },
+    {
+     "t": 0.5,
+     "yield": 3.4714611872146115,
+     "micro_frozen": 0.834593883590924,
+     "micro_strict": 0.8102597829661295,
+     "kept": 3041,
+     "macro_frozen": 0.838283419304541,
+     "macro_strict": 0.8132147357853817
+    },
+    {
+     "t": 0.375,
+     "yield": 3.993150684931507,
+     "micro_frozen": 0.8050314465408805,
+     "micro_strict": 0.7818753573470555,
+     "kept": 3498,
+     "macro_frozen": 0.8169458128078818,
+     "macro_strict": 0.7953229337712097
+    },
+    {
+     "t": 0.25,
+     "yield": 4.6255707762557075,
+     "micro_frozen": 0.7680157946692991,
+     "micro_strict": 0.7470384995064165,
+     "kept": 4052,
+     "macro_frozen": 0.785455166744003,
+     "macro_strict": 0.7661806522260554
+    },
+    {
+     "t": 0.125,
+     "yield": 5.577625570776256,
+     "micro_frozen": 0.7202210397052804,
+     "micro_strict": 0.7015963978714695,
+     "kept": 4886,
+     "macro_frozen": 0.7448678731212978,
+     "macro_strict": 0.7280114006997569
+    }
+   ],
+   "full_micro_frozen": 0.7202210397052804,
+   "full_micro_strict": 0.7015963978714695,
+   "at_baseline_yield": {
+    "micro_frozen": 0.7636619567319906,
+    "micro_strict": 0.742898975280417,
+    "macro_frozen": 0.7817578886874411,
+    "macro_strict": 0.7627036444359959
+   }
+  },
+  "table_cite+abstain|oracle|none|Qwen2.5-7B-Instruct-lora-sft-v2-retrain": {
+   "yield_full": 5.372146118721461,
+   "curve": [
+    {
+     "t": 1.0,
+     "yield": 0.7488584474885845,
+     "micro_frozen": 0.9390243902439024,
+     "micro_strict": 0.9253048780487805,
+     "kept": 656,
+     "macro_frozen": 0.9371786873662419,
+     "macro_strict": 0.9162691475716359
+    },
+    {
+     "t": 0.875,
+     "yield": 1.4486301369863013,
+     "micro_frozen": 0.9156816390858944,
+     "micro_strict": 0.8967691095350669,
+     "kept": 1269,
+     "macro_frozen": 0.908941576541615,
+     "macro_strict": 0.8859332023904206
+    },
+    {
+     "t": 0.75,
+     "yield": 2.1107305936073057,
+     "micro_frozen": 0.8923742563547864,
+     "micro_strict": 0.8734451054624122,
+     "kept": 1849,
+     "macro_frozen": 0.8730725990452649,
+     "macro_strict": 0.8511233508672754
+    },
+    {
+     "t": 0.625,
+     "yield": 2.6735159817351595,
+     "micro_frozen": 0.8654995730145175,
+     "micro_strict": 0.8445772843723314,
+     "kept": 2342,
+     "macro_frozen": 0.8573389988445338,
+     "macro_strict": 0.8339298520257931
+    },
+    {
+     "t": 0.5,
+     "yield": 3.1678082191780823,
+     "micro_frozen": 0.8461261261261261,
+     "micro_strict": 0.8255855855855856,
+     "kept": 2775,
+     "macro_frozen": 0.8459730227947361,
+     "macro_strict": 0.8231322155948742
+    },
+    {
+     "t": 0.375,
+     "yield": 3.7420091324200917,
+     "micro_frozen": 0.822757779133618,
+     "micro_strict": 0.8038438071995119,
+     "kept": 3278,
+     "macro_frozen": 0.8317188349308622,
+     "macro_strict": 0.8127867265905686
+    },
+    {
+     "t": 0.25,
+     "yield": 4.295662100456622,
+     "micro_frozen": 0.7876694127026309,
+     "micro_strict": 0.7674727610948711,
+     "kept": 3763,
+     "macro_frozen": 0.8008255886784147,
+     "macro_strict": 0.7806572470596644
+    },
+    {
+     "t": 0.125,
+     "yield": 5.372146118721461,
+     "micro_frozen": 0.7303442413939651,
+     "micro_strict": 0.7105822354441139,
+     "kept": 4706,
+     "macro_frozen": 0.7534357275268522,
+     "macro_strict": 0.7335674697340772
+    }
+   ],
+   "full_micro_frozen": 0.7303442413939651,
+   "full_micro_strict": 0.7105822354441139,
+   "at_baseline_yield": {
+    "micro_frozen": 0.7631344766356778,
+    "micro_strict": 0.7431238515706238,
+    "macro_frozen": 0.7805429242391789,
+    "macro_strict": 0.7605030172559815
+   }
+  },
+  "table_cite|oracle|none|Qwen2.5-7B-Instruct": {
+   "yield_full": 11.017123287671232,
+   "curve": [
+    {
+     "t": 1.0,
+     "yield": 0.5947488584474886,
+     "micro_frozen": 0.8157389635316699,
+     "micro_strict": 0.14971209213051823,
+     "kept": 521,
+     "macro_frozen": 0.8359056310365677,
+     "macro_strict": 0.14162471682662134
+    },
+    {
+     "t": 0.875,
+     "yield": 1.0057077625570776,
+     "micro_frozen": 0.7707150964812712,
+     "micro_strict": 0.13847900113507378,
+     "kept": 881,
+     "macro_frozen": 0.7808636382508568,
+     "macro_strict": 0.12178798628955247
+    },
+    {
+     "t": 0.75,
+     "yield": 1.5536529680365296,
+     "micro_frozen": 0.7538574577516532,
+     "micro_strict": 0.11682586333578251,
+     "kept": 1361,
+     "macro_frozen": 0.774198845095822,
+     "macro_strict": 0.09958081101511203
+    },
+    {
+     "t": 0.625,
+     "yield": 2.252283105022831,
+     "micro_frozen": 0.722250380131779,
+     "micro_strict": 0.0957932083122149,
+     "kept": 1973,
+     "macro_frozen": 0.7307404163623191,
+     "macro_strict": 0.08399821937130215
+    },
+    {
+     "t": 0.5,
+     "yield": 3.2168949771689497,
+     "micro_frozen": 0.6650106458481192,
+     "micro_strict": 0.07984386089425125,
+     "kept": 2818,
+     "macro_frozen": 0.6813808017163353,
+     "macro_strict": 0.08273997619461429
+    },
+    {
+     "t": 0.375,
+     "yield": 4.513698630136987,
+     "micro_frozen": 0.6198786039453718,
+     "micro_strict": 0.0738492665655033,
+     "kept": 3954,
+     "macro_frozen": 0.6342713666343803,
+     "macro_strict": 0.08857767993041965
+    },
+    {
+     "t": 0.25,
+     "yield": 6.639269406392695,
+     "micro_frozen": 0.5696354883081155,
+     "micro_strict": 0.07892022008253095,
+     "kept": 5816,
+     "macro_frozen": 0.5790657528671227,
+     "macro_strict": 0.0977287394239449
+    },
+    {
+     "t": 0.125,
+     "yield": 11.017123287671232,
+     "micro_frozen": 0.48140089109936796,
+     "micro_strict": 0.09159672572790384,
+     "kept": 9651,
+     "macro_frozen": 0.48945039012140557,
+     "macro_strict": 0.10618599656779816
+    }
+   ],
+   "full_micro_frozen": 0.48140089109936796,
+   "full_micro_strict": 0.09159672572790384,
+   "at_baseline_yield": {
+    "micro_frozen": 0.6137018410248863,
+    "micro_strict": 0.0744726769025855,
+    "macro_frozen": 0.6274845266107216,
+    "macro_strict": 0.08970268828720336
+   }
+  },
+  "table_cite+abstain|oracle|none|Qwen2.5-7B-Instruct": {
+   "yield_full": 9.383561643835616,
+   "curve": [
+    {
+     "t": 1.0,
+     "yield": 1.100456621004566,
+     "micro_frozen": 0.7603734439834025,
+     "micro_strict": 0.16493775933609958,
+     "kept": 964,
+     "macro_frozen": 0.7874754489337823,
+     "macro_strict": 0.16381099001713037
+    },
+    {
+     "t": 0.875,
+     "yield": 1.784246575342466,
+     "micro_frozen": 0.7306461932181701,
+     "micro_strict": 0.14267434420985284,
+     "kept": 1563,
+     "macro_frozen": 0.748151583490955,
+     "macro_strict": 0.12923365585139918
+    },
+    {
+     "t": 0.75,
+     "yield": 2.461187214611872,
+     "micro_frozen": 0.7040816326530612,
+     "micro_strict": 0.12337662337662338,
+     "kept": 2156,
+     "macro_frozen": 0.722439486456046,
+     "macro_strict": 0.11318572783322034
+    },
+    {
+     "t": 0.625,
+     "yield": 3.196347031963471,
+     "micro_frozen": 0.6942857142857143,
+     "micro_strict": 0.1125,
+     "kept": 2800,
+     "macro_frozen": 0.7162246125787792,
+     "macro_strict": 0.11447393270309936
+    },
+    {
+     "t": 0.5,
+     "yield": 3.9509132420091326,
+     "micro_frozen": 0.6885293267841665,
+     "micro_strict": 0.11037272464605605,
+     "kept": 3461,
+     "macro_frozen": 0.7071894504557618,
+     "macro_strict": 0.11804470230716524
+    },
+    {
+     "t": 0.375,
+     "yield": 4.942922374429224,
+     "micro_frozen": 0.6734411085450347,
+     "micro_strict": 0.11639722863741339,
+     "kept": 4330,
+     "macro_frozen": 0.6939285220107138,
+     "macro_strict": 0.1323920466899919
+    },
+    {
+     "t": 0.25,
+     "yield": 6.325342465753425,
+     "micro_frozen": 0.6415809420682187,
+     "micro_strict": 0.1225410575708356,
+     "kept": 5541,
+     "macro_frozen": 0.663976675278045,
+     "macro_strict": 0.14702051499996707
+    },
+    {
+     "t": 0.125,
+     "yield": 9.383561643835616,
+     "micro_frozen": 0.5642335766423358,
+     "micro_strict": 0.13953771289537714,
+     "kept": 8220,
+     "macro_frozen": 0.5818591266336082,
+     "macro_strict": 0.16683934040718681
+    }
+   ],
+   "full_micro_frozen": 0.5642335766423358,
+   "full_micro_strict": 0.13953771289537714,
+   "at_baseline_yield": {
+    "micro_frozen": 0.6765654478131875,
+    "micro_strict": 0.1151497258446367,
+    "macro_frozen": 0.6966744817268566,
+    "macro_strict": 0.12942112124746888
+   }
+  }
+ },
+ "robust_z": {
+  "baseline": {
+   "yield": 6.9849056603773585,
+   "curve": [
+    {
+     "t": 1.0,
+     "yield": 6.9849056603773585,
+     "micro_frozen": 0.41545110750945435,
+     "micro_strict": 0.413290113452188,
+     "kept": 1851,
+     "macro_frozen": 0.4502748307319772,
+     "macro_strict": 0.44878112004015336
+    }
+   ],
+   "micro_frozen": 0.41545110750945435,
+   "micro_strict": 0.413290113452188,
+   "macro_frozen": 0.4502748307319772,
+   "macro_strict": 0.44878112004015336
+  },
+  "table_cite|robust_z|none|Qwen2.5-3B-Instruct-lora-sft-v2-retrain": {
+   "yield_full": 7.388679245283019,
+   "curve": [
+    {
+     "t": 1.0,
+     "yield": 0.28176100628930817,
+     "micro_frozen": 0.6741071428571429,
+     "micro_strict": 0.6741071428571429,
+     "kept": 224,
+     "macro_frozen": 0.6734402527185469,
+     "macro_strict": 0.6734402527185469
+    },
+    {
+     "t": 0.875,
+     "yield": 0.8603773584905662,
+     "micro_frozen": 0.6374269005847953,
+     "micro_strict": 0.6374269005847953,
+     "kept": 684,
+     "macro_frozen": 0.6439601926256321,
+     "macro_strict": 0.6439601926256321
+    },
+    {
+     "t": 0.75,
+     "yield": 1.6062893081761007,
+     "micro_frozen": 0.6217697729052467,
+     "micro_strict": 0.6209866875489428,
+     "kept": 1277,
+     "macro_frozen": 0.6296109062249752,
+     "macro_strict": 0.6291214299645739
+    },
+    {
+     "t": 0.625,
+     "yield": 2.40125786163522,
+     "micro_frozen": 0.5851231011000524,
+     "micro_strict": 0.5825039287585123,
+     "kept": 1909,
+     "macro_frozen": 0.5873526128921568,
+     "macro_strict": 0.5854853372127827
+    },
+    {
+     "t": 0.5,
+     "yield": 3.1949685534591197,
+     "micro_frozen": 0.5559055118110237,
+     "micro_strict": 0.5523622047244094,
+     "kept": 2540,
+     "macro_frozen": 0.5578616352201258,
+     "macro_strict": 0.5549056603773584
+    },
+    {
+     "t": 0.375,
+     "yield": 4.054088050314466,
+     "micro_frozen": 0.5190816009928638,
+     "micro_strict": 0.5110145826869377,
+     "kept": 3223,
+     "macro_frozen": 0.5345163222521713,
+     "macro_strict": 0.5279005690326445
+    },
+    {
+     "t": 0.25,
+     "yield": 5.176100628930818,
+     "micro_frozen": 0.4789793438639125,
+     "micro_strict": 0.467314702308627,
+     "kept": 4115,
+     "macro_frozen": 0.49431117100928423,
+     "macro_strict": 0.4849086552860138
+    },
+    {
+     "t": 0.125,
+     "yield": 7.388679245283019,
+     "micro_frozen": 0.41062308478038817,
+     "micro_strict": 0.3971739870616275,
+     "kept": 5874,
+     "macro_frozen": 0.4304032651896137,
+     "macro_strict": 0.4194066407551424
+    }
+   ],
+   "full_micro_frozen": 0.41062308478038817,
+   "full_micro_strict": 0.3971739870616275,
+   "at_baseline_yield": {
+    "micro_frozen": 0.41986707859464134,
+    "micro_strict": 0.4066592975008413,
+    "macro_frozen": 0.4390456966801529,
+    "macro_strict": 0.4282646476920731
+   }
+  },
+  "table_cite+abstain|robust_z|none|Qwen2.5-3B-Instruct-lora-sft-v2-retrain": {
+   "yield_full": 6.984905660377358,
+   "curve": [
+    {
+     "t": 1.0,
+     "yield": 0.2176100628930818,
+     "micro_frozen": 0.6705202312138728,
+     "micro_strict": 0.6705202312138728,
+     "kept": 173,
+     "macro_frozen": 0.6861156499636892,
+     "macro_strict": 0.6861156499636892
+    },
+    {
+     "t": 0.875,
+     "yield": 0.6553459119496855,
+     "micro_frozen": 0.6180422264875239,
+     "micro_strict": 0.6180422264875239,
+     "kept": 521,
+     "macro_frozen": 0.6428771073087017,
+     "macro_strict": 0.6428771073087017
+    },
+    {
+     "t": 0.75,
+     "yield": 1.3157232704402515,
+     "micro_frozen": 0.621414913957935,
+     "micro_strict": 0.6204588910133844,
+     "kept": 1046,
+     "macro_frozen": 0.6304198055842792,
+     "macro_strict": 0.6300210815013446
+    },
+    {
+     "t": 0.625,
+     "yield": 2.064150943396226,
+     "micro_frozen": 0.5880560633759903,
+     "micro_strict": 0.5862279098110909,
+     "kept": 1641,
+     "macro_frozen": 0.5932092312193694,
+     "macro_strict": 0.591873209713993
+    },
+    {
+     "t": 0.5,
+     "yield": 2.9534591194968556,
+     "micro_frozen": 0.5540885860306644,
+     "micro_strict": 0.5519591141396933,
+     "kept": 2348,
+     "macro_frozen": 0.5642705682782019,
+     "macro_strict": 0.5627014418999152
+    },
+    {
+     "t": 0.375,
+     "yield": 3.79874213836478,
+     "micro_frozen": 0.5221854304635761,
+     "micro_strict": 0.5185430463576159,
+     "kept": 3020,
+     "macro_frozen": 0.5278172262427988,
+     "macro_strict": 0.5250910137360518
+    },
+    {
+     "t": 0.25,
+     "yield": 4.820125786163522,
+     "micro_frozen": 0.48616910229645094,
+     "micro_strict": 0.4809498956158664,
+     "kept": 3832,
+     "macro_frozen": 0.4918444874773491,
+     "macro_strict": 0.48775335149942073
+    },
+    {
+     "t": 0.125,
+     "yield": 6.984905660377358,
+     "micro_frozen": 0.42787682333873583,
+     "micro_strict": 0.41311003061408247,
+     "kept": 5553,
+     "macro_frozen": 0.44033567757821507,
+     "macro_strict": 0.42887505399495
+    }
+   ],
+   "full_micro_frozen": 0.42787682333873583,
+   "full_micro_strict": 0.41311003061408247,
+   "at_baseline_yield": {
+    "micro_frozen": 0.42787682333873583,
+    "micro_strict": 0.41311003061408247,
+    "macro_frozen": 0.44033567757821507,
+    "macro_strict": 0.42887505399495
+   }
+  },
+  "table_cite|robust_z|none|Qwen2.5-3B-Instruct": {
+   "yield_full": 10.09811320754717,
+   "curve": [
+    {
+     "t": 1.0,
+     "yield": 0.5446540880503145,
+     "micro_frozen": 0.5635103926096998,
+     "micro_strict": 0.3856812933025404,
+     "kept": 433,
+     "macro_frozen": 0.5572264793529161,
+     "macro_strict": 0.3792768959435626
+    },
+    {
+     "t": 0.875,
+     "yield": 0.889308176100629,
+     "micro_frozen": 0.5275813295615276,
+     "micro_strict": 0.3465346534653465,
+     "kept": 707,
+     "macro_frozen": 0.5261334259610121,
+     "macro_strict": 0.34792740305671344
+    },
+    {
+     "t": 0.75,
+     "yield": 1.2427672955974842,
+     "micro_frozen": 0.4726720647773279,
+     "micro_strict": 0.32186234817813764,
+     "kept": 988,
+     "macro_frozen": 0.4988020420140437,
+     "macro_strict": 0.34687171356772223
+    },
+    {
+     "t": 0.625,
+     "yield": 1.7081761006289309,
+     "micro_frozen": 0.4219440353460972,
+     "micro_strict": 0.2820324005891016,
+     "kept": 1358,
+     "macro_frozen": 0.4550162165553262,
+     "macro_strict": 0.30777097888529004
+    },
+    {
+     "t": 0.5,
+     "yield": 2.368553459119497,
+     "micro_frozen": 0.36962294211364843,
+     "micro_strict": 0.2458842272968667,
+     "kept": 1883,
+     "macro_frozen": 0.38982756396969237,
+     "macro_strict": 0.25811665145050483
+    },
+    {
+     "t": 0.375,
+     "yield": 3.342138364779874,
+     "micro_frozen": 0.32969514490026347,
+     "micro_strict": 0.2160331200602183,
+     "kept": 2657,
+     "macro_frozen": 0.3365408805031446,
+     "macro_strict": 0.21830188679245285
+    },
+    {
+     "t": 0.25,
+     "yield": 5.184905660377358,
+     "micro_frozen": 0.2979136341581756,
+     "micro_strict": 0.18801552644347405,
+     "kept": 4122,
+     "macro_frozen": 0.2976944194868723,
+     "macro_strict": 0.18512229210342415
+    },
+    {
+     "t": 0.125,
+     "yield": 10.09811320754717,
+     "micro_frozen": 0.27067762830094666,
+     "micro_strict": 0.14860488290981563,
+     "kept": 8028,
+     "macro_frozen": 0.270140204177093,
+     "macro_strict": 0.15136638366879618
+    }
+   ],
+   "full_micro_frozen": 0.27067762830094666,
+   "full_micro_strict": 0.14860488290981563,
+   "at_baseline_yield": {
+    "micro_frozen": 0.28348814648286597,
+    "micro_strict": 0.16714177000682987,
+    "macro_frozen": 0.2831003929090527,
+    "macro_strict": 0.16724355306785582
+   }
+  },
+  "table_cite+abstain|robust_z|none|Qwen2.5-3B-Instruct": {
+   "yield_full": 8.361006289308177,
+   "curve": [
+    {
+     "t": 1.0,
+     "yield": 0.6779874213836478,
+     "micro_frozen": 0.5732838589981447,
+     "micro_strict": 0.4749536178107607,
+     "kept": 539,
+     "macro_frozen": 0.5663271485506534,
+     "macro_strict": 0.46187034474315336
+    },
+    {
+     "t": 0.875,
+     "yield": 1.0440251572327044,
+     "micro_frozen": 0.563855421686747,
+     "micro_strict": 0.4566265060240964,
+     "kept": 830,
+     "macro_frozen": 0.5623603055109905,
+     "macro_strict": 0.4514094916834643
+    },
+    {
+     "t": 0.75,
+     "yield": 1.3232704402515723,
+     "micro_frozen": 0.5285171102661597,
+     "micro_strict": 0.43155893536121676,
+     "kept": 1052,
+     "macro_frozen": 0.5335884353741497,
+     "macro_strict": 0.4332671957671958
+    },
+    {
+     "t": 0.625,
+     "yield": 1.6465408805031447,
+     "micro_frozen": 0.4965622612681436,
+     "micro_strict": 0.39877769289533993,
+     "kept": 1309,
+     "macro_frozen": 0.5052736257660371,
+     "macro_strict": 0.4059863413537954
+    },
+    {
+     "t": 0.5,
+     "yield": 2.016352201257862,
+     "micro_frozen": 0.4759825327510917,
+     "micro_strict": 0.3767935121646912,
+     "kept": 1603,
+     "macro_frozen": 0.4868935456721715,
+     "macro_strict": 0.3872297051686364
+    },
+    {
+     "t": 0.375,
+     "yield": 2.671698113207547,
+     "micro_frozen": 0.4515065913370998,
+     "micro_strict": 0.3427495291902072,
+     "kept": 2124,
+     "macro_frozen": 0.47259958071278824,
+     "macro_strict": 0.36769392033542975
+    },
+    {
+     "t": 0.25,
+     "yield": 3.994968553459119,
+     "micro_frozen": 0.41183879093198994,
+     "micro_strict": 0.29282115869017633,
+     "kept": 3176,
+     "macro_frozen": 0.42559748427672955,
+     "macro_strict": 0.3074513327343516
+    },
+    {
+     "t": 0.125,
+     "yield": 8.361006289308177,
+     "micro_frozen": 0.334135700315932,
+     "micro_strict": 0.2032495862795246,
+     "kept": 6647,
+     "macro_frozen": 0.33705087509194054,
+     "macro_strict": 0.21276076761648344
+    }
+   ],
+   "full_micro_frozen": 0.334135700315932,
+   "full_micro_strict": 0.2032495862795246,
+   "at_baseline_yield": {
+    "micro_frozen": 0.34814298068900795,
+    "micro_strict": 0.2193963587986861,
+    "macro_frozen": 0.35301288086420785,
+    "macro_strict": 0.22983032410098303
+   }
+  },
+  "table_cite|robust_z|none|Qwen2.5-7B-Instruct-lora-sft-v2-retrain": {
+   "yield_full": 6.106918238993711,
+   "curve": [
+    {
+     "t": 1.0,
+     "yield": 0.7761006289308175,
+     "micro_frozen": 0.839546191247974,
+     "micro_strict": 0.839546191247974,
+     "kept": 617,
+     "macro_frozen": 0.8307010703475349,
+     "macro_strict": 0.8307010703475349
+    },
+    {
+     "t": 0.875,
+     "yield": 1.4603773584905662,
+     "micro_frozen": 0.7993109388458226,
+     "micro_strict": 0.7993109388458226,
+     "kept": 1161,
+     "macro_frozen": 0.787735783058816,
+     "macro_strict": 0.787735783058816
+    },
+    {
+     "t": 0.75,
+     "yield": 1.9672955974842765,
+     "micro_frozen": 0.7557544757033248,
+     "micro_strict": 0.7557544757033248,
+     "kept": 1564,
+     "macro_frozen": 0.7507658875904841,
+     "macro_strict": 0.7507658875904841
+    },
+    {
+     "t": 0.625,
+     "yield": 2.477987421383648,
+     "micro_frozen": 0.7096446700507614,
+     "micro_strict": 0.7065989847715736,
+     "kept": 1970,
+     "macro_frozen": 0.7049751216598187,
+     "macro_strict": 0.7029092723722936
+    },
+    {
+     "t": 0.5,
+     "yield": 3.0125786163522013,
+     "micro_frozen": 0.6534446764091858,
+     "micro_strict": 0.6450939457202505,
+     "kept": 2395,
+     "macro_frozen": 0.6615680538188946,
+     "macro_strict": 0.6556873729542235
+    },
+    {
+     "t": 0.375,
+     "yield": 3.5698113207547166,
+     "micro_frozen": 0.6050035236081748,
+     "micro_strict": 0.595137420718816,
+     "kept": 2838,
+     "macro_frozen": 0.6240423081519167,
+     "macro_strict": 0.6164352578395612
+    },
+    {
+     "t": 0.25,
+     "yield": 4.3698113207547165,
+     "micro_frozen": 0.5486470926885435,
+     "micro_strict": 0.5382843983880253,
+     "kept": 3474,
+     "macro_frozen": 0.5736305673805674,
+     "macro_strict": 0.5657215634001348
+    },
+    {
+     "t": 0.125,
+     "yield": 6.106918238993711,
+     "micro_frozen": 0.46323377960865086,
+     "micro_strict": 0.45046343975283215,
+     "kept": 4855,
+     "macro_frozen": 0.5003265988108078,
+     "macro_strict": 0.48898465713010114
+    }
+   ],
+   "full_micro_frozen": 0.46323377960865086,
+   "full_micro_strict": 0.45046343975283215,
+   "at_baseline_yield": {
+    "micro_frozen": null,
+    "micro_strict": null,
+    "macro_frozen": null,
+    "macro_strict": null
+   }
+  },
+  "table_cite+abstain|robust_z|none|Qwen2.5-7B-Instruct-lora-sft-v2-retrain": {
+   "yield_full": 5.761006289308177,
+   "curve": [
+    {
+     "t": 1.0,
+     "yield": 0.5207547169811321,
+     "micro_frozen": 0.8768115942028986,
+     "micro_strict": 0.8768115942028986,
+     "kept": 414,
+     "macro_frozen": 0.8690560576525489,
+     "macro_strict": 0.8690560576525489
+    },
+    {
+     "t": 0.875,
+     "yield": 1.168553459119497,
+     "micro_frozen": 0.8202368137782562,
+     "micro_strict": 0.8202368137782562,
+     "kept": 929,
+     "macro_frozen": 0.8116277509393451,
+     "macro_strict": 0.8116277509393451
+    },
+    {
+     "t": 0.75,
+     "yield": 1.6503144654088053,
+     "micro_frozen": 0.7995426829268293,
+     "micro_strict": 0.7995426829268293,
+     "kept": 1312,
+     "macro_frozen": 0.8030146425495263,
+     "macro_strict": 0.8030146425495263
+    },
+    {
+     "t": 0.625,
+     "yield": 2.09937106918239,
+     "micro_frozen": 0.762133013780707,
+     "micro_strict": 0.762133013780707,
+     "kept": 1669,
+     "macro_frozen": 0.7700545548212312,
+     "macro_strict": 0.7700545548212312
+    },
+    {
+     "t": 0.5,
+     "yield": 2.59748427672956,
+     "micro_frozen": 0.7171912832929782,
+     "micro_strict": 0.7142857142857143,
+     "kept": 2065,
+     "macro_frozen": 0.7326446942009288,
+     "macro_strict": 0.7300369542281349
+    },
+    {
+     "t": 0.375,
+     "yield": 3.2100628930817607,
+     "micro_frozen": 0.6575235109717869,
+     "micro_strict": 0.6520376175548589,
+     "kept": 2552,
+     "macro_frozen": 0.6807355488862425,
+     "macro_strict": 0.67671399511916
+    },
+    {
+     "t": 0.25,
+     "yield": 4.084276729559748,
+     "micro_frozen": 0.5700646750846936,
+     "micro_strict": 0.5635971666153372,
+     "kept": 3247,
+     "macro_frozen": 0.5991904101708023,
+     "macro_strict": 0.5949736864442747
+    },
+    {
+     "t": 0.125,
+     "yield": 5.761006289308177,
+     "micro_frozen": 0.47925764192139736,
+     "micro_strict": 0.4652838427947598,
+     "kept": 4580,
+     "macro_frozen": 0.5113726452849249,
+     "macro_strict": 0.5014607445175424
+    }
+   ],
+   "full_micro_frozen": 0.47925764192139736,
+   "full_micro_strict": 0.4652838427947598,
+   "at_baseline_yield": {
+    "micro_frozen": null,
+    "micro_strict": null,
+    "macro_frozen": null,
+    "macro_strict": null
+   }
+  },
+  "table_cite|robust_z|none|Qwen2.5-7B-Instruct": {
+   "yield_full": 11.927044025157231,
+   "curve": [
+    {
+     "t": 1.0,
+     "yield": 0.47295597484276736,
+     "micro_frozen": 0.6170212765957447,
+     "micro_strict": 0.09042553191489362,
+     "kept": 376,
+     "macro_frozen": 0.6269700551615446,
+     "macro_strict": 0.083595436324391
+    },
+    {
+     "t": 0.875,
+     "yield": 0.9371069182389937,
+     "micro_frozen": 0.6161073825503356,
+     "micro_strict": 0.06711409395973154,
+     "kept": 745,
+     "macro_frozen": 0.6265439522856552,
+     "macro_strict": 0.06269782011484994
+    },
+    {
+     "t": 0.75,
+     "yield": 1.5132075471698112,
+     "micro_frozen": 0.5785536159600998,
+     "micro_strict": 0.05486284289276808,
+     "kept": 1203,
+     "macro_frozen": 0.59591999626587,
+     "macro_strict": 0.04870145631067962
+    },
+    {
+     "t": 0.625,
+     "yield": 2.238993710691824,
+     "micro_frozen": 0.5668539325842696,
+     "micro_strict": 0.0550561797752809,
+     "kept": 1780,
+     "macro_frozen": 0.5829901805786503,
+     "macro_strict": 0.05325854998927415
+    },
+    {
+     "t": 0.5,
+     "yield": 3.115723270440251,
+     "micro_frozen": 0.5324989907145741,
+     "micro_strict": 0.051675413807024624,
+     "kept": 2477,
+     "macro_frozen": 0.5558816155838336,
+     "macro_strict": 0.05401488721775342
+    },
+    {
+     "t": 0.375,
+     "yield": 4.407547169811321,
+     "micro_frozen": 0.4922945205479452,
+     "micro_strict": 0.045662100456621,
+     "kept": 3504,
+     "macro_frozen": 0.5034541279824299,
+     "macro_strict": 0.05356593790556055
+    },
+    {
+     "t": 0.25,
+     "yield": 6.60377358490566,
+     "micro_frozen": 0.43942857142857145,
+     "micro_strict": 0.043238095238095235,
+     "kept": 5250,
+     "macro_frozen": 0.43639201120333193,
+     "macro_strict": 0.05223498723498723
+    },
+    {
+     "t": 0.125,
+     "yield": 11.927044025157231,
+     "micro_frozen": 0.34908247205230963,
+     "micro_strict": 0.04313435983969627,
+     "kept": 9482,
+     "macro_frozen": 0.35113779394080713,
+     "macro_strict": 0.04826362248822546
+    }
+   ],
+   "full_micro_frozen": 0.34908247205230963,
+   "full_micro_strict": 0.04313435983969627,
+   "at_baseline_yield": {
+    "micro_frozen": 0.42838324249192433,
+    "micro_strict": 0.04322541299054276,
+    "macro_frozen": 0.42596919406565725,
+    "macro_strict": 0.051749465112192486
+   }
+  },
+  "table_cite+abstain|robust_z|none|Qwen2.5-7B-Instruct": {
+   "yield_full": 10.110691823899371,
+   "curve": [
+    {
+     "t": 1.0,
+     "yield": 0.8138364779874214,
+     "micro_frozen": 0.5919629057187017,
+     "micro_strict": 0.1267387944358578,
+     "kept": 647,
+     "macro_frozen": 0.5926970117570048,
+     "macro_strict": 0.11785207447330466
+    },
+    {
+     "t": 0.875,
+     "yield": 1.3685534591194968,
+     "micro_frozen": 0.5680147058823529,
+     "micro_strict": 0.09834558823529412,
+     "kept": 1088,
+     "macro_frozen": 0.5637632759732966,
+     "macro_strict": 0.0851552959960647
+    },
+    {
+     "t": 0.75,
+     "yield": 1.9886792452830189,
+     "micro_frozen": 0.5502846299810247,
+     "micro_strict": 0.08222643896268185,
+     "kept": 1581,
+     "macro_frozen": 0.5498701194775324,
+     "macro_strict": 0.08005517514360111
+    },
+    {
+     "t": 0.625,
+     "yield": 2.7056603773584906,
+     "micro_frozen": 0.5411436541143654,
+     "micro_strict": 0.07624360762436076,
+     "kept": 2151,
+     "macro_frozen": 0.5455203227124183,
+     "macro_strict": 0.07860557283810961
+    },
+    {
+     "t": 0.5,
+     "yield": 3.4855345911949684,
+     "micro_frozen": 0.5247203175748827,
+     "micro_strict": 0.07398051245037893,
+     "kept": 2771,
+     "macro_frozen": 0.5269039451114922,
+     "macro_strict": 0.08062436471634586
+    },
+    {
+     "t": 0.375,
+     "yield": 4.548427672955975,
+     "micro_frozen": 0.5088495575221239,
+     "micro_strict": 0.07328539823008849,
+     "kept": 3616,
+     "macro_frozen": 0.5065653710661572,
+     "macro_strict": 0.08151339692220194
+    },
+    {
+     "t": 0.25,
+     "yield": 6.205031446540882,
+     "micro_frozen": 0.48874923981350094,
+     "micro_strict": 0.07013987431583216,
+     "kept": 4933,
+     "macro_frozen": 0.4849372430504506,
+     "macro_strict": 0.08207969179667292
+    },
+    {
+     "t": 0.125,
+     "yield": 10.110691823899371,
+     "micro_frozen": 0.41689474993779546,
+     "micro_strict": 0.07178402587708385,
+     "kept": 8038,
+     "macro_frozen": 0.42145776336952806,
+     "macro_strict": 0.08622313970815636
+    }
+   ],
+   "full_micro_frozen": 0.41689474993779546,
+   "full_micro_strict": 0.07178402587708385,
+   "at_baseline_yield": {
+    "micro_frozen": 0.4679807784044429,
+    "micro_strict": 0.07061509163780556,
+    "macro_frozen": 0.4665894525880751,
+    "macro_strict": 0.08327729320194267
+   }
+  }
+ },
+ "lstm_telemanom": {
+  "baseline": {
+   "yield": 5.023809523809524,
+   "curve": [
+    {
+     "t": 1.0,
+     "yield": 5.023809523809524,
+     "micro_frozen": 0.08733920108327692,
+     "micro_strict": 0.08598510494245092,
+     "kept": 1477,
+     "macro_frozen": 0.08814531168983224,
+     "macro_strict": 0.08472065415558566
+    }
+   ],
+   "micro_frozen": 0.08733920108327692,
+   "micro_strict": 0.08598510494245092,
+   "macro_frozen": 0.08814531168983224,
+   "macro_strict": 0.08472065415558566
+  },
+  "table_cite|lstm_telemanom|none|Qwen2.5-3B-Instruct-lora-sft-v2-retrain": {
+   "yield_full": 6.208616780045351,
+   "curve": [
+    {
+     "t": 1.0,
+     "yield": 0.3866213151927438,
+     "micro_frozen": 0.12023460410557185,
+     "micro_strict": 0.12023460410557185,
+     "kept": 341,
+     "macro_frozen": 0.1487387436754525,
+     "macro_strict": 0.1487387436754525
+    },
+    {
+     "t": 0.875,
+     "yield": 1.0521541950113378,
+     "micro_frozen": 0.11099137931034483,
+     "micro_strict": 0.10668103448275862,
+     "kept": 928,
+     "macro_frozen": 0.12699593375830595,
+     "macro_strict": 0.12145178507659038
+    },
+    {
+     "t": 0.75,
+     "yield": 1.8129251700680271,
+     "micro_frozen": 0.09568480300187618,
+     "micro_strict": 0.09130706691682301,
+     "kept": 1599,
+     "macro_frozen": 0.10039081930769599,
+     "macro_strict": 0.09609794766461908
+    },
+    {
+     "t": 0.625,
+     "yield": 2.4750566893424035,
+     "micro_frozen": 0.08703618873110398,
+     "micro_strict": 0.08108108108108109,
+     "kept": 2183,
+     "macro_frozen": 0.08624997647488997,
+     "macro_strict": 0.08081211368408599
+    },
+    {
+     "t": 0.5,
+     "yield": 3.1054421768707487,
+     "micro_frozen": 0.08616283315078496,
+     "micro_strict": 0.07849580138736766,
+     "kept": 2739,
+     "macro_frozen": 0.09179894179894178,
+     "macro_strict": 0.08465608465608465
+    },
+    {
+     "t": 0.375,
+     "yield": 3.785714285714286,
+     "micro_frozen": 0.09104522312069482,
+     "micro_strict": 0.07966457023060797,
+     "kept": 3339,
+     "macro_frozen": 0.09201760069107008,
+     "macro_strict": 0.08109545405463772
+    },
+    {
+     "t": 0.25,
+     "yield": 4.624716553287983,
+     "micro_frozen": 0.09806325079676391,
+     "micro_strict": 0.07550870311350821,
+     "kept": 4079,
+     "macro_frozen": 0.09915595867976819,
+     "macro_strict": 0.07757711550228556
+    },
+    {
+     "t": 0.125,
+     "yield": 6.208616780045351,
+     "micro_frozen": 0.11413440467494522,
+     "micro_strict": 0.06720233747260775,
+     "kept": 5476,
+     "macro_frozen": 0.11348289843187802,
+     "macro_strict": 0.07119225571606523
+    }
+   ],
+   "full_micro_frozen": 0.11413440467494522,
+   "full_micro_strict": 0.06720233747260775,
+   "at_baseline_yield": {
+    "micro_frozen": 0.10306768525972167,
+    "micro_strict": 0.0729221643503093,
+    "macro_frozen": 0.10361725819737891,
+    "macro_strict": 0.07558891897342936
+   }
+  },
+  "table_cite+abstain|lstm_telemanom|none|Qwen2.5-3B-Instruct-lora-sft-v2-retrain": {
+   "yield_full": 6.095238095238095,
+   "curve": [
+    {
+     "t": 1.0,
+     "yield": 0.2732426303854875,
+     "micro_frozen": 0.07883817427385892,
+     "micro_strict": 0.07883817427385892,
+     "kept": 241,
+     "macro_frozen": 0.0883895483952013,
+     "macro_strict": 0.0883895483952013
+    },
+    {
+     "t": 0.875,
+     "yield": 0.8764172335600907,
+     "micro_frozen": 0.08279430789133248,
+     "micro_strict": 0.07503234152652005,
+     "kept": 773,
+     "macro_frozen": 0.09827965868788639,
+     "macro_strict": 0.09188143114118262
+    },
+    {
+     "t": 0.75,
+     "yield": 1.5589569160997734,
+     "micro_frozen": 0.08509090909090909,
+     "micro_strict": 0.08072727272727273,
+     "kept": 1375,
+     "macro_frozen": 0.1016167176796497,
+     "macro_strict": 0.09736730677793609
+    },
+    {
+     "t": 0.625,
+     "yield": 2.231292517006803,
+     "micro_frozen": 0.08739837398373984,
+     "micro_strict": 0.08434959349593496,
+     "kept": 1968,
+     "macro_frozen": 0.10119088473438577,
+     "macro_strict": 0.09758504270114338
+    },
+    {
+     "t": 0.5,
+     "yield": 2.9421768707482996,
+     "micro_frozen": 0.09132947976878612,
+     "micro_strict": 0.08670520231213873,
+     "kept": 2595,
+     "macro_frozen": 0.09839677884425484,
+     "macro_strict": 0.0933300787678898
+    },
+    {
+     "t": 0.375,
+     "yield": 3.651927437641723,
+     "micro_frozen": 0.09251785159888233,
+     "micro_strict": 0.0835144365104005,
+     "kept": 3221,
+     "macro_frozen": 0.0956108002548763,
+     "macro_strict": 0.08661531734423006
+    },
+    {
+     "t": 0.25,
+     "yield": 4.515873015873016,
+     "micro_frozen": 0.09615867436605574,
+     "micro_strict": 0.0773286467486819,
+     "kept": 3983,
+     "macro_frozen": 0.09406651549508692,
+     "macro_strict": 0.07673577367454917
+    },
+    {
+     "t": 0.125,
+     "yield": 6.095238095238095,
+     "micro_frozen": 0.11383928571428571,
+     "micro_strict": 0.06919642857142858,
+     "kept": 5376,
+     "macro_frozen": 0.11466081159958709,
+     "macro_strict": 0.07373237432761243
+    }
+   ],
+   "full_micro_frozen": 0.11383928571428571,
+   "full_micro_strict": 0.06919642857142858,
+   "at_baseline_yield": {
+    "micro_frozen": 0.10305760352201086,
+    "micro_strict": 0.07415547609407906,
+    "macro_frozen": 0.10210235696252198,
+    "macro_strict": 0.07556385496011893
+   }
+  },
+  "table_cite|lstm_telemanom|none|Qwen2.5-3B-Instruct": {
+   "yield_full": 9.773242630385488,
+   "curve": [
+    {
+     "t": 1.0,
+     "yield": 0.6247165532879819,
+     "micro_frozen": 0.07078039927404718,
+     "micro_strict": 0.06352087114337568,
+     "kept": 551,
+     "macro_frozen": 0.0693012072846327,
+     "macro_strict": 0.06190403110292613
+    },
+    {
+     "t": 0.875,
+     "yield": 0.9206349206349206,
+     "micro_frozen": 0.0874384236453202,
+     "micro_strict": 0.07266009852216748,
+     "kept": 812,
+     "macro_frozen": 0.08467273173972749,
+     "macro_strict": 0.06934498352457588
+    },
+    {
+     "t": 0.75,
+     "yield": 1.2312925170068025,
+     "micro_frozen": 0.0865561694290976,
+     "micro_strict": 0.06906077348066299,
+     "kept": 1086,
+     "macro_frozen": 0.08468734500079082,
+     "macro_strict": 0.06603446184274576
+    },
+    {
+     "t": 0.625,
+     "yield": 1.7222222222222223,
+     "micro_frozen": 0.08294930875576037,
+     "micro_strict": 0.059907834101382486,
+     "kept": 1519,
+     "macro_frozen": 0.08119487724750882,
+     "macro_strict": 0.05714908872803609
+    },
+    {
+     "t": 0.5,
+     "yield": 2.4342403628117917,
+     "micro_frozen": 0.0791802515137401,
+     "micro_strict": 0.05030274802049371,
+     "kept": 2147,
+     "macro_frozen": 0.0771061866664788,
+     "macro_strict": 0.04954260509771232
+    },
+    {
+     "t": 0.375,
+     "yield": 3.492063492063492,
+     "micro_frozen": 0.07954545454545454,
+     "micro_strict": 0.04090909090909091,
+     "kept": 3080,
+     "macro_frozen": 0.08134920634920635,
+     "macro_strict": 0.04223356009070295
+    },
+    {
+     "t": 0.25,
+     "yield": 5.270975056689342,
+     "micro_frozen": 0.0896967089696709,
+     "micro_strict": 0.03527640352764035,
+     "kept": 4649,
+     "macro_frozen": 0.09160997732426306,
+     "macro_strict": 0.03708742756361804
+    },
+    {
+     "t": 0.125,
+     "yield": 9.773242630385488,
+     "micro_frozen": 0.1111368909512761,
+     "micro_strict": 0.029002320185614848,
+     "kept": 8620,
+     "macro_frozen": 0.11153117165021927,
+     "macro_strict": 0.031048972758156435
+    }
+   ],
+   "full_micro_frozen": 0.1111368909512761,
+   "full_micro_strict": 0.029002320185614848,
+   "at_baseline_yield": {
+    "micro_frozen": 0.08871631139263192,
+    "micro_strict": 0.03582040260698748,
+    "macro_frozen": 0.09061900275283476,
+    "macro_strict": 0.0375844356820078
+   }
+  },
+  "table_cite+abstain|lstm_telemanom|none|Qwen2.5-3B-Instruct": {
+   "yield_full": 7.835600907029478,
+   "curve": [
+    {
+     "t": 1.0,
+     "yield": 0.7120181405895692,
+     "micro_frozen": 0.05573248407643312,
+     "micro_strict": 0.042993630573248405,
+     "kept": 628,
+     "macro_frozen": 0.053189982632544985,
+     "macro_strict": 0.04084138950169131
+    },
+    {
+     "t": 0.875,
+     "yield": 1.1020408163265305,
+     "micro_frozen": 0.060699588477366256,
+     "micro_strict": 0.046296296296296294,
+     "kept": 972,
+     "macro_frozen": 0.05747213953320823,
+     "macro_strict": 0.043785879663742255
+    },
+    {
+     "t": 0.75,
+     "yield": 1.4467120181405895,
+     "micro_frozen": 0.07053291536050156,
+     "micro_strict": 0.052507836990595615,
+     "kept": 1276,
+     "macro_frozen": 0.0702732747945514,
+     "macro_strict": 0.05127912867274569
+    },
+    {
+     "t": 0.625,
+     "yield": 1.7913832199546487,
+     "micro_frozen": 0.07025316455696203,
+     "micro_strict": 0.05379746835443038,
+     "kept": 1580,
+     "macro_frozen": 0.07331434231041647,
+     "macro_strict": 0.05446711938951935
+    },
+    {
+     "t": 0.5,
+     "yield": 2.2074829931972793,
+     "micro_frozen": 0.08063687724704674,
+     "micro_strict": 0.055983564458140726,
+     "kept": 1947,
+     "macro_frozen": 0.08218890514112358,
+     "macro_strict": 0.05699890877852848
+    },
+    {
+     "t": 0.375,
+     "yield": 2.839002267573696,
+     "micro_frozen": 0.09225239616613419,
+     "micro_strict": 0.051916932907348244,
+     "kept": 2504,
+     "macro_frozen": 0.09004157218442932,
+     "macro_strict": 0.04924414210128495
+    },
+    {
+     "t": 0.25,
+     "yield": 4.048752834467121,
+     "micro_frozen": 0.10809297115653878,
+     "micro_strict": 0.048725847101652196,
+     "kept": 3571,
+     "macro_frozen": 0.1028101716877227,
+     "macro_strict": 0.04512741604578339
+    },
+    {
+     "t": 0.125,
+     "yield": 7.835600907029478,
+     "micro_frozen": 0.116770366083056,
+     "micro_strict": 0.03501664013890898,
+     "kept": 6911,
+     "macro_frozen": 0.11528562455433204,
+     "macro_strict": 0.03468206963104923
+    }
+   ],
+   "full_micro_frozen": 0.116770366083056,
+   "full_micro_strict": 0.03501664013890898,
+   "at_baseline_yield": {
+    "micro_frozen": 0.1115777922827331,
+    "micro_strict": 0.0432202622513943,
+    "macro_frozen": 0.10782028383273382,
+    "macro_strict": 0.04093258981455486
+   }
+  },
+  "table_cite|lstm_telemanom|none|Qwen2.5-7B-Instruct-lora-sft-v2-retrain": {
+   "yield_full": 5.670068027210885,
+   "curve": [
+    {
+     "t": 1.0,
+     "yield": 0.9512471655328799,
+     "micro_frozen": 0.10369487485101311,
+     "micro_strict": 0.10369487485101311,
+     "kept": 839,
+     "macro_frozen": 0.10680164698416096,
+     "macro_strict": 0.10680164698416096
+    },
+    {
+     "t": 0.875,
+     "yield": 1.642857142857143,
+     "micro_frozen": 0.1069703243616287,
+     "micro_strict": 0.1069703243616287,
+     "kept": 1449,
+     "macro_frozen": 0.10916124997007348,
+     "macro_strict": 0.10916124997007348
+    },
+    {
+     "t": 0.75,
+     "yield": 2.2006802721088436,
+     "micro_frozen": 0.10664605873261206,
+     "micro_strict": 0.10613086038124678,
+     "kept": 1941,
+     "macro_frozen": 0.11176423157555232,
+     "macro_strict": 0.11150782131914205
+    },
+    {
+     "t": 0.625,
+     "yield": 2.6383219954648527,
+     "micro_frozen": 0.10227761065749892,
+     "micro_strict": 0.09969918349806618,
+     "kept": 2327,
+     "macro_frozen": 0.10761008238266802,
+     "macro_strict": 0.10416024464895007
+    },
+    {
+     "t": 0.5,
+     "yield": 3.0963718820861676,
+     "micro_frozen": 0.10618820944708898,
+     "micro_strict": 0.09703405346027097,
+     "kept": 2731,
+     "macro_frozen": 0.11091372433231646,
+     "macro_strict": 0.10167520214376724
+    },
+    {
+     "t": 0.375,
+     "yield": 3.642857142857143,
+     "micro_frozen": 0.1098661686896981,
+     "micro_strict": 0.09056956115779645,
+     "kept": 3213,
+     "macro_frozen": 0.11590221641741287,
+     "macro_strict": 0.09864600860523766
+    },
+    {
+     "t": 0.25,
+     "yield": 4.329931972789116,
+     "micro_frozen": 0.11311861743912019,
+     "micro_strict": 0.08562450903377848,
+     "kept": 3819,
+     "macro_frozen": 0.1249306474132863,
+     "macro_strict": 0.09966196355085244
+    },
+    {
+     "t": 0.125,
+     "yield": 5.670068027210885,
+     "micro_frozen": 0.1219756048790242,
+     "micro_strict": 0.07478504299140172,
+     "kept": 5001,
+     "macro_frozen": 0.13039388065161261,
+     "macro_strict": 0.08722203722203721
+    }
+   ],
+   "full_micro_frozen": 0.1219756048790242,
+   "full_micro_strict": 0.07478504299140172,
+   "at_baseline_yield": {
+    "micro_frozen": 0.11829438874931693,
+    "micro_strict": 0.07929023366750411,
+    "macro_frozen": 0.12812320538491068,
+    "macro_strict": 0.09239242475670678
+   }
+  },
+  "table_cite+abstain|lstm_telemanom|none|Qwen2.5-7B-Instruct-lora-sft-v2-retrain": {
+   "yield_full": 5.327664399092971,
+   "curve": [
+    {
+     "t": 1.0,
+     "yield": 0.6734693877551021,
+     "micro_frozen": 0.12457912457912458,
+     "micro_strict": 0.12457912457912458,
+     "kept": 594,
+     "macro_frozen": 0.12827817254550497,
+     "macro_strict": 0.12827817254550497
+    },
+    {
+     "t": 0.875,
+     "yield": 1.3979591836734695,
+     "micro_frozen": 0.1151662611516626,
+     "micro_strict": 0.11435523114355231,
+     "kept": 1233,
+     "macro_frozen": 0.11534149697452316,
+     "macro_strict": 0.11379828709797994
+    },
+    {
+     "t": 0.75,
+     "yield": 1.9149659863945576,
+     "micro_frozen": 0.11130846654825341,
+     "micro_strict": 0.10953226761397276,
+     "kept": 1689,
+     "macro_frozen": 0.11202377791372009,
+     "macro_strict": 0.10811668852210964
+    },
+    {
+     "t": 0.625,
+     "yield": 2.3548752834467117,
+     "micro_frozen": 0.10832932113625421,
+     "micro_strict": 0.10688493018777083,
+     "kept": 2077,
+     "macro_frozen": 0.11225290939967243,
+     "macro_strict": 0.10853988974762824
+    },
+    {
+     "t": 0.5,
+     "yield": 2.801587301587302,
+     "micro_frozen": 0.10238769728854714,
+     "micro_strict": 0.09834075273168758,
+     "kept": 2471,
+     "macro_frozen": 0.10809856953884578,
+     "macro_strict": 0.10312488829063936
+    },
+    {
+     "t": 0.375,
+     "yield": 3.315192743764172,
+     "micro_frozen": 0.10533515731874145,
+     "micro_strict": 0.09199726402188782,
+     "kept": 2924,
+     "macro_frozen": 0.10914828878146625,
+     "macro_strict": 0.09750752589417826
+    },
+    {
+     "t": 0.25,
+     "yield": 4.017006802721089,
+     "micro_frozen": 0.10866497318656505,
+     "micro_strict": 0.08834321196725939,
+     "kept": 3543,
+     "macro_frozen": 0.12150275924553167,
+     "macro_strict": 0.10271737638305466
+    },
+    {
+     "t": 0.125,
+     "yield": 5.327664399092971,
+     "micro_frozen": 0.11364120025537348,
+     "micro_strict": 0.07597361140668227,
+     "kept": 4699,
+     "macro_frozen": 0.12391866618571273,
+     "macro_strict": 0.08906482975879026
+    }
+   ],
+   "full_micro_frozen": 0.11364120025537348,
+   "full_micro_strict": 0.07597361140668227,
+   "at_baseline_yield": {
+    "micro_frozen": 0.11271874236173421,
+    "micro_strict": 0.07826660075795024,
+    "macro_frozen": 0.12347082238830306,
+    "macro_strict": 0.09159564260709675
+   }
+  },
+  "table_cite|lstm_telemanom|none|Qwen2.5-7B-Instruct": {
+   "yield_full": 10.312925170068027,
+   "curve": [
+    {
+     "t": 1.0,
+     "yield": 0.7403628117913833,
+     "micro_frozen": 0.11638591117917305,
+     "micro_strict": 0.009188361408882083,
+     "kept": 653,
+     "macro_frozen": 0.11995433774444536,
+     "macro_strict": 0.005847384129054463
+    },
+    {
+     "t": 0.875,
+     "yield": 1.3673469387755102,
+     "micro_frozen": 0.0978441127694859,
+     "micro_strict": 0.014096185737976783,
+     "kept": 1206,
+     "macro_frozen": 0.0998292975416263,
+     "macro_strict": 0.012062251126178066
+    },
+    {
+     "t": 0.75,
+     "yield": 2.0045351473922906,
+     "micro_frozen": 0.09106334841628959,
+     "micro_strict": 0.012443438914027148,
+     "kept": 1768,
+     "macro_frozen": 0.09073000396203622,
+     "macro_strict": 0.012428876115322895
+    },
+    {
+     "t": 0.625,
+     "yield": 2.653061224489796,
+     "micro_frozen": 0.09316239316239316,
+     "micro_strict": 0.011965811965811967,
+     "kept": 2340,
+     "macro_frozen": 0.09056874070661598,
+     "macro_strict": 0.010920315670883118
+    },
+    {
+     "t": 0.5,
+     "yield": 3.447845804988662,
+     "micro_frozen": 0.08780006576783952,
+     "micro_strict": 0.012495889510029596,
+     "kept": 3041,
+     "macro_frozen": 0.08491677455423363,
+     "macro_strict": 0.01227727344255867
+    },
+    {
+     "t": 0.375,
+     "yield": 4.536281179138322,
+     "micro_frozen": 0.0852286928267933,
+     "micro_strict": 0.011997000749812546,
+     "kept": 4001,
+     "macro_frozen": 0.08445092322643344,
+     "macro_strict": 0.01447467876039305
+    },
+    {
+     "t": 0.25,
+     "yield": 6.108843537414966,
+     "micro_frozen": 0.09131403118040089,
+     "micro_strict": 0.012620638455827766,
+     "kept": 5388,
+     "macro_frozen": 0.09192050076403818,
+     "macro_strict": 0.016518194579419068
+    },
+    {
+     "t": 0.125,
+     "yield": 10.312925170068027,
+     "micro_frozen": 0.09168865435356201,
+     "micro_strict": 0.010773966578715918,
+     "kept": 9096,
+     "macro_frozen": 0.09424942036236554,
+     "macro_strict": 0.015436358803705743
+    }
+   ],
+   "full_micro_frozen": 0.09168865435356201,
+   "full_micro_strict": 0.010773966578715918,
+   "at_baseline_yield": {
+    "micro_frozen": 0.08752274115139175,
+    "micro_strict": 0.012232099433157327,
+    "macro_frozen": 0.08726680146358058,
+    "macro_strict": 0.01524504250494111
+   }
+  },
+  "table_cite+abstain|lstm_telemanom|none|Qwen2.5-7B-Instruct": {
+   "yield_full": 7.978458049886622,
+   "curve": [
+    {
+     "t": 1.0,
+     "yield": 1.6156462585034015,
+     "micro_frozen": 0.10245614035087719,
+     "micro_strict": 0.01263157894736842,
+     "kept": 1425,
+     "macro_frozen": 0.10691332667455011,
+     "macro_strict": 0.011095991778875108
+    },
+    {
+     "t": 0.875,
+     "yield": 2.3877551020408165,
+     "micro_frozen": 0.09401709401709402,
+     "micro_strict": 0.016619183285849954,
+     "kept": 2106,
+     "macro_frozen": 0.09656559867868923,
+     "macro_strict": 0.013951057705962744
+    },
+    {
+     "t": 0.75,
+     "yield": 2.9342403628117917,
+     "micro_frozen": 0.09389489953632148,
+     "micro_strict": 0.01738794435857805,
+     "kept": 2588,
+     "macro_frozen": 0.0980963509098328,
+     "macro_strict": 0.015492571380591902
+    },
+    {
+     "t": 0.625,
+     "yield": 3.46485260770975,
+     "micro_frozen": 0.09456806282722513,
+     "micro_strict": 0.016034031413612565,
+     "kept": 3056,
+     "macro_frozen": 0.0964022582867049,
+     "macro_strict": 0.01579375398244243
+    },
+    {
+     "t": 0.5,
+     "yield": 3.945578231292517,
+     "micro_frozen": 0.09195402298850575,
+     "micro_strict": 0.015804597701149427,
+     "kept": 3480,
+     "macro_frozen": 0.09437965662455457,
+     "macro_strict": 0.016874527588813304
+    },
+    {
+     "t": 0.375,
+     "yield": 4.53968253968254,
+     "micro_frozen": 0.0924075924075924,
+     "micro_strict": 0.014985014985014986,
+     "kept": 4004,
+     "macro_frozen": 0.09509502213583847,
+     "macro_strict": 0.01721466364323507
+    },
+    {
+     "t": 0.25,
+     "yield": 5.386621315192744,
+     "micro_frozen": 0.09640075773521364,
+     "micro_strict": 0.014733740265207325,
+     "kept": 4751,
+     "macro_frozen": 0.09914561062520245,
+     "macro_strict": 0.01871018248569269
+    },
+    {
+     "t": 0.125,
+     "yield": 7.978458049886622,
+     "micro_frozen": 0.10331107005826347,
+     "micro_strict": 0.014779025152763962,
+     "kept": 7037,
+     "macro_frozen": 0.10725788132250717,
+     "macro_strict": 0.019257402335633625
+    }
+   ],
+   "full_micro_frozen": 0.10331107005826347,
+   "full_micro_strict": 0.014779025152763962,
+   "at_baseline_yield": {
+    "micro_frozen": 0.09485500869044523,
+    "micro_strict": 0.014831008378658698,
+    "macro_frozen": 0.09757763315007141,
+    "macro_strict": 0.018131269109336413
+   }
+  }
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "args": {
+  "data": "code/runs/20261115_182258_lora/sft/sft_train.jsonl",
+  "val": "code/runs/20261115_182258_lora/sft/sft_val.jsonl",
+  "base": "code/models/Qwen2.5-3B-Instruct",
+  "out": "code/runs/20261115_182258_lora/lora_Qwen2.5-3B-Instruct",
+  "merged_out": "code/models/Qwen2.5-3B-Instruct-lora-sft",
+  "epochs": 2,
+  "lr": 0.0001,
+  "rank": 16,
+  "alpha": 32,
+  "dropout": 0.05,
+  "max_len": 6144,
+  "tokens_per_batch": 16384,
+  "grad_accum": 2,
+  "warmup": 0.03,
+  "seed": 0,
+  "max_steps": null,
+  "max_examples": null,
+  "device": "cuda",
+  "log_every": 10,
+  "tag": "lora_train Qwen2.5-3B-Instruct",
+  "no_merge": false
+ },
+ "device": "cuda",
+ "dtype": "torch.bfloat16",
+ "n_train_examples": 4989,
+ "n_val_examples": 262,
+ "n_truncated": 0,
+ "n_dropped": 0,
+ "tokens_per_epoch": 8253577,
+ "trainable_params": 29933568,
+ "total_params": 3115872256,
+ "steps": 535,
+ "total_steps_planned": 536,
+ "val_loss_history": [
+  {
+   "epoch": 0,
+   "step": 267,
+   "val_loss": NaN
+  },
+  {
+   "epoch": 1,
+   "step": 535,
+   "val_loss": NaN
+  }
+ ],
+ "train_wall_h": 0.4866348785161972,
+ "total_wall_h": 0.48847079071733684,
+ "merged": {
+  "path": "code/models/Qwen2.5-3B-Instruct-lora-sft",
+  "n_safetensors": 2
+ },
+ "data_sha256": "c9ea63aa568410131ad883695597a3859aa2a9cadfbc04f32893feae394ff0e3",
+ "start_utc": "2026-11-16T03:52:19.404522+00:00",
+ "end_utc": "2026-11-16T04:21:37.921009+00:00"
+}

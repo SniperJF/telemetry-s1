@@ -1,0 +1,194 @@
+{
+ "oracle": {
+  "n_events": 292,
+  "lora7_full_yield": 5.372146118721461,
+  "plain": {
+   "target_yield": 4.698630136986301,
+   "base": {
+    "micro_frozen": 0.7113702623906706,
+    "micro_strict": 0.706997084548105,
+    "macro_frozen": 0.7193533444506208,
+    "macro_strict": 0.7143598295349268
+   },
+   "lora7_at_target": {
+    "micro_frozen": 0.7631344766356778,
+    "micro_strict": 0.7431238515706238,
+    "macro_frozen": 0.7805429242391789,
+    "macro_strict": 0.7605030172559815
+   }
+  },
+  "filt_k4": {
+   "target_yield": 3.7636986301369864,
+   "base": {
+    "micro_frozen": 0.724294813466788,
+    "micro_strict": 0.724294813466788,
+    "macro_frozen": 0.7340148698884759,
+    "macro_strict": 0.7340148698884759
+   },
+   "lora7_at_target": {
+    "micro_frozen": 0.8211888971229703,
+    "micro_strict": 0.8022175736142511,
+    "macro_frozen": 0.8303375264452904,
+    "macro_strict": 0.8113501432561276
+   }
+  },
+  "lora7_minus_k4_at_k4_yield": {
+   "micro_frozen": {
+    "mean": 0.09689408365618224,
+    "lo": 0.07248619298103999,
+    "hi": 0.11994800217583211,
+    "n": 292,
+    "n_boot_defined": 2000
+   },
+   "micro_strict": {
+    "mean": 0.07792276014746302,
+    "lo": 0.05307700856106096,
+    "hi": 0.10088429249514352,
+    "n": 292,
+    "n_boot_defined": 2000
+   },
+   "macro_frozen": {
+    "mean": 0.09632265655681482,
+    "lo": 0.07199281724419512,
+    "hi": 0.11918756958254426,
+    "n": 292,
+    "n_boot_defined": 2000
+   },
+   "macro_strict": {
+    "mean": 0.07733527336765211,
+    "lo": 0.05273583913415298,
+    "hi": 0.10051868412951752,
+    "n": 292,
+    "n_boot_defined": 2000
+   }
+  }
+ },
+ "robust_z": {
+  "n_events": 265,
+  "lora7_full_yield": 5.761006289308177,
+  "plain": {
+   "target_yield": 6.9849056603773585,
+   "base": {
+    "micro_frozen": 0.41545110750945435,
+    "micro_strict": 0.413290113452188,
+    "macro_frozen": 0.4502748307319772,
+    "macro_strict": 0.44878112004015336
+   },
+   "lora7_at_target": {
+    "micro_frozen": null,
+    "micro_strict": null,
+    "macro_frozen": null,
+    "macro_strict": null
+   }
+  },
+  "filt_k4": {
+   "target_yield": 4.071698113207547,
+   "base": {
+    "micro_frozen": 0.47080630213160335,
+    "micro_strict": 0.47080630213160335,
+    "macro_frozen": 0.47865384615384615,
+    "macro_strict": 0.47865384615384615
+   },
+   "lora7_at_target": {
+    "micro_frozen": 0.5710567783030295,
+    "micro_strict": 0.5646004049401813,
+    "macro_frozen": 0.6001154304244869,
+    "macro_strict": 0.595900920639443
+   }
+  },
+  "lora7_minus_k4_at_k4_yield": {
+   "micro_frozen": {
+    "mean": 0.10025047617142613,
+    "lo": 0.07266147555236917,
+    "hi": 0.12850417680486412,
+    "n": 265,
+    "n_boot_defined": 2000
+   },
+   "micro_strict": {
+    "mean": 0.09379410280857792,
+    "lo": 0.06608212844493806,
+    "hi": 0.12169576715645304,
+    "n": 265,
+    "n_boot_defined": 2000
+   },
+   "macro_frozen": {
+    "mean": 0.12146158427064091,
+    "lo": 0.09316656259461839,
+    "hi": 0.14915274174633752,
+    "n": 265,
+    "n_boot_defined": 2000
+   },
+   "macro_strict": {
+    "mean": 0.11724707448559679,
+    "lo": 0.08891978859582385,
+    "hi": 0.1445261244981246,
+    "n": 265,
+    "n_boot_defined": 2000
+   }
+  }
+ },
+ "lstm_telemanom": {
+  "n_events": 294,
+  "lora7_full_yield": 5.327664399092971,
+  "plain": {
+   "target_yield": 5.023809523809524,
+   "base": {
+    "micro_frozen": 0.08733920108327692,
+    "micro_strict": 0.08598510494245092,
+    "macro_frozen": 0.08814531168983224,
+    "macro_strict": 0.08472065415558566
+   },
+   "lora7_at_target": {
+    "micro_frozen": 0.11271874236173421,
+    "micro_strict": 0.07826660075795024,
+    "macro_frozen": 0.12347082238830306,
+    "macro_strict": 0.09159564260709675
+   }
+  },
+  "filt_k4": {
+   "target_yield": 3.687074829931973,
+   "base": {
+    "micro_frozen": 0.0940959409594096,
+    "micro_strict": 0.09317343173431734,
+    "macro_frozen": 0.10376712328767122,
+    "macro_strict": 0.10034246575342465
+   },
+   "lora7_at_target": {
+    "micro_frozen": 0.1072574699898857,
+    "micro_strict": 0.08988776882922303,
+    "macro_frozen": 0.11628056157403742,
+    "macro_strict": 0.1005151881815467
+   }
+  },
+  "lora7_minus_k4_at_k4_yield": {
+   "micro_frozen": {
+    "mean": 0.013161529030476099,
+    "lo": -0.0002453983091155214,
+    "hi": 0.027127008993059375,
+    "n": 294,
+    "n_boot_defined": 2000
+   },
+   "micro_strict": {
+    "mean": -0.0032856629050943137,
+    "lo": -0.015342871522894088,
+    "hi": 0.00993668167129296,
+    "n": 294,
+    "n_boot_defined": 2000
+   },
+   "macro_frozen": {
+    "mean": 0.012513438286366224,
+    "lo": -0.004997341179567213,
+    "hi": 0.030176887852724005,
+    "n": 294,
+    "n_boot_defined": 2000
+   },
+   "macro_strict": {
+    "mean": 0.00017272242812203797,
+    "lo": -0.01705318979179087,
+    "hi": 0.01728231919707299,
+    "n": 294,
+    "n_boot_defined": 2000
+   }
+  }
+ }
+}

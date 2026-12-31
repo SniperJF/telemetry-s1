@@ -1,0 +1,156 @@
+{
+ "config": {
+  "seed": 11,
+  "split": "train",
+  "datasets": [
+   {
+    "type": "esa",
+    "mission": "mission2",
+    "mission_dir": "ESA-Mission2",
+    "rule": "30s",
+    "categories": [
+     "Anomaly",
+     "Rare Event"
+    ],
+    "n_events": 1000,
+    "n_gold_max": 5,
+    "n_distractors": 4,
+    "pre": "6h",
+    "post": "1h",
+    "max_window": "48h",
+    "tol_s": 300
+   },
+   {
+    "type": "esa",
+    "mission": "mission1",
+    "mission_dir": "ESA-Mission1",
+    "rule": "30s",
+    "categories": [
+     "Anomaly",
+     "Rare Event"
+    ],
+    "n_events": 1000,
+    "n_gold_max": 5,
+    "n_distractors": 4,
+    "pre": "6h",
+    "post": "1h",
+    "max_window": "48h",
+    "tol_s": 300
+   },
+   {
+    "type": "synthetic",
+    "kinds": [
+     "point",
+     "trend",
+     "range",
+     "freq"
+    ],
+    "n_series": 15,
+    "seed": 7000,
+    "n_sensors": 6,
+    "n_samples": 1000,
+    "tol_s": 10
+   }
+  ],
+  "detectors": [
+   "oracle",
+   "robust_z",
+   "lstm_telemanom"
+  ],
+  "detector": {
+   "thr": 5.0,
+   "window": 31,
+   "merge_gap": 10,
+   "min_len": 2
+  },
+  "conditions": [
+   {
+    "condition": "table_cite",
+    "abstain": false
+   },
+   {
+    "condition": "table_cite",
+    "abstain": true
+   }
+  ],
+  "perturbation": {
+   "n_events": 1000,
+   "contradict_target": "strongest_directed"
+  },
+  "raw_points": 40,
+  "val_frac": 0.05,
+  "max_obs_claims": 4,
+  "max_temporal_claims": 1
+ },
+ "smoke": false,
+ "n_items": 462,
+ "items_by_dataset": {
+  "mission2": 302,
+  "mission1": 109,
+  "syn_point": 14,
+  "syn_trend": 11,
+  "syn_range": 12,
+  "syn_freq": 14
+ },
+ "n_prompts": 5251,
+ "n_train": 4989,
+ "n_val": 262,
+ "n_val_events": 23,
+ "frac_prompts_zero_obs": 0.1559702913730718,
+ "mean_obs_claims_per_prompt": 2.19082079603885,
+ "mean_temporal_claims_per_prompt": 0.31327366215958863,
+ "hist_n_obs": {
+  "0": 819,
+  "1": 1049,
+  "2": 1036,
+  "3": 1005,
+  "4": 1342
+ },
+ "per_detector": {
+  "oracle": {
+   "none": 916,
+   "zero_obs": 123,
+   "remove": 411,
+   "contradict": 458
+  },
+  "robust_z": {
+   "none": 838,
+   "zero_obs": 293,
+   "remove": 398,
+   "contradict": 419
+  },
+  "lstm_telemanom": {
+   "none": 916,
+   "zero_obs": 403,
+   "remove": 437,
+   "contradict": 458
+  }
+ },
+ "guard": {
+  "n_esa_events": 411,
+  "n_forbidden_hits": 0,
+  "train_index_sha256": {
+   "mission1.train.index.json": "ca66265acf04f1078f298c7378270fa7aef6907ce065070ee3333b647090dcf6",
+   "mission2.train.index.json": "9bfea278a31e988414c6ed4082120e02c74765b2bc1bf7fd80530492208c34e3",
+   "opssat.train.index.json": "abb8e1b22301420fad212373c132e2a00662ff68813b0404c64413c26cdb4150"
+  },
+  "synthetic_seeds": [
+   7000,
+   7001,
+   7002,
+   7003,
+   7004,
+   7005,
+   7006,
+   7007,
+   7008,
+   7009,
+   7010,
+   7011,
+   7012,
+   7013,
+   7014
+  ]
+ },
+ "target_rule": "Item 4: build LoRA SFT data from the chronological TRAIN split only (never dev, never the locked test).\n\nPrompts: identical table_cite (+/- abstention instruction) format and REMOVE/CONTRADICT perturbations as run 2 /\nthe scale run (same evidence/prompt code). Targets are generated programmatically from GOLD labels + raw signal:\n  * one observation claim per evidence row, copying the row's channel / t_start / t_end / direction / peak_z and\n    citing its evidence_id, kept iff the independent scorer marks it fully_correct (channel is gold-anomalous,\n    window inside gold +/- tol, direction matches the raw signal) -> distractor-channel rows, contradicted rows and\n    off-interval rows are not cited; at most `max_obs_claims` (strongest |peak_z|), ordered by onset;\n  * at most `max_temporal_claims` \"A precedes B\" claims between kept channels with strictly ordered gold onsets;\n  * always an explicit `abstain` claim about physical root cause; if no row is supportable, an `abstain` claim\n    stating that the rows support no checkable observation."
+}

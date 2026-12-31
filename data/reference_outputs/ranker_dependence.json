@@ -1,0 +1,11 @@
+{
+ "oracle|plain": "yes (lead, tie)",
+ "oracle|filt_k4": "no: LoRA lead",
+ "oracle|filt_sign": "yes (lead, script lead, tie)",
+ "robust_z|plain": "yes (lead, script lead, tie)",
+ "robust_z|filt_k4": "no: LoRA lead",
+ "robust_z|filt_sign": "yes (script lead, tie)",
+ "lstm_telemanom|plain": "yes (script lead, tie)",
+ "lstm_telemanom|filt_k4": "no: tie",
+ "lstm_telemanom|filt_sign": "no: tie"
+}

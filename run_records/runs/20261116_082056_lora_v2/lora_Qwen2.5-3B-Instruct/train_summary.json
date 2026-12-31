@@ -1,0 +1,69 @@
+{
+ "args": {
+  "data": "code/runs/20261115_182258_lora/sft/sft_train.jsonl",
+  "val": "code/runs/20261115_182258_lora/sft/sft_val.jsonl",
+  "base": "code/models/Qwen2.5-3B-Instruct",
+  "out": "code/runs/20261116_082056_lora_v2/lora_Qwen2.5-3B-Instruct",
+  "merged_out": "code/models/Qwen2.5-3B-Instruct-lora-sft-v2",
+  "epochs": 2,
+  "lr": 0.0001,
+  "rank": 16,
+  "alpha": 32,
+  "dropout": 0.05,
+  "max_len": 6144,
+  "tokens_per_batch": 16384,
+  "grad_accum": 2,
+  "warmup": 0.03,
+  "seed": 0,
+  "max_steps": null,
+  "max_examples": null,
+  "device": "cuda",
+  "log_every": 10,
+  "tag": "lora_v2_train Qwen2.5-3B-Instruct",
+  "no_merge": false,
+  "max_bad_steps": 5,
+  "allow_cudnn_sdp": false,
+  "smoke": false
+ },
+ "device": "cuda",
+ "dtype": "torch.bfloat16",
+ "n_train_examples": 4989,
+ "n_val_examples": 262,
+ "n_truncated": 0,
+ "n_dropped": 0,
+ "tokens_per_epoch": 8253577,
+ "trainable_params": 29933568,
+ "total_params": 3115872256,
+ "steps": 535,
+ "total_steps_planned": 536,
+ "stop_steps": 536,
+ "val_loss_history": [
+  {
+   "epoch": 0,
+   "step": 267,
+   "val_loss": 0.019704013512657752
+  },
+  {
+   "epoch": 1,
+   "step": 535,
+   "val_loss": 0.01900912243264462
+  }
+ ],
+ "train_wall_h": 0.5395024212201437,
+ "total_wall_h": 0.5413570421271854,
+ "merged": {
+  "path": "code/models/Qwen2.5-3B-Instruct-lora-sft-v2",
+  "n_safetensors": 2
+ },
+ "refused_merge_reason": null,
+ "aborted": null,
+ "nonfinite_steps_skipped": 0,
+ "zero_target_microbatches_skipped": 0,
+ "bad_events": [],
+ "params_finite_end": true,
+ "smoke": false,
+ "cudnn_sdp_enabled": false,
+ "data_sha256": "c9ea63aa568410131ad883695597a3859aa2a9cadfbc04f32893feae394ff0e3",
+ "start_utc": "2026-11-16T09:47:56.448824+00:00",
+ "end_utc": "2026-11-16T10:20:25.359426+00:00"
+}

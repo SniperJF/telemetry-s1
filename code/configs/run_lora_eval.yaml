@@ -1,0 +1,18 @@
+# Item 4 LoRA eval: SAME dev events/windows as the scale run (windows reused from run 2), table_cite +/- abstain,
+# all three detectors, REMOVE/CONTRADICT perturbations, n=8 T=0.7 seeds 0-2. DEV only. Never test.
+seed: 1
+split: dev
+n_samples: 8
+temperature: 0.7
+llm_seeds: [0, 1, 2]
+datasets: []               # unused: events/windows come from --reuse-run
+detectors: [oracle, robust_z, lstm_telemanom]
+detector: {thr: 5.0, window: 31, merge_gap: 10, min_len: 2}
+conditions:
+  - {condition: table_cite, abstain: false}
+  - {condition: table_cite, abstain: true}
+perturbation: {n_events: 1000, contradict_target: strongest_directed}
+raw_points: 40
+models:
+  - {name: Qwen2.5-7B-Instruct-lora-sft, max_model_len: 8192, gpu_mem: 0.9}
+  - {name: Qwen2.5-3B-Instruct-lora-sft, max_model_len: 8192, gpu_mem: 0.9}

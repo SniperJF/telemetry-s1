@@ -1,0 +1,12 @@
+{
+ "n_items": 300,
+ "by_dataset_mission": {
+  "esa_adb:mission2": 197,
+  "esa_adb:mission1": 54,
+  "synthetic:syn_point": 13,
+  "synthetic:syn_trend": 11,
+  "synthetic:syn_range": 14,
+  "synthetic:syn_freq": 11
+ },
+ "split": "test"
+}

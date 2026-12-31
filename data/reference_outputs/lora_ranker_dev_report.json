@@ -1,0 +1,95 @@
+{
+ "dev_detectors": {
+  "oracle": 3435,
+  "robust_z": 3220,
+  "lstm_static": 3783
+ },
+ "n_dev_claims": 10438,
+ "n_dev_events": 222,
+ "dev_pass_rate": 0.5054608162483234,
+ "features": [
+  "agree_count",
+  "is_tr",
+  "n_ids",
+  "has_row",
+  "l_claim_z",
+  "l_peak",
+  "l_shift",
+  "shift_ratio",
+  "sign_agree",
+  "mixed",
+  "l_dur",
+  "l_ns",
+  "l_onset",
+  "onset_rank",
+  "rank_abs_peak",
+  "channel_rank",
+  "rows_same_channel",
+  "n_rows",
+  "n_channels",
+  "synthetic",
+  "d_oracle",
+  "d_robust_z",
+  "d_telemanom"
+ ],
+ "cv": {
+  "('lr', 0.01)": 0.7267737117337195,
+  "('lr', 0.1)": 0.7259038111336317,
+  "('lr', 1.0)": 0.7256746197471887,
+  "('lr', 10.0)": 0.7267680097914703,
+  "('gbm', 2, 50)": 0.7391332534420054,
+  "('gbm', 2, 150)": 0.753472395004684,
+  "('gbm', 3, 50)": 0.7423872596774247,
+  "('gbm', 3, 150)": 0.7625457289169684
+ },
+ "lr_choice": "('lr', 0.01)",
+ "gbm_choice": "('gbm', 3, 150)",
+ "dev_crit": {
+  "agreement": 0.7124322850535437,
+  "lr_cv": 0.7267737117337195,
+  "gbm_cv": 0.7625457289169684
+ },
+ "dev_crit_by_detector": {
+  "oracle": {
+   "agreement": 0.8589282014434757,
+   "lr_insample_refit": 0.8672936214506212,
+   "gbm_insample_refit": 0.9192842758906717
+  },
+  "robust_z": {
+   "agreement": 0.7317529769486927,
+   "lr_insample_refit": 0.751382141728454,
+   "gbm_insample_refit": 0.8011912241653668
+  },
+  "lstm_telemanom": {
+   "agreement": 0.5523940869306618,
+   "lr_insample_refit": 0.5678400539705232,
+   "gbm_insample_refit": 0.6269491615128174
+  }
+ },
+ "lr_coef": {
+  "agree_count": 0.8552433161644222,
+  "is_tr": 0.017572280178173392,
+  "n_ids": -0.01611430854628696,
+  "has_row": 0.1456088441362528,
+  "l_claim_z": 0.3093639886131609,
+  "l_peak": -0.32717396560496453,
+  "l_shift": -0.383408600160651,
+  "shift_ratio": 0.17926546638599378,
+  "sign_agree": 0.13903644945262383,
+  "mixed": -0.15445516163917264,
+  "l_dur": 0.2598412472102228,
+  "l_ns": -0.2046943416720666,
+  "l_onset": -0.03708495623480808,
+  "onset_rank": -0.06024680147061942,
+  "rank_abs_peak": -0.037206837912702746,
+  "channel_rank": -0.10021955695714321,
+  "rows_same_channel": -0.34883189737625186,
+  "n_rows": 0.38481635527291735,
+  "n_channels": -0.10888263580329775,
+  "synthetic": 0.1797338072807366,
+  "d_oracle": 0.30901027160189787,
+  "d_robust_z": -0.02316409987975105,
+  "d_telemanom": -0.2797984433326539
+ },
+ "best_lora_ranker": "gbm_cv"
+}

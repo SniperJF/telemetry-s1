@@ -1,0 +1,38 @@
+# LOCKED TEST windows (TEST_PREREG.md). Identical event construction to DEV (configs/run2_dev.yaml / run_scale.yaml
+# datasets block): seed 1, Anomaly + Rare Event, <=5 gold channels + 4 distractors, -6h/+1h/48h window, 30 s ZOH,
+# tol 300 s. ALL locked-test events (n_events >= split size). OPSSAT excluded exactly as on dev (no pre-event baseline).
+# Synthetic: fresh generator seeds 3000-3014 per kind (dev 1000-1014, LSTM train 5000-5029, SFT 7000-7014), tol 10 s.
+seed: 1
+split: test
+datasets:
+  - type: esa
+    mission: mission2
+    mission_dir: ESA-Mission2
+    rule: 30s
+    categories: [Anomaly, Rare Event]
+    n_events: 197
+    n_gold_max: 5
+    n_distractors: 4
+    pre: 6h
+    post: 1h
+    max_window: 48h
+    tol_s: 300
+  - type: esa
+    mission: mission1
+    mission_dir: ESA-Mission1
+    rule: 30s
+    categories: [Anomaly, Rare Event]
+    n_events: 54
+    n_gold_max: 5
+    n_distractors: 4
+    pre: 6h
+    post: 1h
+    max_window: 48h
+    tol_s: 300
+  - type: synthetic
+    kinds: [point, trend, range, freq]
+    n_series: 15
+    seed: 3000
+    n_sensors: 6
+    n_samples: 1000
+    tol_s: 10
